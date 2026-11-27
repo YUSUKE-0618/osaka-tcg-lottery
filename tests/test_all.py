@@ -190,7 +190,7 @@ def test_store_dedup_and_first_seen(tmp_path):
     rows = st.all()
     assert len(rows) == 1
     assert rows[0].first_seen == t0
-    assert rows[0].result_text == "12/2"
+    assert rows[0].result_text == "12/2"  # 最新の取得内容に置き換わる
     assert is_ended(rows[0], t0 + timedelta(days=2))
     assert not is_ended(rows[0], t0)
 
@@ -224,7 +224,7 @@ def test_end_to_end_offline(tmp_path, monkeypatch):
     assert "ハドウシーカー" in html and "古本市場 東住吉店" in html
     import json
     rep = {s["id"]: s for s in json.loads((out / "report.json").read_text(encoding="utf-8"))["sources"]}
-    assert rep["pokemoncenter_osaka"]["status"] == "blocked"
+    assert rep["pokemoncenter_osaka"]["status"] == "excluded"
     assert rep["livepocket"]["count"] == 2
     assert rep["furu1_higashisumiyoshi"]["status"] == "ok"
     assert rep["furu1_higashisumiyoshi"]["count"] == 0
@@ -263,3 +263,10 @@ def test_qr_livepocket_internal_search(settings):
     res = qr_search.collect(src, f, settings, None)
     assert [i.apply_url for i in res.items] == ["https://livepocket.jp/e/qr001"]
     assert "https://livepocket.jp/e/qr777" not in s.calls
+
+
+def test_label_not_matched_inside_sentence():
+    from lottery.textutil import label_value
+    lines = ["応募期間を過ぎての応募はお受けできません。", "応募期間", "2026年12月1日(火)10:00～2026年12月7日(月)23:59"]
+    assert label_value(lines, ["応募期間"]).startswith("2026年12月1日")
+    assert label_value(["応募期間を過ぎての応募は不可"], ["応募期間"]) == ""

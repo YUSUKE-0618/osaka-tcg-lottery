@@ -172,6 +172,10 @@ def search_candidates(fetcher: PoliteFetcher, keywords: list[str], max_pages: in
                 res.notes.append(f"検索「{kw}」p{page}: {e}")
                 break
             cards = parse_search(p.text)
+            if page == 1:
+                t = re.search(r"<title[^>]*>(.*?)</title>", p.text, re.S)
+                res.notes.append(f"検索「{kw}」: HTTP {p.status} / {len(p.text)}文字 / "
+                                 f"title={nfkc(t.group(1)).strip()[:40] if t else '-'} / イベント {len(cards)} 件")
             for c in cards:
                 candidates.setdefault(c["url"], c)
             if not cards or not has_next_page(p.text):

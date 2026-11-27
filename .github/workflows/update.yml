@@ -48,5 +48,12 @@ jobs:
             echo "変更なし"
           else
             git commit -m "update lottery list $(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M JST')"
-            git push
+            # 別の実行が先に保存していた場合は、最新を取り込んでから保存し直す（最大3回）
+            for i in 1 2 3; do
+              if git push; then exit 0; fi
+              git fetch origin main
+              git rebase -X theirs origin/main || { git rebase --abort; echo "取り込みに失敗。次回の実行で反映します"; exit 0; }
+              sleep 5
+            done
+            echo "保存できませんでした。次回の実行で反映します"
           fi

@@ -95,7 +95,11 @@ def label_value(lines: list[str], labels: list[str], max_follow: int = 2) -> str
         for i, line in enumerate(lines):
             stripped = line.strip("【】[]■●◆・ ")
             if stripped.startswith(lab):
-                rest = stripped[len(lab):].lstrip(":： ").strip()
+                after = stripped[len(lab):]
+                # 「応募期間を過ぎての…」のような文中の語はラベルとみなさない
+                if after and not re.match(r"[\s:：\]】)）0-9]", after):
+                    continue
+                rest = after.lstrip(":：]】)） ").strip()
                 if rest:
                     return rest
                 follow = [l for l in lines[i + 1:i + 1 + max_follow] if l]

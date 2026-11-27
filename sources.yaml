@@ -69,17 +69,10 @@ sources:
 
   - id: pokemoncenter_osaka
     name: "ポケモンセンターオーサカ／オーサカDX（公式店舗ページ）"
-    type: html_links
+    type: excluded
     enabled: true
-    # pokemon.co.jp の robots.txt でショップ配下が禁止されている場合、自動的にスキップされます
-    url: "https://www.pokemon.co.jp/shop/pokecen/osaka/"
     store: "ポケモンセンターオーサカ"
-    area: "梅田"
-    link_must_contain: ["抽選"]
-    link_href_pattern: ""
-    default_category: "ポケカ"
-    method: ""
-    follow_detail: true
+    reason: "pokemon.co.jp の robots.txt で店舗ページ（/shop/）が禁止されているため取得しない"
 
   # ---------------------------------------------------------
   # LivePocket（会場が大阪市内のものだけ取り込む）

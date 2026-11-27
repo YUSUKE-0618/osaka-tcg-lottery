@@ -36,13 +36,11 @@ class Store:
         self.conn.execute(SCHEMA)
 
     def upsert(self, lot: Lottery, now: datetime) -> bool:
-        """新規なら True。既存なら値を更新（空でない値だけ上書き）し、first_seen は保持。"""
+        """新規なら True。既存なら最新の取得内容で置き換え、first_seen だけ保持。"""
         key = lot.dedup_key()
         row = self.conn.execute("SELECT data, first_seen FROM lotteries WHERE key=?", (key,)).fetchone()
         if row:
-            old = json.loads(row[0])
-            new = lot.to_dict()
-            merged = {k: (new[k] if new.get(k) not in ("", None, {}) else old.get(k, new[k])) for k in new}
+            merged = lot.to_dict()
             merged["first_seen"] = row[1]
             merged["last_seen"] = now.isoformat()
             self.conn.execute("UPDATE lotteries SET data=?, last_seen=? WHERE key=?",
