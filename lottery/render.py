@@ -143,7 +143,8 @@ function catBadge(c){ if(!c) return ""; const cls = c==="ポケカ"?"poke":c==="
 function row(label, v, cls=""){ return v ? `<dt>${label}</dt><dd class="${cls}">${esc(v)}</dd>` : ""; }
 function card(r){
   const ended = r.status === "終了";
-  const kind = r.kind === "Web申込" ? '<span class="b web">Web申込</span>' : '<span class="b qr">要来店QR</span>';
+  const kind = r.kind === "Web申込" ? '<span class="b web">Web申込</span>'
+    : r.kind === "要来店（店頭QR）" ? '<span class="b qr">要来店QR</span>' : '<span class="b qr">要来店（店頭）</span>';
   const apply = safeUrl(r.apply_url), src = safeUrl(r.source_url);
   return `<div class="card ${ended?"ended":""}">
     <div class="badges">${catBadge(r.category)}${kind}${r.is_new?'<span class="b new">新着48h</span>':""}${r.closing?'<span class="b close">締切24h以内</span>':""}${ended?'<span class="b end">終了</span>':""}</div>

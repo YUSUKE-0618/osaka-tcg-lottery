@@ -46,15 +46,21 @@ python main.py
   - `python main.py --render-only` … 取得せず、保存済みデータからHTMLだけ作り直す
 - テスト: `pip install pytest && python -m pytest -q`（ネット接続なしで動きます）
 
-### 任意: Web検索API（店頭QRのURL探し用）
+### Web検索API（ネット告知・Xで公開された抽選URL・量販店の抽選）
 
-X などに公開された QR の飛び先URLを探すには、どちらか一方を環境変数で設定します。
-未設定でも動きます（その場合は LivePocket 内検索だけで探します）。
+次の情報源は Web検索API の検索結果（タイトル・URL・抜粋）から拾います。キーを設定したときだけ動きます。
 
-- `BRAVE_API_KEY`（Brave Search API）
+- X などで公開された LivePocket の抽選URL（大阪市内のエリア名が書かれたもの）
+- ヨドバシ・ドット・コム／イオンスタイルオンライン／イトーヨーカドー・アリオ／ビックカメラ なんば店／ゲオ／ヤマダデンキ／ドラゴンスター 日本橋本店／晴れる屋2
+
+設定するキー（どちらか一方）:
+
+- `BRAVE_API_KEY`（Brave Search API。カード登録が必要で、毎月の無料クレジットは約1,000回分）
 - `GOOGLE_CSE_KEY` と `GOOGLE_CSE_CX`（Google Custom Search JSON API。新規受付状況はGoogle側で要確認）
 
-検索エンジンの画面を直接スクレイピングすることはしません（公式APIのみ）。
+使用回数は `settings.search_max_queries_per_run`（既定6回／実行）で抑えています。6時間ごとの実行で月およそ840回です。
+検索エンジンの画面を直接スクレイピングすることはしません（公式APIのみ）。検索結果のリンク先（X など）も開きません。
+日付は抜粋に年まで書かれているときだけ使い、店舗名がわからないものは「店舗未確認」と表示します。
 
 ## GitHub Actions で6時間ごとに自動更新
 
@@ -147,6 +153,8 @@ tests/                      オフラインで動くテスト（HTMLの見本つ
 ```
 
 ## 既知の制限（MVP）
+
+- **GitHub Actions からは LivePocket が取れません。** GitHub のサーバーからのアクセスにはボット確認（WAFチャレンジ）が返るため、ルールどおり取得をやめます。LivePocket の店舗抽選はパソコンで `python main.py` を実行したときに取り込まれます（Web検索で見つかった LivePocket URL は、GitHub 上でも「店舗未確認」として表示されます）
 
 - サイトのHTML構造が変わると取れなくなることがあります。`docs/report.json` の `notes` を見て `lottery/collectors/` を調整してください
 - ポケモンセンターオンラインの抽選期間は画像で掲載されることがあり、その場合は期間が空欄になります（タイトルと情報源リンクは表示）

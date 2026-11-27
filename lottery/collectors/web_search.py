@@ -1,0 +1,116 @@
+"""Web検索API（Brave など）の検索結果から抽選情報を拾う。
+
+- 量販店・チェーン（ヨドバシ、イオン、イトーヨーカドー／アリオ、ビックカメラ など）
+- X などで公開された LivePocket の抽選URL
+を、検索結果の「タイトル・URL・抜粋」だけから登録します。
+
+推測で埋めない方針:
+- 日付は抜粋に年まで書かれているときだけ使います（それ以外は空欄。原文は「条件」欄に抜粋として残す）
+- 店舗名は設定（sources.yaml）の store か、抜粋に書かれた既知の店舗名だけ。わからなければ「店舗未確認」
+- 検索結果のリンク先（X など）は開きません。LivePocket のURLも、GitHub上からはボット確認で開けないため開きません
+"""
+from __future__ import annotations
+
+import re
+from datetime import timedelta
+
+from ..http import PoliteFetcher
+from ..models import METHOD_STORE, METHOD_WEB, Lottery
+from ..search import BaseSearch
+from ..textutil import (detect_area, detect_category, nfkc, now_jst,
+                        parse_range, shorten)
+from .base import SourceResult
+from .qr_search import extract_livepocket_urls
+
+_PERIOD_HINT = re.compile(r"(?:抽選受付期間|応募受付期間|抽選申し?込み?期間|応募期間|受付期間|抽選期間|申込期間)"
+                          r"[はがを:：\s]*(\d[^。]{4,60})")
+
+
+def pick_queries(queries: list[str], per_run: int, slot: int) -> list[str]:
+    """クエリが多い場合は実行ごとに順番に回す（検索APIの使用回数を抑える）。"""
+    if per_run <= 0 or len(queries) <= per_run:
+        return list(queries)
+    start = (slot * per_run) % len(queries)
+    return [queries[(start + i) % len(queries)] for i in range(per_run)]
+
+
+def collect(src: dict, fetcher: PoliteFetcher, settings: dict,
+            searcher: BaseSearch | None, query_budget: list[int]) -> SourceResult:
+    res = SourceResult(src["id"], src.get("name", src["id"]))
+    if searcher is None:
+        res.status = "skipped"
+        res.reason = "検索API未設定（BRAVE_API_KEY または GOOGLE_CSE_KEY/GOOGLE_CSE_CX）"
+        return res
+
+    now = now_jst()
+    slot = (now.toordinal() * 4 + now.hour // 6)
+    queries = pick_queries(src.get("queries", []), int(src.get("queries_per_run", 2)), slot)
+    cats = settings.get("categories", {})
+    must_any = [nfkc(x) for x in src.get("must_contain_any", [])]
+    need_lp = bool(src.get("require_livepocket_url", False))
+    need_osaka = bool(src.get("require_osaka_word", False))
+    osaka_words = [nfkc(k) for a in settings.get("areas", []) for k in a.get("keywords", [])] + ["大阪市"]
+    known_stores = src.get("known_stores", {})  # 抜粋中の語 → 店舗名
+    seen: set[str] = set()
+
+    for q in queries:
+        if query_budget[0] <= 0:
+            res.notes.append("今回の検索回数の上限に達したため残りは次回")
+            break
+        query_budget[0] -= 1
+        try:
+            hits = searcher.search(q)
+        except Exception as e:
+            res.notes.append(f"検索失敗「{q}」: {type(e).__name__}: {str(e)[:120]}")
+            continue
+        res.notes.append(f"検索「{q}」: {len(hits)} 件")
+        for h in hits:
+            text = nfkc(f"{h.title} {h.snippet}")
+            if "抽選" not in text:
+                continue
+            category = detect_category(text, cats)
+            if not category:
+                continue
+            if must_any and not any(m in text or m in nfkc(h.url) for m in must_any):
+                continue
+            lp_urls = extract_livepocket_urls(h.url + " " + h.snippet)
+            if need_lp and not lp_urls:
+                continue
+            if need_osaka and not any(w in text for w in osaka_words):
+                continue
+            key = lp_urls[0] if lp_urls else h.url
+            if key in seen:
+                continue
+            seen.add(key)
+
+            store = src.get("store", "")
+            if not store:
+                store = next((name for word, name in known_stores.items() if nfkc(word) in text),
+                             "店舗未確認（リンク先で確認）")
+            area = src.get("area", "") or (
+                detect_area(text, settings.get("areas", []), "") if need_osaka else "")
+            start = end = None
+            period_raw = ""
+            m = _PERIOD_HINT.search(text)
+            if m:
+                period_raw = m.group(1)
+                start, end = parse_range(period_raw)  # 年が無ければ空のまま
+            kind = METHOD_WEB if (lp_urls or src.get("method_kind") != "store") else METHOD_STORE
+            res.items.append(Lottery(
+                category=category,
+                title=shorten(nfkc(h.title), 120),
+                store=store,
+                area=area,
+                apply_start=start,
+                apply_end=end,
+                apply_period_text=period_raw,
+                method=src.get("method", "") or ("LivePocket（Web抽選）" if lp_urls else ""),
+                method_kind=kind,
+                conditions="検索結果の抜粋: " + shorten(nfkc(h.snippet), 160),
+                apply_url=lp_urls[0] if lp_urls else src.get("apply_url", ""),
+                source_url=h.url,
+                source_id=src["id"],
+                extra={"stale_after": (now + timedelta(days=int(src.get("stale_days", 7)))).isoformat()}
+                if end is None else {},
+            ))
+    return res

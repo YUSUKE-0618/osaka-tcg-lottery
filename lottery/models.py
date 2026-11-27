@@ -9,6 +9,7 @@ from typing import Optional
 
 METHOD_WEB = "Web申込"
 METHOD_STORE_QR = "要来店（店頭QR）"
+METHOD_STORE = "要来店（店頭受付）"
 
 
 @dataclass

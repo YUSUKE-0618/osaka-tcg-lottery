@@ -14,7 +14,7 @@ import json
 import sys
 from pathlib import Path
 
-from lottery.collectors import html_links, livepocket, qr_search
+from lottery.collectors import html_links, livepocket, qr_search, web_search
 from lottery.collectors.base import SourceResult
 from lottery.config import load_config
 from lottery.http import PoliteFetcher
@@ -26,7 +26,8 @@ from lottery.textutil import now_jst
 ROOT = Path(__file__).resolve().parent
 
 
-def run_source(src: dict, fetcher: PoliteFetcher, settings: dict, searcher) -> SourceResult:
+def run_source(src: dict, fetcher: PoliteFetcher, settings: dict, searcher,
+               query_budget: list[int] | None = None) -> SourceResult:
     t = src["type"]
     name = src.get("name", src["id"])
     if not src.get("enabled", True):
@@ -40,6 +41,9 @@ def run_source(src: dict, fetcher: PoliteFetcher, settings: dict, searcher) -> S
             return html_links.collect(src, fetcher, settings)
         if t == "qr_search":
             return qr_search.collect(src, fetcher, settings, searcher)
+        if t == "web_search":
+            return web_search.collect(src, fetcher, settings, searcher,
+                                      query_budget if query_budget is not None else [99])
         return SourceResult(src["id"], name, status="error", reason=f"未知の type: {t}")
     except Exception as e:  # 1つの情報源の失敗で全体を止めない
         return SourceResult(src["id"], name, status="error", reason=f"{type(e).__name__}: {e}")
@@ -64,11 +68,20 @@ def main(argv=None) -> int:
         fetcher = PoliteFetcher(settings["user_agent"], settings["min_interval_sec"], settings["timeout_sec"])
         searcher = make_search_from_env(settings["min_interval_sec"])
         only = {s.strip() for s in args.only.split(",") if s.strip()}
-        for src in cfg["sources"]:
+        # 1回の実行で使う検索APIの上限（6時間ごと×1日4回×30日 ≒ 月の使用回数に効く）
+        query_budget = [int(settings.get("search_max_queries_per_run", 6))]
+        # 検索APIの上限があるので、web_search の情報源は実行ごとに順番を回す（全部に順番が来る）
+        sources = list(cfg["sources"])
+        ws = [s for s in sources if s["type"] == "web_search"]
+        if ws:
+            k = (now.toordinal() * 4 + now.hour // 6) % len(ws)
+            ws = ws[k:] + ws[:k]
+            sources = [s for s in sources if s["type"] != "web_search"] + ws
+        for src in sources:
             if only and src["id"] not in only:
                 continue
             print(f"[{src['id']}] 取得中…", flush=True)
-            r = run_source(src, fetcher, settings, searcher)
+            r = run_source(src, fetcher, settings, searcher, query_budget)
             new = sum(store.upsert(it, now) for it in r.items)
             store.commit()
             r.notes.insert(0, f"新規 {new} 件")

@@ -28,6 +28,10 @@ settings:
       keywords: ["日本橋", "難波", "なんば", "浪速区", "千日前"]
     - name: "東住吉"
       keywords: ["東住吉"]
+  # Web検索APIを1回の実行で使う上限（web_search 全体）。
+  # 6時間ごと×1日4回×30日で、6回なら月720回＋店頭QR検索 月120回 ≒ Brave の毎月の無料クレジット（約1,000回）以内
+  search_max_queries_per_run: 6
+  # web_search の情報源が多い場合は、実行ごとに順番を回して全部に順番が来るようにします
   # 優先エリア以外の大阪市内はこの名前になります
   other_area_name: "大阪市内その他"
 
@@ -92,6 +96,7 @@ sources:
       - "キデイランド 大阪梅田"
       - "駿河屋 日本橋"
       - "ドラゴンスター 日本橋"
+      - "晴れる屋2"
     # 1キーワードあたり最大ページ数（1ページ20件）。検索結果の「(大阪府)」で絞ってから詳細を読みます
     max_pages_per_keyword: 4
     # 検索結果で「販売終了」「中止」になっているものは詳細を読みに行かない（アクセス削減）
@@ -113,21 +118,151 @@ sources:
     livepocket_keywords: ["古本市場 東住吉", "古本市場東住吉"]
     # Web検索API（任意）で探すクエリ。X等に公開された QR の飛び先URLを拾う
     queries:
-      - '"古本市場" "東住吉店" 抽選 livepocket.jp'
-      - '古本市場 東住吉 ポケモンカード 抽選 livepocket'
-      - '古本市場 東住吉 ワンピースカード 抽選 livepocket'
+      - '古本市場 東住吉 抽選 livepocket'
     manual_period: ""
+
+  # ---------------------------------------------------------
+  # Web検索APIで拾う情報源（BRAVE_API_KEY などを設定したときだけ動きます）
+  #   queries_per_run: 1回の実行で使うクエリ数（多いクエリは実行ごとに順番に回す）
+  #   must_contain_any: 検索結果のタイトル・抜粋・URLにどれかが含まれるものだけ採用
+  #   検索結果のリンク先は開かず、タイトル・抜粋・URLだけで登録します（日付は年まで書かれている場合のみ）
+  # ---------------------------------------------------------
+  - id: x_livepocket
+    name: "X等で公開された LivePocket 抽選URL（大阪）"
+    type: web_search
+    enabled: true
+    queries_per_run: 2
+    require_livepocket_url: true
+    require_osaka_word: true      # 抜粋に大阪市内のエリア名が書かれているものだけ
+    queries:
+      - 'livepocket.jp ポケモンカード 抽選 大阪'
+      - 'livepocket.jp ワンピースカード 抽選 大阪'
+      - 'livepocket ポケカ 抽選 梅田 OR なんば OR 日本橋 OR 天王寺 OR 心斎橋'
+      - 'x.com livepocket.jp/e ポケモンカード 抽選 大阪'
+    # 抜粋にこの語があれば店舗名として表示（無ければ「店舗未確認」）
+    known_stores:
+      "古本市場 東住吉": "古本市場 東住吉店"
+      "キデイランド大阪梅田": "キデイランド大阪梅田店"
+      "駿河屋 日本橋": "駿河屋 日本橋"
+    stale_days: 7
+
+  - id: yodobashi
+    name: "ヨドバシ・ドット・コム（Web抽選）"
+    type: web_search
+    enabled: true
+    store: "ヨドバシ・ドット・コム"
+    area: "オンライン"
+    method: "Web申込（ヨドバシ・ドット・コム会員・購入履歴条件あり）"
+    queries_per_run: 1
+    must_contain_any: ["ヨドバシ"]
+    queries:
+      - 'ヨドバシ・ドット・コム ポケモンカード 抽選販売'
+      - 'ヨドバシ ワンピースカード 抽選販売'
+    stale_days: 7
+
+  - id: aeon
+    name: "イオンスタイルオンライン（Web抽選）"
+    type: web_search
+    enabled: true
+    store: "イオンスタイルオンライン"
+    area: "オンライン"
+    method: "Web申込（イオンスタイルオンライン会員）"
+    queries_per_run: 1
+    must_contain_any: ["イオン"]
+    queries:
+      - 'イオンスタイルオンライン ポケモンカード 抽選'
+      - 'イオンスタイルオンライン ワンピースカード 抽選'
+    stale_days: 7
+
+  - id: itoyokado
+    name: "イトーヨーカドー／アリオ（ネット通販・店舗抽選）"
+    type: web_search
+    enabled: true
+    store: "イトーヨーカドー／アリオ"
+    area: "オンライン"
+    method: ""
+    queries_per_run: 1
+    must_contain_any: ["ヨーカドー", "アリオ"]
+    queries:
+      - 'イトーヨーカドー ネット通販 ポケモンカード 抽選'
+      - 'イトーヨーカドー アリオ ワンピースカード 抽選'
+    stale_days: 7
+
+  - id: biccamera_namba
+    name: "ビックカメラ なんば店（店頭レジ受付）"
+    type: web_search
+    enabled: true
+    store: "ビックカメラ なんば店"
+    area: "日本橋・なんば"
+    method: "店頭の指定レジで受付（ポイントカード会員・条件は店舗ポスター／店舗Xで確認）"
+    method_kind: store
+    queries_per_run: 1
+    must_contain_any: ["ビックカメラ なんば", "ビックカメラなんば", "なんば店"]
+    queries:
+      - 'ビックカメラ なんば店 ポケモンカード 抽選'
+      - 'ビックカメラ なんば店 ワンピースカード 抽選'
+    stale_days: 7
+
+  - id: geo
+    name: "ゲオ（Web抽選・店舗受取）"
+    type: web_search
+    enabled: true
+    store: "ゲオ"
+    area: "オンライン"
+    method: "Web申込（GEO ID・Ponta連携などの条件あり）"
+    queries_per_run: 1
+    must_contain_any: ["ゲオ", "GEO"]
+    queries:
+      - 'ゲオ ポケモンカード 抽選販売'
+      - 'ゲオ ワンピースカード 抽選販売'
+    stale_days: 7
+
+  - id: yamada
+    name: "ヤマダデンキ（アプリ抽選）"
+    type: web_search
+    enabled: true
+    store: "ヤマダデンキ"
+    area: "オンライン"
+    method: "アプリ申込（ヤマダデジタル会員アプリ）"
+    queries_per_run: 1
+    must_contain_any: ["ヤマダ"]
+    queries:
+      - 'ヤマダデンキ ポケモンカード 抽選'
+      - 'ヤマダデンキ ワンピースカード 抽選'
+    stale_days: 7
+
+  - id: dragonstar_nipponbashi
+    name: "ドラゴンスター 日本橋本店"
+    type: web_search
+    enabled: true
+    store: "ドラゴンスター日本橋本店"
+    area: "日本橋・なんば"
+    # 申込は会員サイト（ログイン必須）なので、告知情報の表示だけ
+    method: "会員サイトから申込（ドラゴンスター会員・要ログイン）"
+    queries_per_run: 1
+    must_contain_any: ["ドラゴンスター", "ドラスタ"]
+    queries:
+      - 'ドラゴンスター 日本橋 ポケモンカード 抽選'
+      - 'ドラゴンスター 日本橋 ワンピースカード 抽選'
+    stale_days: 7
+
+  - id: hareruya2
+    name: "晴れる屋2（通販抽選・LivePocket）"
+    type: web_search
+    enabled: true
+    store: "晴れる屋2"
+    area: "オンライン"
+    method: "Web申込（晴れる屋2 LINE会員＋LivePocketなど、回ごとに条件あり）"
+    queries_per_run: 1
+    must_contain_any: ["晴れる屋2", "ハレツー", "hareruya2"]
+    queries:
+      - '晴れる屋2 ポケモンカード 抽選販売'
+      - '晴れる屋2 大阪 抽選'
+    stale_days: 7
 
   # ---------------------------------------------------------
   # 対象外（理由を報告に出すだけ）
   # ---------------------------------------------------------
-  - id: dragonstar_nipponbashi
-    name: "ドラゴンスター日本橋本店"
-    type: excluded
-    enabled: true
-    store: "ドラゴンスター日本橋本店"
-    reason: "抽選は会員サイト（ドラゴンスターモバイル会員）経由でログインが必要なため対象外。LivePocketに出た場合は livepocket 検索で拾います。"
-
   - id: kiddyland_umeda
     name: "キデイランド大阪梅田店"
     type: excluded

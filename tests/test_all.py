@@ -293,3 +293,68 @@ def test_pco_old_news_without_deadline_becomes_ended(settings):
     now = datetime(2026, 11, 28, 0, 0, tzinfo=JST)
     assert is_ended(by["20261030"], now)        # 10/30掲載・締切不明 → 14日超で終了
     assert not is_ended(by["20261127"], now)    # 11/27掲載 → まだ表示
+
+
+# ---------- Web検索（量販店・XのLivePocket） ----------
+from lottery.collectors import web_search
+from lottery.models import METHOD_STORE
+
+
+def test_web_search_x_livepocket_osaka_only(settings):
+    hits = [
+        SearchHit("https://x.com/shop/status/1", "古本市場 東住吉店 on X",
+                  "ポケモンカード ハドウシーカー 抽選受付中！ 東住吉 https://livepocket.jp/e/abc12"),
+        SearchHit("https://x.com/shop/status/2", "古本市場 市川店 on X",
+                  "ポケモンカード 抽選 千葉 https://livepocket.jp/e/zzz99"),
+        SearchHit("https://example.com/a", "梅田 ポケモンカード 抽選", "livepocket なしの記事"),
+    ]
+    src = {"id": "x_lp", "queries": ["q"], "queries_per_run": 1, "require_livepocket_url": True,
+           "require_osaka_word": True, "known_stores": {"古本市場 東住吉": "古本市場 東住吉店"}}
+    res = web_search.collect(src, None, settings, FakeSearch(hits), [6])
+    assert [i.apply_url for i in res.items] == ["https://livepocket.jp/e/abc12"]
+    it = res.items[0]
+    assert it.store == "古本市場 東住吉店" and it.area == "東住吉"
+    assert it.source_url == "https://x.com/shop/status/1"
+    assert it.apply_end is None  # 抜粋に年月日の期間が無い → 空欄
+
+
+def test_web_search_chain_store_and_no_year_dates(settings):
+    hits = [SearchHit("https://news.example/bic", "ビックカメラ なんば店でポケモンカード抽選",
+                      "ビックカメラなんば店で抽選。応募期間は12月1日~12月3日まで、店頭レジにて"),
+            SearchHit("https://news.example/other", "ビックカメラ AKIBA ポケモンカード 抽選", "AKIBA店のみ")]
+    src = {"id": "bic", "store": "ビックカメラ なんば店", "area": "日本橋・なんば", "method_kind": "store",
+           "queries": ["q"], "must_contain_any": ["なんば店", "ビックカメラなんば"]}
+    res = web_search.collect(src, None, settings, FakeSearch(hits), [6])
+    assert len(res.items) == 1
+    it = res.items[0]
+    assert it.method_kind == METHOD_STORE
+    assert it.apply_end is None and "12月1日" in it.apply_period_text
+
+
+def test_web_search_budget_and_rotation(settings):
+    qs = ["a", "b", "c", "d"]
+    assert web_search.pick_queries(qs, 2, 0) == ["a", "b"]
+    assert web_search.pick_queries(qs, 2, 1) == ["c", "d"]
+    budget = [1]
+    class Count(FakeSearch):
+        n = 0
+        def search(self, q):
+            Count.n += 1
+            return []
+    web_search.collect({"id": "x", "queries": qs, "queries_per_run": 4}, None, settings, Count([]), budget)
+    assert Count.n == 1 and budget == [0]
+
+
+def test_web_search_without_key_is_skipped(settings):
+    res = web_search.collect({"id": "x", "queries": ["q"]}, None, settings, None, [6])
+    assert res.status == "skipped"
+
+
+def test_stale_deadline_not_extended(tmp_path):
+    st = Store(tmp_path / "s.db")
+    t0 = datetime(2026, 11, 28, 0, 0, tzinfo=JST)
+    a = Lottery(title="A", store="S", source_url="u", extra={"stale_after": (t0 + timedelta(days=7)).isoformat()})
+    st.upsert(a, t0)
+    b = Lottery(title="A", store="S", source_url="u", extra={"stale_after": (t0 + timedelta(days=14)).isoformat()})
+    st.upsert(b, t0 + timedelta(days=7))
+    assert st.all()[0].extra["stale_after"] == (t0 + timedelta(days=7)).isoformat()

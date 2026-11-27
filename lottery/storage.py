@@ -42,6 +42,10 @@ class Store:
         if row:
             merged = lot.to_dict()
             merged["first_seen"] = row[1]
+            # 「○日で終了扱い」の期限は最初に見つけたときの値を保つ（毎回延びないように）
+            old_extra = json.loads(row[0]).get("extra") or {}
+            if old_extra.get("stale_after") and merged.get("extra", {}).get("stale_after"):
+                merged["extra"]["stale_after"] = min(old_extra["stale_after"], merged["extra"]["stale_after"])
             merged["last_seen"] = now.isoformat()
             self.conn.execute("UPDATE lotteries SET data=?, last_seen=? WHERE key=?",
                               (json.dumps(merged, ensure_ascii=False), now.isoformat(), key))
