@@ -90,6 +90,9 @@ def collect(src: dict, fetcher: PoliteFetcher, settings: dict,
             # 店舗名はタイトルかURLにあるものだけ（抜粋に他店と並んで出てくるだけの記事を除く）
             if must_any and not any(m in nfkc(h.title) or m in nfkc(h.url) for m in must_any):
                 continue
+            url_any = src.get("url_must_contain_any", [])
+            if url_any and not any(u in h.url for u in url_any):
+                continue
             lp_urls = extract_livepocket_urls(h.url + " " + h.snippet)
             if need_lp and not lp_urls:
                 continue

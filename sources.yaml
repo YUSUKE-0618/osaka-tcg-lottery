@@ -128,17 +128,19 @@ sources:
   #   検索結果のリンク先は開かず、タイトル・抜粋・URLだけで登録します（日付は年まで書かれている場合のみ）
   # ---------------------------------------------------------
   - id: x_livepocket
-    name: "X等で公開された LivePocket 抽選URL（大阪）"
+    name: "Xの抽選告知（大阪・LivePocket URL）"
     type: web_search
     enabled: true
     queries_per_run: 2
-    require_livepocket_url: true
+    # Xの投稿はリンクが t.co に短縮されて livepocket.jp が見えないことが多いので、
+    # URLは必須にせず「Xの投稿」で「大阪市内のエリア名」があるものを拾う（申込リンクは投稿を開いて確認）
+    require_livepocket_url: false
+    url_must_contain_any: ["x.com/", "twitter.com/"]
     require_osaka_word: true      # 抜粋に大阪市内のエリア名が書かれているものだけ
     queries:
-      - 'livepocket.jp ポケモンカード 抽選 大阪'
-      - 'livepocket.jp ワンピースカード 抽選 大阪'
-      - 'livepocket ポケカ 抽選 梅田 OR なんば OR 日本橋 OR 天王寺 OR 心斎橋'
-      - 'x.com livepocket.jp/e ポケモンカード 抽選 大阪'
+      - 'site:x.com ポケモンカード 抽選 大阪 livepocket'
+      - 'site:x.com ワンピースカード 抽選 大阪 livepocket'
+      - 'site:x.com ポケカ 抽選 梅田 OR なんば OR 日本橋 OR 天王寺 OR 東住吉'
     # 抜粋にこの語があれば店舗名として表示（無ければ「店舗未確認」）
     known_stores:
       "古本市場 東住吉": "古本市場 東住吉店"
