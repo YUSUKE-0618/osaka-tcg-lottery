@@ -1,0 +1,148 @@
+# =============================================================
+# 情報源の設定ファイル
+#   - ここを編集するだけで情報源の追加・削除ができます。
+#   - enabled: false にすると、その情報源は実行されません（報告には「無効」と出ます）。
+#   - type の種類:
+#       livepocket   … LivePocket のキーワード検索 → 大阪市内の会場だけ取り込む
+#       html_links   … 公式サイトなどのページから「抽選」を含むリンクを拾い、詳細ページを読む
+#       qr_search    … 店頭QR方式の店舗。Web検索で LivePocket の申込URLを探す
+#       excluded     … 対象外（ログイン必須・CAPTCHA など）。報告にだけ理由を出す
+# =============================================================
+
+settings:
+  # アクセス間隔（秒）。全サイト共通で、この秒数より短い間隔ではアクセスしません。
+  min_interval_sec: 1.0
+  timeout_sec: 20
+  user_agent: "OsakaTCGLotteryWatcher/0.1 (personal info-only bot; no login, no apply)"
+  # 大阪市内判定に使う文字列（会場住所にこれが含まれれば大阪市内）
+  city_marker: "大阪市"
+  # エリア分類（住所・会場名に含まれる語 → エリア名）。上から順に判定。
+  areas:
+    - name: "梅田"
+      keywords: ["梅田", "角田町", "茶屋町", "芝田", "大深町", "曽根崎", "小松原町", "北区"]
+    - name: "天王寺・阿倍野"
+      keywords: ["阿倍野", "天王寺", "あべの"]
+    - name: "心斎橋"
+      keywords: ["心斎橋", "南船場", "西心斎橋", "東心斎橋"]
+    - name: "日本橋・なんば"
+      keywords: ["日本橋", "難波", "なんば", "浪速区", "千日前"]
+    - name: "東住吉"
+      keywords: ["東住吉"]
+  # 優先エリア以外の大阪市内はこの名前になります
+  other_area_name: "大阪市内その他"
+
+  # カテゴリ判定（タイトル・本文にどれかが含まれれば、そのカテゴリ）
+  categories:
+    ポケカ: ["ポケモンカード", "ポケカ", "Pokémon Card", "ポケモンカードゲーム"]
+    ワンピース: ["ワンピースカード", "ONE PIECEカード", "ONE PIECE カード", "ワンピカード", "ONE PIECE CARD"]
+
+sources:
+  # ---------------------------------------------------------
+  # 公式
+  # ---------------------------------------------------------
+  - id: pokemoncenter_online
+    name: "ポケモンセンターオンライン（お知らせ）"
+    type: html_links
+    enabled: true
+    url: "https://www.pokemoncenter-online.com/"
+    store: "ポケモンセンターオンライン"
+    area: "オンライン"
+    # リンク文字列にこれが全部含まれるものだけ拾う
+    link_must_contain: ["抽選"]
+    link_href_pattern: "/news/\\?id="
+    default_category: "ポケカ"
+    method: "Web申込（ポケモンセンターオンライン・要ログイン）"
+    follow_detail: true
+
+  - id: onepiece_official
+    name: "ONE PIECEカードゲーム公式（お知らせ）"
+    type: html_links
+    enabled: true
+    url: "https://www.onepiece-cardgame.com/news/"
+    store: "バンダイ公式"
+    area: "オンライン"
+    link_must_contain: ["抽選"]
+    link_href_pattern: ""
+    default_category: "ワンピース"
+    method: ""
+    follow_detail: true
+
+  - id: pokemoncenter_osaka
+    name: "ポケモンセンターオーサカ／オーサカDX（公式店舗ページ）"
+    type: html_links
+    enabled: true
+    # pokemon.co.jp の robots.txt でショップ配下が禁止されている場合、自動的にスキップされます
+    url: "https://www.pokemon.co.jp/shop/pokecen/osaka/"
+    store: "ポケモンセンターオーサカ"
+    area: "梅田"
+    link_must_contain: ["抽選"]
+    link_href_pattern: ""
+    default_category: "ポケカ"
+    method: ""
+    follow_detail: true
+
+  # ---------------------------------------------------------
+  # LivePocket（会場が大阪市内のものだけ取り込む）
+  # ---------------------------------------------------------
+  - id: livepocket
+    name: "LivePocket（キーワード検索）"
+    type: livepocket
+    enabled: true
+    keywords:
+      - "ポケモンカード"
+      - "ポケカ"
+      - "ワンピースカード"
+      - "ワンピース"
+      - "ONE PIECE"
+      - "キデイランド 大阪梅田"
+      - "駿河屋 日本橋"
+      - "ドラゴンスター 日本橋"
+    # 1キーワードあたり最大ページ数（1ページ20件）。検索結果の「(大阪府)」で絞ってから詳細を読みます
+    max_pages_per_keyword: 4
+    # 検索結果で「販売終了」「中止」になっているものは詳細を読みに行かない（アクセス削減）
+    skip_status: ["販売終了", "中止"]
+
+  # ---------------------------------------------------------
+  # 店頭QR方式の店舗（Web検索で LivePocket URL を探す）
+  #   match: LivePocket の会場名・販売元にこれが全部含まれれば、その店舗のURLとして登録
+  #   manual_period: 店頭で受付期間を確認したら手で書いておくと「要来店」行に表示されます
+  # ---------------------------------------------------------
+  - id: furu1_higashisumiyoshi
+    name: "古本市場 東住吉店（店頭QR）"
+    type: qr_search
+    enabled: true
+    store: "古本市場 東住吉店"
+    area: "東住吉"
+    match: ["古本市場", "東住吉"]
+    # LivePocket のサイト内検索（APIキー不要）。古本市場はタイトルに【店舗名】が入ることが多い
+    livepocket_keywords: ["古本市場 東住吉", "古本市場東住吉"]
+    # Web検索API（任意）で探すクエリ。X等に公開された QR の飛び先URLを拾う
+    queries:
+      - '"古本市場" "東住吉店" 抽選 livepocket.jp'
+      - '古本市場 東住吉 ポケモンカード 抽選 livepocket'
+      - '古本市場 東住吉 ワンピースカード 抽選 livepocket'
+    manual_period: ""
+
+  # ---------------------------------------------------------
+  # 対象外（理由を報告に出すだけ）
+  # ---------------------------------------------------------
+  - id: dragonstar_nipponbashi
+    name: "ドラゴンスター日本橋本店"
+    type: excluded
+    enabled: true
+    store: "ドラゴンスター日本橋本店"
+    reason: "抽選は会員サイト（ドラゴンスターモバイル会員）経由でログインが必要なため対象外。LivePocketに出た場合は livepocket 検索で拾います。"
+
+  - id: kiddyland_umeda
+    name: "キデイランド大阪梅田店"
+    type: excluded
+    enabled: true
+    store: "キデイランド大阪梅田店"
+    reason: "店舗独自の抽選ページは未確認。キデイランドは LivePocket で抽選を行う例があるため livepocket 検索（キーワード「キデイランド 大阪梅田」）で拾います。"
+
+  - id: surugaya_nipponbashi
+    name: "駿河屋 日本橋"
+    type: excluded
+    enabled: true
+    store: "駿河屋 日本橋"
+    reason: "店舗独自の抽選ページは未確認。駿河屋の店舗抽選は LivePocket の例があるため livepocket 検索（キーワード「駿河屋 日本橋」）で拾います。"

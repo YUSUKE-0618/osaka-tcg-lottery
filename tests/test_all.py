@@ -1,0 +1,265 @@
+from datetime import datetime, timedelta
+
+import pytest
+
+from conftest import FakeSession, fx
+from lottery.collectors import html_links, livepocket, qr_search
+from lottery.http import FetchBlocked, PoliteFetcher
+from lottery.models import METHOD_WEB, Lottery
+from lottery.search import BaseSearch, SearchHit
+from lottery.storage import Store, is_ended
+from lottery.textutil import JST, parse_range
+
+ROBOTS_OK = (200, "User-agent: *\nDisallow:\n")
+
+
+def fetcher_with(routes):
+    s = FakeSession(routes)
+    f = PoliteFetcher("TestBot/1.0", min_interval_sec=1.0, session=s)
+    f.min_interval = 0  # テストでは待たない（本番は1秒未満にできない）
+    return f, s
+
+
+# ---------- 日付 ----------
+def test_parse_range_full():
+    s, e = parse_range("2026年11月16日(月) 15:15 〜2026年11月23日(月) 23:59")
+    assert s == datetime(2026, 11, 16, 15, 15, tzinfo=JST)
+    assert e == datetime(2026, 11, 23, 23, 59, tzinfo=JST)
+
+
+def test_parse_range_end_without_year_uses_same_field_year():
+    s, e = parse_range("2026年12月28日(月) 10:00 〜 1月3日(日) 22:00")
+    assert e == datetime(2027, 1, 3, 22, 0, tzinfo=JST)
+
+
+def test_parse_range_typo_year_is_not_guessed():
+    # 終了の年が開始より前（サイト側の表記ミス）→ 終了は空にする
+    s, e = parse_range("2026/12/5(土)13:00～2025/12/6(日)18:59")
+    assert s is not None and e is None
+
+
+def test_parse_no_year_stays_empty():
+    assert parse_range("11/27(金)13:00～11/29(日)18:59") == (None, None)
+
+
+def test_japanese_time_format():
+    s, e = parse_range("2026年11月16日(月)告知開始後～2026年11月23日(月)23時59分まで")
+    assert e == datetime(2026, 11, 23, 23, 59, tzinfo=JST)
+
+
+# ---------- robots / ログイン ----------
+def test_robots_disallow_blocks_fetch():
+    f, s = fetcher_with({"https://ex.jp/robots.txt": (200, "User-agent: *\nDisallow: /shop/\n")})
+    with pytest.raises(FetchBlocked):
+        f.get("https://ex.jp/shop/osaka/")
+    assert s.calls == ["https://ex.jp/robots.txt"]  # 本体には一度もアクセスしていない
+
+
+def test_login_redirect_blocked():
+    class Redirect(FakeSession):
+        def get(self, url, **kw):
+            r = super().get(url, **kw)
+            if "secret" in url:
+                r.url = "https://ex.jp/login?next=/secret"
+                r.status_code = 200
+            return r
+    s = Redirect({"https://ex.jp/robots.txt": ROBOTS_OK})
+    f = PoliteFetcher("TestBot/1.0", session=s)
+    f.min_interval = 0
+    with pytest.raises(FetchBlocked, match="ログイン"):
+        f.get("https://ex.jp/secret")
+
+
+def test_min_interval_cannot_go_below_one_second():
+    assert PoliteFetcher("x", min_interval_sec=0.1).min_interval == 1.0
+
+
+# ---------- LivePocket ----------
+def lp_routes():
+    return {
+        "https://livepocket.jp/robots.txt": (200, "User-agent: *\n"),
+        "https://livepocket.jp/event/search*": fx("lp_search.html"),
+        "https://livepocket.jp/e/aaa11": fx("lp_event_aaa11.html"),
+        "https://livepocket.jp/e/bbb22": fx("lp_event_bbb22.html"),
+        "https://livepocket.jp/e/eee55": fx("lp_event_eee55.html"),
+    }
+
+
+def test_livepocket_search_parse():
+    cards = livepocket.parse_search(fx("lp_search.html"))
+    by = {c["url"].rsplit("/", 1)[1]: c for c in cards}
+    assert set(by) == {"aaa11", "bbb22", "ccc33", "ddd44", "eee55"}
+    assert by["ddd44"]["pref"] == "東京都"
+    assert by["ccc33"]["status"] == "販売終了"
+
+
+def test_livepocket_collect_osaka_city_only(settings):
+    f, s = fetcher_with(lp_routes())
+    src = {"id": "livepocket", "type": "livepocket", "keywords": ["ポケモンカード"],
+           "max_pages_per_keyword": 2, "skip_status": ["販売終了", "中止"]}
+    res = livepocket.collect(src, f, settings)
+    titles = {i.title: i for i in res.items}
+    # 高槻市（大阪市外）・東京・販売終了は入らない
+    assert len(res.items) == 2
+    a = titles["MEGA 拡張パック 『ハドウシーカー』抽選販売受付"]
+    assert a.category == "ポケカ"
+    assert a.area == "日本橋・なんば"
+    assert a.apply_end == datetime(2026, 12, 1, 23, 59, tzinfo=JST)
+    assert a.result_text.startswith("2026年12月2日")
+    assert a.apply_url == "https://livepocket.jp/e/aaa11"
+    assert "会員登録" in a.conditions
+    op = [i for i in res.items if i.category == "ワンピース"][0]
+    assert op.area == "梅田"
+    assert "https://livepocket.jp/e/ccc33" not in s.calls  # 販売終了は詳細を読まない
+    assert "https://livepocket.jp/e/ddd44" not in s.calls  # 大阪府以外も読まない
+
+
+# ---------- 公式 ----------
+def test_html_links_pco(settings):
+    f, _ = fetcher_with({
+        "https://www.pokemoncenter-online.com/robots.txt": ROBOTS_OK,
+        "https://www.pokemoncenter-online.com/": fx("pco_top.html"),
+        "https://www.pokemoncenter-online.com/news/?id=20261127": fx("pco_news_20261127.html"),
+        "https://www.pokemoncenter-online.com/news/?id=20261030": fx("pco_news_20261030.html"),
+    })
+    src = {"id": "pco", "url": "https://www.pokemoncenter-online.com/", "store": "ポケモンセンターオンライン",
+           "area": "オンライン", "link_must_contain": ["抽選"], "link_href_pattern": "/news/\\?id=",
+           "default_category": "ポケカ", "follow_detail": True}
+    res = html_links.collect(src, f, settings)
+    assert len(res.items) == 2  # 仮想待合室のお知らせ・ランディングページは除外
+    by = {i.source_url.rsplit("=", 1)[1]: i for i in res.items}
+    old = by["20261030"]
+    assert old.apply_end == datetime(2026, 11, 4, 16, 59, tzinfo=JST)
+    assert old.purchase_text.startswith("2026年11月11日")
+    new = by["20261127"]
+    assert new.apply_start is None and new.apply_end is None  # 期間は画像なので空のまま
+
+
+# ---------- 店頭QR ----------
+class FakeSearch(BaseSearch):
+    def __init__(self, hits):
+        super().__init__()
+        self.min_interval = 0
+        self.hits = hits
+
+    def search(self, q):
+        return self.hits
+
+
+def qr_src():
+    return {"id": "furu1", "store": "古本市場 東住吉店", "area": "東住吉",
+            "match": ["古本市場", "東住吉"], "queries": ["q1"], "manual_period": "12/1〜12/3（店頭掲示）"}
+
+
+def test_qr_search_registers_only_matching_store(settings):
+    f, _ = fetcher_with({
+        "https://livepocket.jp/robots.txt": (200, "User-agent: *\n"),
+        "https://livepocket.jp/e/qr001": fx("lp_event_qr.html"),
+        "https://livepocket.jp/e/qr999": fx("lp_event_other_store.html"),
+    })
+    hits = [SearchHit("https://x.com/furu1_xxx/status/1", "古本市場東住吉店", "抽選はこちら https://livepocket.jp/e/qr001"),
+            SearchHit("https://livepocket.jp/e/qr999", "古本市場 長吉長原店", "")]
+    res = qr_search.collect(qr_src(), f, settings, FakeSearch(hits))
+    assert len(res.items) == 1
+    it = res.items[0]
+    assert it.store == "古本市場 東住吉店" and it.apply_url == "https://livepocket.jp/e/qr001"
+    assert it.source_url == "https://x.com/furu1_xxx/status/1"
+    assert it.method_kind == METHOD_WEB
+    assert it.apply_end == datetime(2026, 11, 30, 22, 0, tzinfo=JST)
+    assert not res.qr_pending
+    assert any("別店舗" in n for n in res.notes)
+
+
+def test_qr_search_without_api_shows_store_visit(settings):
+    f, _ = fetcher_with({})
+    res = qr_search.collect(qr_src(), f, settings, None)
+    assert res.status == "skipped" and not res.items  # キーワードも検索APIも無い場合
+    assert res.qr_pending == [{"store": "古本市場 東住吉店", "area": "東住吉",
+                               "period": "12/1〜12/3（店頭掲示）", "source_id": "furu1"}]
+
+
+# ---------- 保存 ----------
+def test_store_dedup_and_first_seen(tmp_path):
+    st = Store(tmp_path / "t.db")
+    t0 = datetime(2026, 11, 27, 10, 0, tzinfo=JST)
+    lot = Lottery(title="A", store="S", apply_end=t0 + timedelta(days=1), apply_url="https://livepocket.jp/e/1")
+    assert st.upsert(lot, t0) is True
+    lot2 = Lottery(title="A", store="S", apply_end=t0 + timedelta(days=1),
+                   apply_url="https://livepocket.jp/e/1", result_text="12/2")
+    assert st.upsert(lot2, t0 + timedelta(hours=6)) is False
+    rows = st.all()
+    assert len(rows) == 1
+    assert rows[0].first_seen == t0
+    assert rows[0].result_text == "12/2"
+    assert is_ended(rows[0], t0 + timedelta(days=2))
+    assert not is_ended(rows[0], t0)
+
+
+# ---------- 全体（オフライン） ----------
+def test_end_to_end_offline(tmp_path, monkeypatch):
+    import main as app
+    routes = lp_routes()
+    routes.update({
+        "https://www.pokemoncenter-online.com/robots.txt": ROBOTS_OK,
+        "https://www.pokemoncenter-online.com/": fx("pco_top.html"),
+        "https://www.pokemoncenter-online.com/news/?id=20261127": fx("pco_news_20261127.html"),
+        "https://www.pokemoncenter-online.com/news/?id=20261030": fx("pco_news_20261030.html"),
+        "https://www.pokemon.co.jp/robots.txt": (200, "User-agent: *\nDisallow: /shop/\n"),
+        "https://www.onepiece-cardgame.com/robots.txt": ROBOTS_OK,
+        "https://www.onepiece-cardgame.com/news/": "<html><body><a href='/news/a.html'>禁止・制限カード</a></body></html>",
+    })
+    sess = FakeSession(routes)
+    orig = app.PoliteFetcher
+
+    def patched(*a, **k):
+        f = orig(*a, session=sess, **k)
+        f.min_interval = 0
+        return f
+    monkeypatch.setattr(app, "PoliteFetcher", patched)
+    monkeypatch.delenv("BRAVE_API_KEY", raising=False)
+    monkeypatch.delenv("GOOGLE_CSE_KEY", raising=False)
+    out = tmp_path / "docs"
+    assert app.main(["--db", str(tmp_path / "l.db"), "--out", str(out)]) == 0
+    html = (out / "index.html").read_text(encoding="utf-8")
+    assert "ハドウシーカー" in html and "古本市場 東住吉店" in html
+    import json
+    rep = {s["id"]: s for s in json.loads((out / "report.json").read_text(encoding="utf-8"))["sources"]}
+    assert rep["pokemoncenter_osaka"]["status"] == "blocked"
+    assert rep["livepocket"]["count"] == 2
+    assert rep["furu1_higashisumiyoshi"]["status"] == "ok"
+    assert rep["furu1_higashisumiyoshi"]["count"] == 0
+
+
+def test_livepocket_title_skips_logo_h1(settings):
+    html = "<html><head><title>ポケモンカード抽選のチケット情報｜LivePocket（ライブポケット）</title></head><body><h1>LivePocket</h1><main><div>会場</div><div>店 (大阪府)</div><div>大阪市北区梅田1-1</div></main></body></html>"
+    ev = livepocket.parse_event(html, "https://livepocket.jp/e/x", settings)
+    assert ev["title"] == "ポケモンカード抽選"
+
+
+def test_connection_error_is_error_not_blocked():
+    import requests
+    from lottery.http import FetchError
+
+    class Down(FakeSession):
+        def get(self, url, **kw):
+            raise requests.ConnectionError("Name or service not known")
+    f = PoliteFetcher("T", session=Down({}))
+    f.min_interval = 0
+    with pytest.raises(FetchError):
+        f.get("https://down.example/")
+
+
+def test_qr_livepocket_internal_search(settings):
+    search_html = """<html><body>
+    <a href="/e/qr001"><p>販売中</p><h3>【古本市場東住吉店】ポケモンカード 抽選</h3><p>2026年11月28日(土)</p><p>古本市場 東住吉店 (大阪府)</p></a>
+    <a href="/e/qr777"><p>販売中</p><h3>【古本市場市川鬼高店】ワンピースカードゲーム</h3><p>2026年12月1日(火)</p><p>古本市場市川鬼高店 (千葉県)</p></a>
+    </body></html>"""
+    f, s = fetcher_with({
+        "https://livepocket.jp/robots.txt": (200, ""),
+        "https://livepocket.jp/event/search*": search_html,
+        "https://livepocket.jp/e/qr001": fx("lp_event_qr.html"),
+    })
+    src = dict(qr_src(), livepocket_keywords=["古本市場 東住吉"], queries=[])
+    res = qr_search.collect(src, f, settings, None)
+    assert [i.apply_url for i in res.items] == ["https://livepocket.jp/e/qr001"]
+    assert "https://livepocket.jp/e/qr777" not in s.calls

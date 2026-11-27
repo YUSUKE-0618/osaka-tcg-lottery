@@ -1,0 +1,76 @@
+"""SQLite 保存。タイトル＋店舗＋締切日＋URLで重複排除し、初検出日時を保持する。"""
+from __future__ import annotations
+
+import json
+import sqlite3
+from datetime import datetime
+from pathlib import Path
+
+from .models import Lottery
+from .textutil import JST
+
+SCHEMA = """
+CREATE TABLE IF NOT EXISTS lotteries (
+  key TEXT PRIMARY KEY,
+  data TEXT NOT NULL,
+  first_seen TEXT NOT NULL,
+  last_seen TEXT NOT NULL
+);
+"""
+
+_DT_FIELDS = ("apply_start", "apply_end", "first_seen", "last_seen")
+
+
+def _to_lottery(d: dict) -> Lottery:
+    d = dict(d)
+    for k in _DT_FIELDS:
+        v = d.get(k)
+        d[k] = datetime.fromisoformat(v) if v else None
+    return Lottery(**d)
+
+
+class Store:
+    def __init__(self, path: str | Path):
+        Path(path).parent.mkdir(parents=True, exist_ok=True)
+        self.conn = sqlite3.connect(str(path))
+        self.conn.execute(SCHEMA)
+
+    def upsert(self, lot: Lottery, now: datetime) -> bool:
+        """新規なら True。既存なら値を更新（空でない値だけ上書き）し、first_seen は保持。"""
+        key = lot.dedup_key()
+        row = self.conn.execute("SELECT data, first_seen FROM lotteries WHERE key=?", (key,)).fetchone()
+        if row:
+            old = json.loads(row[0])
+            new = lot.to_dict()
+            merged = {k: (new[k] if new.get(k) not in ("", None, {}) else old.get(k, new[k])) for k in new}
+            merged["first_seen"] = row[1]
+            merged["last_seen"] = now.isoformat()
+            self.conn.execute("UPDATE lotteries SET data=?, last_seen=? WHERE key=?",
+                              (json.dumps(merged, ensure_ascii=False), now.isoformat(), key))
+            return False
+        lot.first_seen = now
+        lot.last_seen = now
+        self.conn.execute("INSERT INTO lotteries(key, data, first_seen, last_seen) VALUES (?,?,?,?)",
+                          (key, json.dumps(lot.to_dict(), ensure_ascii=False),
+                           now.isoformat(), now.isoformat()))
+        return True
+
+    def all(self) -> list[Lottery]:
+        rows = self.conn.execute("SELECT data FROM lotteries").fetchall()
+        return [_to_lottery(json.loads(r[0])) for r in rows]
+
+    def commit(self):
+        self.conn.commit()
+
+    def close(self):
+        self.conn.commit()
+        self.conn.close()
+
+
+ENDED_WORDS = ("販売終了", "受付終了", "中止")
+
+
+def is_ended(lot: Lottery, now: datetime) -> bool:
+    if lot.apply_end and lot.apply_end < now:
+        return True
+    return lot.status_text in ENDED_WORDS
