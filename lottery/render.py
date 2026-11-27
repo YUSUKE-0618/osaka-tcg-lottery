@@ -133,7 +133,7 @@ const DATA = __DATA__;
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl = u => /^https?:\/\//.test(u || "") ? u : "";
-const AREA_ORDER = ["天王寺・阿倍野","梅田","心斎橋","日本橋・なんば","東住吉","大阪市内その他","オンライン"];
+const AREA_ORDER = ["天王寺・阿倍野","梅田","心斎橋","日本橋・なんば","東住吉","大阪市内その他","八尾（大阪市外）","堺・鳳（大阪市外）","オンライン"];
 const areas = [...new Set(DATA.rows.map(r => r.area).filter(Boolean))]
   .sort((a,b) => { const i = x => { const k = AREA_ORDER.indexOf(x); return k < 0 ? 99 : k; }; return i(a) - i(b); });
 for (const a of areas) { const o = document.createElement("option"); o.textContent = a; $("#farea").appendChild(o); }

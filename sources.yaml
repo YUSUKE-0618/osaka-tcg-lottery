@@ -174,18 +174,48 @@ sources:
       - 'イオンスタイルオンライン ワンピースカード 抽選'
     stale_days: 7
 
-  - id: itoyokado
-    name: "イトーヨーカドー／アリオ（ネット通販・店舗抽選）"
+  # イトーヨーカドー／アリオは3店舗に絞る（八尾・鳳は大阪市外だが対象にする）
+  #   店頭QR→LivePocket の抽選が多いので、livepocket を含むクエリで探す
+  - id: itoyokado_abeno
+    name: "イトーヨーカドー あべの店"
     type: web_search
     enabled: true
-    store: "イトーヨーカドー／アリオ"
-    area: "オンライン"
+    store: "イトーヨーカドー あべの店"
+    area: "天王寺・阿倍野"
     method: ""
     queries_per_run: 1
-    must_contain_any: ["ヨーカドー", "アリオ"]
+    must_contain_any: ["あべの", "阿倍野"]
     queries:
-      - 'イトーヨーカドー ネット通販 ポケモンカード 抽選'
-      - 'イトーヨーカドー アリオ ワンピースカード 抽選'
+      - 'イトーヨーカドー あべの ポケモンカード 抽選'
+      - 'イトーヨーカドー あべの 抽選 livepocket'
+    stale_days: 7
+
+  - id: ario_yao
+    name: "アリオ八尾（イトーヨーカドー）"
+    type: web_search
+    enabled: true
+    store: "アリオ八尾"
+    area: "八尾（大阪市外）"
+    method: ""
+    queries_per_run: 1
+    must_contain_any: ["八尾"]
+    queries:
+      - 'アリオ八尾 ポケモンカード 抽選'
+      - 'アリオ八尾 抽選 livepocket'
+    stale_days: 7
+
+  - id: ario_otori
+    name: "アリオ鳳（イトーヨーカドー）"
+    type: web_search
+    enabled: true
+    store: "アリオ鳳"
+    area: "堺・鳳（大阪市外）"
+    method: ""
+    queries_per_run: 1
+    must_contain_any: ["鳳"]
+    queries:
+      - 'アリオ鳳 ポケモンカード 抽選'
+      - 'アリオ鳳 抽選 livepocket'
     stale_days: 7
 
   - id: biccamera_namba
