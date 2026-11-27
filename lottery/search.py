@@ -54,7 +54,7 @@ class BraveSearch(BaseSearch):
     def search(self, query: str) -> list[SearchHit]:
         self._throttle()
         r = requests.get(self.URL, params={"q": query, "count": 20, "country": "JP",
-                                           "search_lang": "jp", "freshness": "pm"},
+                                           "search_lang": "jp", "freshness": "pw"},
                          headers={"X-Subscription-Token": self.key, "Accept": "application/json"},
                          timeout=self.timeout)
         r.raise_for_status()
@@ -77,7 +77,7 @@ class GoogleCSE(BaseSearch):
     def search(self, query: str) -> list[SearchHit]:
         self._throttle()
         r = requests.get(self.URL, params={"key": self.key, "cx": self.cx, "q": query,
-                                           "num": 10, "lr": "lang_ja", "dateRestrict": "m1"},
+                                           "num": 10, "lr": "lang_ja", "dateRestrict": "w1"},
                          timeout=self.timeout)
         r.raise_for_status()
         return [SearchHit(it.get("link", ""), it.get("title", ""), it.get("snippet", ""))

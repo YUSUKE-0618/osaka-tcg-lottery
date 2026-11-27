@@ -26,6 +26,19 @@ _PERIOD_HINT = re.compile(r"(?:抽選受付期間|応募受付期間|抽選申�
                           r"[はがを:：\s]*(\d[^。]{4,60})")
 
 
+# まとめ記事・解説記事・結果報告など「今申し込める抽選の告知」ではないものを外す語（タイトルに含まれたら除外）
+DEFAULT_NOISE_WORDS = [
+    "まとめ", "解説", "方法", "とは", "徹底", "攻略", "当選率", "倍率", "相場", "在庫", "再販",
+    "結果", "当落", "アンケート", "確認", "いつ", "買う", "比較", "ランキング", "おすすめ", "オリパ",
+    "一覧", "最新情報", "入荷", "予約・", "速報まとめ",
+]
+
+
+def is_noise(title: str, words: list[str] | None = None) -> bool:
+    t = nfkc(title)
+    return any(nfkc(w) in t for w in (words if words is not None else DEFAULT_NOISE_WORDS))
+
+
 def pick_queries(queries: list[str], per_run: int, slot: int) -> list[str]:
     """クエリが多い場合は実行ごとに順番に回す（検索APIの使用回数を抑える）。"""
     if per_run <= 0 or len(queries) <= per_run:
@@ -64,14 +77,18 @@ def collect(src: dict, fetcher: PoliteFetcher, settings: dict,
             res.notes.append(f"検索失敗「{q}」: {type(e).__name__}: {str(e)[:120]}")
             continue
         res.notes.append(f"検索「{q}」: {len(hits)} 件")
+        noise = settings.get("search_noise_words", DEFAULT_NOISE_WORDS)
         for h in hits:
             text = nfkc(f"{h.title} {h.snippet}")
             if "抽選" not in text:
                 continue
+            if is_noise(h.title, noise):
+                continue
             category = detect_category(text, cats)
             if not category:
                 continue
-            if must_any and not any(m in text or m in nfkc(h.url) for m in must_any):
+            # 店舗名はタイトルかURLにあるものだけ（抜粋に他店と並んで出てくるだけの記事を除く）
+            if must_any and not any(m in nfkc(h.title) or m in nfkc(h.url) for m in must_any):
                 continue
             lp_urls = extract_livepocket_urls(h.url + " " + h.snippet)
             if need_lp and not lp_urls:

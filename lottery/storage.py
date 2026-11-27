@@ -57,6 +57,16 @@ class Store:
                            now.isoformat(), now.isoformat()))
         return True
 
+    def prune(self, should_delete) -> int:
+        """条件に合う保存済みデータを消す（絞り込み条件を変えたときの掃除用）。"""
+        rows = self.conn.execute("SELECT key, data FROM lotteries").fetchall()
+        n = 0
+        for key, data in rows:
+            if should_delete(_to_lottery(json.loads(data))):
+                self.conn.execute("DELETE FROM lotteries WHERE key=?", (key,))
+                n += 1
+        return n
+
     def all(self) -> list[Lottery]:
         rows = self.conn.execute("SELECT data FROM lotteries").fetchall()
         return [_to_lottery(json.loads(r[0])) for r in rows]

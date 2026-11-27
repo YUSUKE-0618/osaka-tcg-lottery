@@ -319,7 +319,7 @@ def test_web_search_x_livepocket_osaka_only(settings):
 
 
 def test_web_search_chain_store_and_no_year_dates(settings):
-    hits = [SearchHit("https://news.example/bic", "ビックカメラ なんば店でポケモンカード抽選",
+    hits = [SearchHit("https://news.example/bic", "ビックカメラなんば店でポケモンカード抽選",
                       "ビックカメラなんば店で抽選。応募期間は12月1日~12月3日まで、店頭レジにて"),
             SearchHit("https://news.example/other", "ビックカメラ AKIBA ポケモンカード 抽選", "AKIBA店のみ")]
     src = {"id": "bic", "store": "ビックカメラ なんば店", "area": "日本橋・なんば", "method_kind": "store",
@@ -358,3 +358,14 @@ def test_stale_deadline_not_extended(tmp_path):
     b = Lottery(title="A", store="S", source_url="u", extra={"stale_after": (t0 + timedelta(days=14)).isoformat()})
     st.upsert(b, t0 + timedelta(days=7))
     assert st.all()[0].extra["stale_after"] == (t0 + timedelta(days=7)).isoformat()
+
+
+def test_web_search_drops_summary_articles(settings):
+    hits = [SearchHit("https://nyuka-now.com/a", "【11月26日更新】ポケモンカード 30th BOXの抽選予約・先着販売・在庫あり",
+                      "ヨドバシ イオン ポケモンカード 抽選"),
+            SearchHit("https://torecamap.co.jp/b", "【ポケカ】イオンの抽選方法や当選率を解説", "イオン ポケモンカード 抽選"),
+            SearchHit("https://x.com/p/status/1", "ポケモンカード抽選予約速報 on X: 【ポケカ抽選情報】 イオンスタイルオンラインにて",
+                      "イオンスタイルオンラインにてポケモンカード 抽選販売 受付開始")]
+    src = {"id": "aeon", "store": "イオンスタイルオンライン", "queries": ["q"], "must_contain_any": ["イオン"]}
+    res = web_search.collect(src, None, settings, FakeSearch(hits), [6])
+    assert [i.source_url for i in res.items] == ["https://x.com/p/status/1"]

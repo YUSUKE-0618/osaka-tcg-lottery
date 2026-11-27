@@ -89,6 +89,12 @@ def main(argv=None) -> int:
             print(f"[{src['id']}] {r.status} 取得 {len(r.items)} 件（新規 {new}） {r.reason}", flush=True)
         print(f"HTTPリクエスト数: {fetcher.request_count}")
 
+    # Web検索由来のデータは、今の絞り込み条件（ノイズ語）に合わなくなったものを消す
+    ws_ids = {s["id"] for s in cfg["sources"] if s["type"] == "web_search"}
+    noise = settings.get("search_noise_words", web_search.DEFAULT_NOISE_WORDS)
+    removed = store.prune(lambda l: l.source_id in ws_ids and web_search.is_noise(l.title, noise))
+    if removed:
+        print(f"絞り込み条件に合わないWeb検索データを {removed} 件削除")
     lots = store.all()
     qr_pending = [p for r in results for p in r.qr_pending]
     report = [r.summary() for r in results]
