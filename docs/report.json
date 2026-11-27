@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T00:12:10.529346+09:00",
+ "generated_at": "2026-11-28T00:14:32.213365+09:00",
  "sources": [
   {
    "id": "pokemoncenter_online",
@@ -36,19 +36,11 @@
   {
    "id": "livepocket",
    "name": "LivePocket（キーワード検索）",
-   "status": "error",
+   "status": "blocked",
    "count": 0,
-   "reason": "検索ページを取得できませんでした: 検索「ドラゴンスター 日本橋」: HTTP 202 / 0文字 / title=- / イベント 0 件",
+   "reason": "LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
    "notes": [
-    "新規 0 件",
-    "検索「ポケモンカード」: HTTP 202 / 0文字 / title=- / イベント 0 件",
-    "検索「ポケカ」: HTTP 202 / 0文字 / title=- / イベント 0 件",
-    "検索「ワンピースカード」: HTTP 202 / 0文字 / title=- / イベント 0 件",
-    "検索「ワンピース」: HTTP 202 / 0文字 / title=- / イベント 0 件",
-    "検索「ONE PIECE」: HTTP 202 / 0文字 / title=- / イベント 0 件",
-    "検索「キデイランド 大阪梅田」: HTTP 202 / 0文字 / title=- / イベント 0 件",
-    "検索「駿河屋 日本橋」: HTTP 202 / 0文字 / title=- / イベント 0 件",
-    "検索「ドラゴンスター 日本橋」: HTTP 202 / 0文字 / title=- / イベント 0 件"
+    "新規 0 件"
    ]
   },
   {
@@ -59,8 +51,7 @@
    "reason": "申込URL未検出（Web検索APIは未設定）。要来店（店頭QR）として表示",
    "notes": [
     "新規 0 件",
-    "検索「古本市場 東住吉」: HTTP 202 / 0文字 / title=- / イベント 0 件",
-    "検索「古本市場東住吉」: HTTP 202 / 0文字 / title=- / イベント 0 件",
+    "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "LivePocket内検索の候補 0 件",
     "検索API未設定（BRAVE_API_KEY または GOOGLE_CSE_KEY/GOOGLE_CSE_CX）のためWeb検索はスキップ"
    ]
