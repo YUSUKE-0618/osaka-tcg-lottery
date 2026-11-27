@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T00:29:05.885507+09:00",
+ "generated_at": "2026-11-28T01:52:35.638132+09:00",
  "sources": [
   {
    "id": "pokemoncenter_online",
@@ -48,12 +48,16 @@
    "name": "古本市場 東住吉店（店頭QR）",
    "status": "ok",
    "count": 0,
-   "reason": "申込URL未検出（Web検索APIは未設定）。要来店（店頭QR）として表示",
+   "reason": "申込URL未検出。要来店（店頭QR）として表示",
    "notes": [
     "新規 0 件",
     "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "LivePocket内検索の候補 0 件",
-    "検索API未設定（BRAVE_API_KEY または GOOGLE_CSE_KEY/GOOGLE_CSE_CX）のためWeb検索はスキップ"
+    "Web検索の候補 4 件",
+    "https://livepocket.jp/e/h0xze: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/zeiza: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/9pof30gfr: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/gdpb9: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
    ]
   },
   {
@@ -77,93 +81,125 @@
    ]
   },
   {
-   "id": "dragonstar_nipponbashi",
-   "name": "ドラゴンスター 日本橋本店",
-   "status": "skipped",
-   "count": 0,
-   "reason": "検索API未設定（BRAVE_API_KEY または GOOGLE_CSE_KEY/GOOGLE_CSE_CX）",
-   "notes": [
-    "新規 0 件"
-   ]
-  },
-  {
-   "id": "hareruya2",
-   "name": "晴れる屋2（通販抽選・LivePocket）",
-   "status": "skipped",
-   "count": 0,
-   "reason": "検索API未設定（BRAVE_API_KEY または GOOGLE_CSE_KEY/GOOGLE_CSE_CX）",
-   "notes": [
-    "新規 0 件"
-   ]
-  },
-  {
    "id": "x_livepocket",
    "name": "X等で公開された LivePocket 抽選URL（大阪）",
-   "status": "skipped",
+   "status": "ok",
    "count": 0,
-   "reason": "検索API未設定（BRAVE_API_KEY または GOOGLE_CSE_KEY/GOOGLE_CSE_CX）",
+   "reason": "",
    "notes": [
-    "新規 0 件"
+    "新規 0 件",
+    "検索「livepocket.jp ポケモンカード 抽選 大阪」: 20 件",
+    "検索「livepocket.jp ワンピースカード 抽選 大阪」: 20 件"
    ]
   },
   {
    "id": "yodobashi",
    "name": "ヨドバシ・ドット・コム（Web抽選）",
-   "status": "skipped",
-   "count": 0,
-   "reason": "検索API未設定（BRAVE_API_KEY または GOOGLE_CSE_KEY/GOOGLE_CSE_CX）",
+   "status": "ok",
+   "count": 14,
+   "reason": "",
    "notes": [
-    "新規 0 件"
+    "新規 14 件",
+    "検索「ヨドバシ・ドット・コム ポケモンカード 抽選販売」: 20 件"
    ]
   },
   {
    "id": "aeon",
    "name": "イオンスタイルオンライン（Web抽選）",
-   "status": "skipped",
-   "count": 0,
-   "reason": "検索API未設定（BRAVE_API_KEY または GOOGLE_CSE_KEY/GOOGLE_CSE_CX）",
+   "status": "ok",
+   "count": 18,
+   "reason": "",
    "notes": [
-    "新規 0 件"
+    "新規 18 件",
+    "検索「イオンスタイルオンライン ポケモンカード 抽選」: 20 件"
    ]
   },
   {
-   "id": "itoyokado",
-   "name": "イトーヨーカドー／アリオ（ネット通販・店舗抽選）",
-   "status": "skipped",
+   "id": "itoyokado_abeno",
+   "name": "イトーヨーカドー あべの店",
+   "status": "ok",
    "count": 0,
-   "reason": "検索API未設定（BRAVE_API_KEY または GOOGLE_CSE_KEY/GOOGLE_CSE_CX）",
+   "reason": "",
    "notes": [
-    "新規 0 件"
+    "新規 0 件",
+    "検索「イトーヨーカドー あべの ポケモンカード 抽選」: 20 件"
+   ]
+  },
+  {
+   "id": "ario_yao",
+   "name": "アリオ八尾（イトーヨーカドー）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "検索「アリオ八尾 ポケモンカード 抽選」: 20 件"
+   ]
+  },
+  {
+   "id": "ario_otori",
+   "name": "アリオ鳳（イトーヨーカドー）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
    ]
   },
   {
    "id": "biccamera_namba",
    "name": "ビックカメラ なんば店（店頭レジ受付）",
-   "status": "skipped",
+   "status": "ok",
    "count": 0,
-   "reason": "検索API未設定（BRAVE_API_KEY または GOOGLE_CSE_KEY/GOOGLE_CSE_CX）",
+   "reason": "",
    "notes": [
-    "新規 0 件"
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
    ]
   },
   {
    "id": "geo",
    "name": "ゲオ（Web抽選・店舗受取）",
-   "status": "skipped",
+   "status": "ok",
    "count": 0,
-   "reason": "検索API未設定（BRAVE_API_KEY または GOOGLE_CSE_KEY/GOOGLE_CSE_CX）",
+   "reason": "",
    "notes": [
-    "新規 0 件"
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
    ]
   },
   {
    "id": "yamada",
    "name": "ヤマダデンキ（アプリ抽選）",
-   "status": "skipped",
+   "status": "ok",
    "count": 0,
-   "reason": "検索API未設定（BRAVE_API_KEY または GOOGLE_CSE_KEY/GOOGLE_CSE_CX）",
+   "reason": "",
    "notes": [
-    "新規 0 件"
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "dragonstar_nipponbashi",
+   "name": "ドラゴンスター 日本橋本店",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "hareruya2",
+   "name": "晴れる屋2（通販抽選・LivePocket）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
    ]
   }
  ],
