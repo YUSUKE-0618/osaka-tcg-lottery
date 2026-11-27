@@ -116,6 +116,8 @@ class PoliteFetcher:
             ok, reason = self.allowed(final)
             if not ok:
                 raise FetchBlocked(f"転送先が {reason}")
+        if r.headers.get("x-amzn-waf-action") or (r.status_code == 202 and not r.text.strip()):
+            raise FetchBlocked("ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）")
         if _LOGIN_PATH.search(urlparse(final).path):
             raise FetchBlocked("ログインページに転送された（ログイン必須ページは対象外）")
         if r.status_code >= 400:

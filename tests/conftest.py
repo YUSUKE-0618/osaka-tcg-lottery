@@ -16,6 +16,7 @@ class FakeResp:
     def __init__(self, url, status, text):
         self.url, self.status_code, self.text = url, status, text
         self.encoding = "utf-8"
+        self.headers = {}
         self.apparent_encoding = "utf-8"
 
 

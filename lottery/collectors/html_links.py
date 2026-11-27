@@ -8,8 +8,10 @@ from bs4 import BeautifulSoup
 
 from ..http import FetchBlocked, FetchError, PoliteFetcher
 from ..models import METHOD_WEB, Lottery
-from ..textutil import (detect_category, label_value, nfkc, page_lines,
-                        parse_range, shorten)
+from datetime import timedelta
+
+from ..textutil import (JST, detect_category, label_value, nfkc, page_lines,
+                        parse_one, parse_range, shorten)
 from .base import SourceResult
 
 _LP_LINK = re.compile(r"https?://livepocket\.jp/e/[A-Za-z0-9_\-]+")
@@ -87,6 +89,22 @@ def collect(src: dict, fetcher: PoliteFetcher, settings: dict) -> SourceResult:
             res.notes.append(f"カテゴリ判定できず除外: {title}")
             continue
         apply_url = detail["livepocket"][0] if len(detail["livepocket"]) == 1 else ""
+        # 掲載日（URLの id=YYYYMMDD か、リンク文字列先頭の日付）。締切が取れない記事の終了判定に使う
+        extra = {}
+        m = re.search(r"(20\d{2})(\d{2})(\d{2})", href)
+        published = None
+        if m:
+            try:
+                from datetime import datetime
+                published = datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)), tzinfo=JST)
+            except ValueError:
+                published = None
+        if published is None and link_title != link_text:
+            published = parse_one(link_text[: len(link_text) - len(link_title)])
+        if published:
+            extra["published"] = published.isoformat()
+            if detail["end"] is None:
+                extra["stale_after"] = (published + timedelta(days=int(src.get("stale_days", 14)))).isoformat()
         res.items.append(Lottery(
             category=category,
             title=shorten(title, 120),
@@ -102,5 +120,6 @@ def collect(src: dict, fetcher: PoliteFetcher, settings: dict) -> SourceResult:
             apply_url=apply_url,
             source_url=href,
             source_id=src["id"],
+            extra=extra,
         ))
     return res

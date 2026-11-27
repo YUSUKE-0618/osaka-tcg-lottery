@@ -270,3 +270,26 @@ def test_label_not_matched_inside_sentence():
     lines = ["応募期間を過ぎての応募はお受けできません。", "応募期間", "2026年12月1日(火)10:00～2026年12月7日(月)23:59"]
     assert label_value(lines, ["応募期間"]).startswith("2026年12月1日")
     assert label_value(["応募期間を過ぎての応募は不可"], ["応募期間"]) == ""
+
+
+def test_waf_challenge_is_blocked():
+    f, _ = fetcher_with({"https://livepocket.jp/robots.txt": (200, ""),
+                         "https://livepocket.jp/event/search*": (202, "")})
+    with pytest.raises(FetchBlocked, match="WAF"):
+        f.get("https://livepocket.jp/event/search")
+
+
+def test_pco_old_news_without_deadline_becomes_ended(settings):
+    f, _ = fetcher_with({
+        "https://www.pokemoncenter-online.com/robots.txt": ROBOTS_OK,
+        "https://www.pokemoncenter-online.com/": fx("pco_top.html"),
+        "https://www.pokemoncenter-online.com/news/?id=20261127": fx("pco_news_20261127.html"),
+        "https://www.pokemoncenter-online.com/news/?id=20261030": "<html><body><h1>x</h1></body></html>",
+    })
+    src = {"id": "pco", "url": "https://www.pokemoncenter-online.com/", "link_href_pattern": "/news/\\?id=",
+           "default_category": "ポケカ", "stale_days": 14}
+    res = html_links.collect(src, f, settings)
+    by = {i.source_url.rsplit("=", 1)[1]: i for i in res.items}
+    now = datetime(2026, 11, 28, 0, 0, tzinfo=JST)
+    assert is_ended(by["20261030"], now)        # 10/30掲載・締切不明 → 14日超で終了
+    assert not is_ended(by["20261127"], now)    # 11/27掲載 → まだ表示

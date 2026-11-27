@@ -71,4 +71,8 @@ ENDED_WORDS = ("販売終了", "受付終了", "中止")
 def is_ended(lot: Lottery, now: datetime) -> bool:
     if lot.apply_end and lot.apply_end < now:
         return True
+    # 締切が取れない記事は、掲載から stale_days 日（既定14日）で終了扱い
+    stale = (lot.extra or {}).get("stale_after")
+    if not lot.apply_end and stale and datetime.fromisoformat(stale) < now:
+        return True
     return lot.status_text in ENDED_WORDS

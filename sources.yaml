@@ -53,6 +53,8 @@ sources:
     default_category: "ポケカ"
     method: "Web申込（ポケモンセンターオンライン・要ログイン）"
     follow_detail: true
+    # 締切が取れない（期間が画像の）お知らせは、掲載日からこの日数で「終了」扱い
+    stale_days: 14
 
   - id: onepiece_official
     name: "ONE PIECEカードゲーム公式（お知らせ）"
