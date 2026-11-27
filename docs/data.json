@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/28(土) 01:57",
+ "generated_at": "2026/11/28(土) 04:18",
  "rows": [
   {
    "category": "ポケカ",
@@ -189,8 +189,13 @@
     "新規 0 件",
     "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 1 件",
-    "https://livepocket.jp/e/qrbnh: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
+    "Web検索の候補 6 件",
+    "https://livepocket.jp/e/qrbnh: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/yf9jp: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/bj-li: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/b24bx: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/bcc-nsp: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/gnkv2: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
    ]
   },
   {
@@ -215,14 +220,14 @@
   },
   {
    "id": "x_livepocket",
-   "name": "X等で公開された LivePocket 抽選URL（大阪）",
+   "name": "Xの抽選告知（大阪・LivePocket URL）",
    "status": "ok",
    "count": 0,
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「livepocket.jp ポケモンカード 抽選 大阪」: 20 件",
-    "検索「livepocket.jp ワンピースカード 抽選 大阪」: 20 件"
+    "検索「site:x.com ポケカ 抽選 梅田 OR なんば OR 日本橋 OR 天王寺 OR 東住吉」: 3 件",
+    "検索「site:x.com ポケモンカード 抽選 大阪 livepocket」: 20 件"
    ]
   },
   {
@@ -243,7 +248,7 @@
    "count": 2,
    "reason": "",
    "notes": [
-    "新規 2 件",
+    "新規 0 件",
     "検索「イオンスタイルオンライン ポケモンカード 抽選」: 20 件"
    ]
   },
