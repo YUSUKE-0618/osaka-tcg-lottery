@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/28(土) 00:08",
+ "generated_at": "2026/11/28(土) 00:12",
  "rows": [
   {
    "category": "ポケカ",
@@ -9,7 +9,7 @@
    "start": "",
    "end": "",
    "end_ts": null,
-   "period_text": "を過ぎての応募や、上記以外の方法での応募はお受けできません。",
+   "period_text": "",
    "result": "",
    "purchase": "",
    "method": "Web申込（ポケモンセンターオンライン・要ログイン）",
@@ -30,7 +30,7 @@
    "start": "",
    "end": "",
    "end_ts": null,
-   "period_text": "を過ぎての応募や、上記以外の方法での応募はお受けできません。",
+   "period_text": "",
    "result": "",
    "purchase": "",
    "method": "Web申込（ポケモンセンターオンライン・要ログイン）",
@@ -51,7 +51,7 @@
    "start": "",
    "end": "",
    "end_ts": null,
-   "period_text": "を過ぎての応募や、上記以外の方法での応募はお受けできません。",
+   "period_text": "",
    "result": "",
    "purchase": "",
    "method": "Web申込（ポケモンセンターオンライン・要ログイン）",
@@ -72,7 +72,7 @@
    "start": "",
    "end": "",
    "end_ts": null,
-   "period_text": "を過ぎての応募や、上記以外の方法での応募はお受けできません。",
+   "period_text": "",
    "result": "",
    "purchase": "",
    "method": "Web申込（ポケモンセンターオンライン・要ログイン）",
@@ -102,7 +102,7 @@
    "count": 4,
    "reason": "",
    "notes": [
-    "新規 4 件",
+    "新規 0 件",
     "「抽選」を含むリンク 4 件"
    ]
   },
@@ -120,23 +120,29 @@
   {
    "id": "pokemoncenter_osaka",
    "name": "ポケモンセンターオーサカ／オーサカDX（公式店舗ページ）",
-   "status": "ok",
+   "status": "excluded",
    "count": 0,
-   "reason": "",
+   "reason": "pokemon.co.jp の robots.txt で店舗ページ（/shop/）が禁止されているため取得しない",
    "notes": [
-    "新規 0 件",
-    "「抽選」を含むリンク 0 件"
+    "新規 0 件"
    ]
   },
   {
    "id": "livepocket",
    "name": "LivePocket（キーワード検索）",
-   "status": "ok",
+   "status": "error",
    "count": 0,
-   "reason": "",
+   "reason": "検索ページを取得できませんでした: 検索「ドラゴンスター 日本橋」: HTTP 202 / 0文字 / title=- / イベント 0 件",
    "notes": [
     "新規 0 件",
-    "検索ヒット 0 件（うち大阪府 0 件）"
+    "検索「ポケモンカード」: HTTP 202 / 0文字 / title=- / イベント 0 件",
+    "検索「ポケカ」: HTTP 202 / 0文字 / title=- / イベント 0 件",
+    "検索「ワンピースカード」: HTTP 202 / 0文字 / title=- / イベント 0 件",
+    "検索「ワンピース」: HTTP 202 / 0文字 / title=- / イベント 0 件",
+    "検索「ONE PIECE」: HTTP 202 / 0文字 / title=- / イベント 0 件",
+    "検索「キデイランド 大阪梅田」: HTTP 202 / 0文字 / title=- / イベント 0 件",
+    "検索「駿河屋 日本橋」: HTTP 202 / 0文字 / title=- / イベント 0 件",
+    "検索「ドラゴンスター 日本橋」: HTTP 202 / 0文字 / title=- / イベント 0 件"
    ]
   },
   {
@@ -147,6 +153,8 @@
    "reason": "申込URL未検出（Web検索APIは未設定）。要来店（店頭QR）として表示",
    "notes": [
     "新規 0 件",
+    "検索「古本市場 東住吉」: HTTP 202 / 0文字 / title=- / イベント 0 件",
+    "検索「古本市場東住吉」: HTTP 202 / 0文字 / title=- / イベント 0 件",
     "LivePocket内検索の候補 0 件",
     "検索API未設定（BRAVE_API_KEY または GOOGLE_CSE_KEY/GOOGLE_CSE_CX）のためWeb検索はスキップ"
    ]
