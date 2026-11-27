@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T00:14:32.213365+09:00",
+ "generated_at": "2026-11-28T00:29:05.885507+09:00",
  "sources": [
   {
    "id": "pokemoncenter_online",
@@ -57,16 +57,6 @@
    ]
   },
   {
-   "id": "dragonstar_nipponbashi",
-   "name": "ドラゴンスター日本橋本店",
-   "status": "excluded",
-   "count": 0,
-   "reason": "抽選は会員サイト（ドラゴンスターモバイル会員）経由でログインが必要なため対象外。LivePocketに出た場合は livepocket 検索で拾います。",
-   "notes": [
-    "新規 0 件"
-   ]
-  },
-  {
    "id": "kiddyland_umeda",
    "name": "キデイランド大阪梅田店",
    "status": "excluded",
@@ -82,6 +72,96 @@
    "status": "excluded",
    "count": 0,
    "reason": "店舗独自の抽選ページは未確認。駿河屋の店舗抽選は LivePocket の例があるため livepocket 検索（キーワード「駿河屋 日本橋」）で拾います。",
+   "notes": [
+    "新規 0 件"
+   ]
+  },
+  {
+   "id": "dragonstar_nipponbashi",
+   "name": "ドラゴンスター 日本橋本店",
+   "status": "skipped",
+   "count": 0,
+   "reason": "検索API未設定（BRAVE_API_KEY または GOOGLE_CSE_KEY/GOOGLE_CSE_CX）",
+   "notes": [
+    "新規 0 件"
+   ]
+  },
+  {
+   "id": "hareruya2",
+   "name": "晴れる屋2（通販抽選・LivePocket）",
+   "status": "skipped",
+   "count": 0,
+   "reason": "検索API未設定（BRAVE_API_KEY または GOOGLE_CSE_KEY/GOOGLE_CSE_CX）",
+   "notes": [
+    "新規 0 件"
+   ]
+  },
+  {
+   "id": "x_livepocket",
+   "name": "X等で公開された LivePocket 抽選URL（大阪）",
+   "status": "skipped",
+   "count": 0,
+   "reason": "検索API未設定（BRAVE_API_KEY または GOOGLE_CSE_KEY/GOOGLE_CSE_CX）",
+   "notes": [
+    "新規 0 件"
+   ]
+  },
+  {
+   "id": "yodobashi",
+   "name": "ヨドバシ・ドット・コム（Web抽選）",
+   "status": "skipped",
+   "count": 0,
+   "reason": "検索API未設定（BRAVE_API_KEY または GOOGLE_CSE_KEY/GOOGLE_CSE_CX）",
+   "notes": [
+    "新規 0 件"
+   ]
+  },
+  {
+   "id": "aeon",
+   "name": "イオンスタイルオンライン（Web抽選）",
+   "status": "skipped",
+   "count": 0,
+   "reason": "検索API未設定（BRAVE_API_KEY または GOOGLE_CSE_KEY/GOOGLE_CSE_CX）",
+   "notes": [
+    "新規 0 件"
+   ]
+  },
+  {
+   "id": "itoyokado",
+   "name": "イトーヨーカドー／アリオ（ネット通販・店舗抽選）",
+   "status": "skipped",
+   "count": 0,
+   "reason": "検索API未設定（BRAVE_API_KEY または GOOGLE_CSE_KEY/GOOGLE_CSE_CX）",
+   "notes": [
+    "新規 0 件"
+   ]
+  },
+  {
+   "id": "biccamera_namba",
+   "name": "ビックカメラ なんば店（店頭レジ受付）",
+   "status": "skipped",
+   "count": 0,
+   "reason": "検索API未設定（BRAVE_API_KEY または GOOGLE_CSE_KEY/GOOGLE_CSE_CX）",
+   "notes": [
+    "新規 0 件"
+   ]
+  },
+  {
+   "id": "geo",
+   "name": "ゲオ（Web抽選・店舗受取）",
+   "status": "skipped",
+   "count": 0,
+   "reason": "検索API未設定（BRAVE_API_KEY または GOOGLE_CSE_KEY/GOOGLE_CSE_CX）",
+   "notes": [
+    "新規 0 件"
+   ]
+  },
+  {
+   "id": "yamada",
+   "name": "ヤマダデンキ（アプリ抽選）",
+   "status": "skipped",
+   "count": 0,
+   "reason": "検索API未設定（BRAVE_API_KEY または GOOGLE_CSE_KEY/GOOGLE_CSE_CX）",
    "notes": [
     "新規 0 件"
    ]
