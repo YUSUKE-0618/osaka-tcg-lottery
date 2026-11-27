@@ -1,0 +1,99 @@
+{
+ "generated_at": "2026-11-28T00:08:42.805587+09:00",
+ "sources": [
+  {
+   "id": "pokemoncenter_online",
+   "name": "ポケモンセンターオンライン（お知らせ）",
+   "status": "ok",
+   "count": 4,
+   "reason": "",
+   "notes": [
+    "新規 4 件",
+    "「抽選」を含むリンク 4 件"
+   ]
+  },
+  {
+   "id": "onepiece_official",
+   "name": "ONE PIECEカードゲーム公式（お知らせ）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "「抽選」を含むリンク 0 件"
+   ]
+  },
+  {
+   "id": "pokemoncenter_osaka",
+   "name": "ポケモンセンターオーサカ／オーサカDX（公式店舗ページ）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "「抽選」を含むリンク 0 件"
+   ]
+  },
+  {
+   "id": "livepocket",
+   "name": "LivePocket（キーワード検索）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "検索ヒット 0 件（うち大阪府 0 件）"
+   ]
+  },
+  {
+   "id": "furu1_higashisumiyoshi",
+   "name": "古本市場 東住吉店（店頭QR）",
+   "status": "ok",
+   "count": 0,
+   "reason": "申込URL未検出（Web検索APIは未設定）。要来店（店頭QR）として表示",
+   "notes": [
+    "新規 0 件",
+    "LivePocket内検索の候補 0 件",
+    "検索API未設定（BRAVE_API_KEY または GOOGLE_CSE_KEY/GOOGLE_CSE_CX）のためWeb検索はスキップ"
+   ]
+  },
+  {
+   "id": "dragonstar_nipponbashi",
+   "name": "ドラゴンスター日本橋本店",
+   "status": "excluded",
+   "count": 0,
+   "reason": "抽選は会員サイト（ドラゴンスターモバイル会員）経由でログインが必要なため対象外。LivePocketに出た場合は livepocket 検索で拾います。",
+   "notes": [
+    "新規 0 件"
+   ]
+  },
+  {
+   "id": "kiddyland_umeda",
+   "name": "キデイランド大阪梅田店",
+   "status": "excluded",
+   "count": 0,
+   "reason": "店舗独自の抽選ページは未確認。キデイランドは LivePocket で抽選を行う例があるため livepocket 検索（キーワード「キデイランド 大阪梅田」）で拾います。",
+   "notes": [
+    "新規 0 件"
+   ]
+  },
+  {
+   "id": "surugaya_nipponbashi",
+   "name": "駿河屋 日本橋",
+   "status": "excluded",
+   "count": 0,
+   "reason": "店舗独自の抽選ページは未確認。駿河屋の店舗抽選は LivePocket の例があるため livepocket 検索（キーワード「駿河屋 日本橋」）で拾います。",
+   "notes": [
+    "新規 0 件"
+   ]
+  }
+ ],
+ "qr_pending": [
+  {
+   "store": "古本市場 東住吉店",
+   "area": "東住吉",
+   "period": "",
+   "source_id": "furu1_higashisumiyoshi"
+  }
+ ]
+}
