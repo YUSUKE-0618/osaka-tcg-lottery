@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T10:38:38.542173+09:00",
+ "generated_at": "2026-11-28T11:28:31.543950+09:00",
  "sources": [
   {
    "id": "pokemoncenter_online",
@@ -8,7 +8,7 @@
    "count": 4,
    "reason": "",
    "notes": [
-    "新規 0 件",
+    "新規 1 件",
     "「抽選」を含むリンク 4 件"
    ]
   },
@@ -53,14 +53,9 @@
     "新規 0 件",
     "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 7 件",
+    "Web検索の候補 2 件",
     "https://livepocket.jp/e/qrbnh: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/yf9jp: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/bj-li: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/b24bx: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/bcc-nsp: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/nfo4v: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
+    "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
    ]
   },
   {
@@ -101,7 +96,7 @@
    "count": 1,
    "reason": "",
    "notes": [
-    "新規 0 件",
+    "新規 1 件",
     "検索「イオンスタイルオンライン ワンピースカード 抽選」: 20 件"
    ]
   },

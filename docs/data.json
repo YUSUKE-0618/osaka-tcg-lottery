@@ -1,6 +1,48 @@
 {
- "generated_at": "2026/11/28(土) 10:38",
+ "generated_at": "2026/11/28(土) 11:28",
  "rows": [
+  {
+   "category": "ポケカ",
+   "title": "ポケモンカード抽選予約速報 on X: \"【ポケカ抽選情報】 イオンスタイルオンラインにてポケモンカード「スターターセットex 3種」の抽選応募受付が予告されています⚡ 「トレーディングカードゲーム」抽選販売の事前エントリーに追加されまし…",
+   "store": "イオンスタイルオンライン",
+   "area": "オンライン",
+   "start": "2026/11/26(木) 11:00",
+   "end": "2026/11/29(日) 23:59",
+   "end_ts": 1795964340.0,
+   "period_text": "11月26日(木) 11時〜11月29日(日) 23時59分",
+   "result": "",
+   "purchase": "",
+   "method": "Web申込（イオンスタイルオンライン会員）",
+   "kind": "Web申込",
+   "conditions": "検索結果の抜粋: 【ポケカ抽選情報】 ...売の事前エントリーに追加されました。 📅応募期間 11月26日(木) 11時〜11月29日(日) 23時59分まで 🔗応募ページ aeonretail.com/Page/k-entry_0...... 【ポケカ抽選情報】 イオンスタイルオンラインにてポケモンカード「スターターセットex 3種…",
+   "apply_url": "https://aeonretail.com/Page/k-entry_0......",
+   "source_url": "https://x.com/pokecayoyaku/status/2125743132105175539",
+   "first_seen": "2026/11/28(土) 11:28",
+   "status": "受付中・予定",
+   "is_new": true,
+   "closing": false
+  },
+  {
+   "category": "ポケカ",
+   "title": "12月1日(火)~12月7日(月)ポケモンカードゲーム30周年記念商品の抽選販売について",
+   "store": "ポケモンセンターオンライン",
+   "area": "オンライン",
+   "start": "2026/12/01(火) 00:00",
+   "end": "2026/12/07(月) 23:59",
+   "end_ts": 1796655540.0,
+   "period_text": "12月1日(火)~12月7日(月)",
+   "result": "",
+   "purchase": "",
+   "method": "Web申込（ポケモンセンターオンライン・要ログイン）",
+   "kind": "Web申込",
+   "conditions": "",
+   "apply_url": "",
+   "source_url": "https://www.pokemoncenter-online.com/news/?id=20261127",
+   "first_seen": "2026/11/28(土) 11:28",
+   "status": "受付中・予定",
+   "is_new": true,
+   "closing": false
+  },
   {
    "category": "ポケカ",
    "title": "12月1日(火)~12月7日(月)ポケモンカードゲーム30周年記念商品の抽選販売について",
@@ -144,7 +186,7 @@
    "count": 4,
    "reason": "",
    "notes": [
-    "新規 0 件",
+    "新規 1 件",
     "「抽選」を含むリンク 4 件"
    ]
   },
@@ -189,14 +231,9 @@
     "新規 0 件",
     "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 7 件",
+    "Web検索の候補 2 件",
     "https://livepocket.jp/e/qrbnh: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/yf9jp: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/bj-li: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/b24bx: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/bcc-nsp: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/nfo4v: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
+    "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
    ]
   },
   {
@@ -237,7 +274,7 @@
    "count": 1,
    "reason": "",
    "notes": [
-    "新規 0 件",
+    "新規 1 件",
     "検索「イオンスタイルオンライン ワンピースカード 抽選」: 20 件"
    ]
   },
