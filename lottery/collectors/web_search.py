@@ -61,6 +61,20 @@ def is_noise(title: str, words: list[str] | None = None) -> bool:
     return any(nfkc(w) in t for w in (words if words is not None else DEFAULT_NOISE_WORDS))
 
 
+_CUT = re.compile(r"[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF]|購入期間|販売期間|受取期間|当選発表|結果発表|抽選結果|https?://|・")
+
+
+def cut_field(s: str) -> str:
+    """「12月1日(火)14:00~12月7日(月)16:59 🎯抽選結果発表日…」の後ろの別項目を切り落とす。"""
+    m = _CUT.search(s or "")
+    return (s[: m.start()] if m else s or "").strip(" 、,。")
+
+
+def title_body(title: str) -> str:
+    t = nfkc(title)
+    return t.split(" on X:", 1)[1] if " on X:" in t else t
+
+
 def pick_queries(queries: list[str], per_run: int, slot: int) -> list[str]:
     """クエリが多い場合は実行ごとに順番に回す（検索APIの使用回数を抑える）。"""
     if per_run <= 0 or len(queries) <= per_run:
@@ -108,7 +122,8 @@ def collect(src: dict, fetcher: PoliteFetcher, settings: dict,
         for h in hits:
             h.snippet = strip_tags(h.snippet)
             h.title = strip_tags(h.title)
-            text = nfkc(f"{h.title} {h.snippet}")
+            # Xの表示名（「抽選 再販予約通知」など）は判定に使わない
+            text = nfkc(f"{title_body(h.title)} {h.snippet}")
             if "抽選" not in text:
                 continue
             if is_noise(h.title, noise):
@@ -149,11 +164,11 @@ def collect(src: dict, fetcher: PoliteFetcher, settings: dict,
             period_raw = ""
             m = _PERIOD_HINT.search(text)
             period_raw = m.group(1).strip() if m else find_range_text(text)
-            period_raw = re.sub(r"\s*まで.*$", "", period_raw)
+            period_raw = cut_field(re.sub(r"\s*まで.*$", "", period_raw))
             if period_raw:
                 start, end = parse_range(period_raw)  # 年・曜日で確定できなければ空のまま
             rm = _RESULT_HINT.search(text)
-            result_raw = rm.group(1).strip() if rm else ""
+            result_raw = cut_field(rm.group(1)) if rm else ""
             page_url = find_apply_url(nfkc(h.snippet))
             kind = METHOD_WEB if (lp_urls or src.get("method_kind") != "store") else METHOD_STORE
             res.items.append(Lottery(

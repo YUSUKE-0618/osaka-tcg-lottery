@@ -499,3 +499,9 @@ def test_x_info_account_store_from_text(settings):
     it = res.items[0]
     assert it.store == "楽天ブックス" and it.category == "ワンピース" and it.area == "全国・通販"
     assert it.apply_end == datetime(2026, 11, 18, 23, 59, tzinfo=JST)
+
+
+def test_cut_field_and_display_name():
+    assert web_search.cut_field("12月1日(火)14:00~12月7日(月)16:59 🎯抽選結果発表日 ・30th") == "12月1日(火)14:00~12月7日(月)16:59"
+    assert web_search.cut_field("12月4日(金) 18時 🛒購入期間 12月4日") == "12月4日(金) 18時"
+    assert "抽選" not in web_search.title_body('ワンピースカードゲーム速報 - 抽選 再販予約通知 on X: "【新カード公開】"')
