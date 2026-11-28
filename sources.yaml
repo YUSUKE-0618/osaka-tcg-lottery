@@ -175,12 +175,14 @@ sources:
     name: "@OnchainOutlaw の投稿（Brave検索経由）"
     type: web_search
     enabled: true
-    queries_per_run: 1
+    queries_per_run: 3
     url_must_contain_any: ["x.com/OnchainOutlaw/", "twitter.com/OnchainOutlaw/"]
     require_osaka_word: false
     debug: true   # 検索結果の中身を report.json の notes に出す（確認用）
     queries:
       - 'site:x.com/OnchainOutlaw 抽選 大阪府'
+      - 'OnchainOutlaw 抽選 livepocket'
+      - 'site:x.com OnchainOutlaw'
     known_stores:
       "東住吉": "古本市場 東住吉店"
     stale_days: 3
