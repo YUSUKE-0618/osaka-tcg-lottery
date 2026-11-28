@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T11:49:36.551513+09:00",
+ "generated_at": "2026-11-28T12:05:57.344537+09:00",
  "sources": [
   {
    "id": "manual",
@@ -207,6 +207,17 @@
    "notes": [
     "新規 0 件",
     "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "x_onchainoutlaw_search",
+   "name": "@OnchainOutlaw の投稿（Brave検索経由）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "検索「site:x.com/OnchainOutlaw 抽選 大阪府」: 0 件"
    ]
   }
  ],
