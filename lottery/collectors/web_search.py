@@ -55,6 +55,9 @@ DEFAULT_NOISE_WORDS = [
 
 def is_noise(title: str, words: list[str] | None = None) -> bool:
     t = nfkc(title)
+    # Xの「表示名 on X: "本文"」は、表示名（「再販予約通知」など）を判定に使わない
+    if " on X:" in t:
+        t = t.split(" on X:", 1)[1]
     return any(nfkc(w) in t for w in (words if words is not None else DEFAULT_NOISE_WORDS))
 
 
@@ -83,7 +86,8 @@ def collect(src: dict, fetcher: PoliteFetcher, settings: dict,
     need_osaka = bool(src.get("require_osaka_word", False))
     osaka_words = ([nfkc(k) for a in settings.get("areas", []) for k in a.get("keywords", [])] + ["大阪市"]
                    + [nfkc(w) for w in src.get("extra_osaka_words", [])])
-    known_stores = src.get("known_stores", {})  # 抜粋中の語 → 店舗名
+    # 抜粋中の語 → 店舗名（情報源ごとの設定＋全体共通の設定）
+    known_stores = {**settings.get("known_stores", {}), **src.get("known_stores", {})}
     seen: set[str] = set()
 
     for q in queries:
@@ -130,8 +134,15 @@ def collect(src: dict, fetcher: PoliteFetcher, settings: dict,
 
             store = src.get("store", "")
             if not store:
-                store = next((name for word, name in known_stores.items() if nfkc(word) in text),
-                             "店舗未確認（リンク先で確認）")
+                # タイトル→抜粋の順に、最初に出てくる店舗名を使う
+                store = ""
+                for part in (nfkc(h.title), nfkc(h.snippet)):
+                    body = part.split(" on X:", 1)[1] if " on X:" in part else part
+                    pos = [(body.find(nfkc(w)), -len(w), name) for w, name in known_stores.items() if nfkc(w) in body]
+                    if pos:
+                        store = min(pos)[2]
+                        break
+                store = store or "店舗未確認（リンク先で確認）"
             area = src.get("area", "") or (
                 detect_area(text, settings.get("areas", []), "") if need_osaka else "")
             start = end = None

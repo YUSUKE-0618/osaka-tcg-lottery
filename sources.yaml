@@ -30,8 +30,37 @@ settings:
       keywords: ["東住吉"]
   # Web検索APIを1回の実行で使う上限（web_search 全体）。
   # 6時間ごと×1日4回×30日で、6回なら月720回＋店頭QR検索 月120回 ≒ Brave の毎月の無料クレジット（約1,000回）以内
-  search_max_queries_per_run: 6
+  search_max_queries_per_run: 7
   # web_search の情報源が多い場合は、実行ごとに順番を回して全部に順番が来るようにします
+  # 検索結果の文中にこの語があれば、その店舗名で表示（Xの抽選情報アカウント用）
+  known_stores:
+    "ポケモンセンターオンライン": "ポケモンセンターオンライン"
+    "ポケセンオンライン": "ポケモンセンターオンライン"
+    "イオンスタイルオンライン": "イオンスタイルオンライン"
+    "ヨドバシ": "ヨドバシ・ドット・コム"
+    "ビックカメラ": "ビックカメラ"
+    "ゲオ": "ゲオ"
+    "GEO": "ゲオ"
+    "ヤマダ": "ヤマダデンキ"
+    "エディオン": "エディオン"
+    "ジョーシン": "Joshin"
+    "Joshin": "Joshin"
+    "楽天ブックス": "楽天ブックス"
+    "Amazon": "Amazon"
+    "ホビーサーチ": "ホビーサーチ"
+    "あみあみ": "あみあみ"
+    "ローソン": "ローソン（Loppi）"
+    "セブンネット": "セブンネットショッピング"
+    "イトーヨーカドー": "イトーヨーカドー"
+    "トイザらス": "トイザらス"
+    "駿河屋": "駿河屋"
+    "ドラゴンスター": "ドラゴンスター"
+    "晴れる屋2": "晴れる屋2"
+    "カードラボ": "カードラボ"
+    "古本市場": "古本市場"
+    "ふるいち": "古本市場"
+    "ノジマ": "ノジマ"
+    "プレミアムバンダイ": "プレミアムバンダイ"
   # 優先エリア以外の大阪市内はこの名前になります
   other_area_name: "大阪市内その他"
 
@@ -184,6 +213,43 @@ sources:
       - '"ライポケ通知" 抽選 大阪府'
       - 'ライポケ通知 on X 抽選'
       - 'site:x.com ライポケ通知'
+
+  # Xの抽選情報アカウント（Brave の検索結果に出てくるもの）。全国向けの通販・チェーンの告知が中心
+  - id: x_pokecachan
+    name: "X: ポケカ予約速報（@pokecachan）"
+    type: web_search
+    enabled: true
+    area: "全国・通販"
+    queries_per_run: 1
+    url_must_contain_any: ["x.com/pokecachan/"]
+    queries:
+      - 'ポケカ予約速報 抽選 応募期間'
+      - 'ポケカ予約速報 抽選 受付開始'
+    stale_days: 7
+
+  - id: x_pokecayoyaku
+    name: "X: ポケモンカード抽選予約速報（@pokecayoyaku）"
+    type: web_search
+    enabled: true
+    area: "全国・通販"
+    queries_per_run: 1
+    url_must_contain_any: ["x.com/pokecayoyaku/"]
+    queries:
+      - 'ポケモンカード抽選予約速報 抽選 受付開始'
+      - 'ポケモンカード抽選予約速報 ポケカ抽選情報 受付期間'
+    stale_days: 7
+
+  - id: x_onepiecenyuka
+    name: "X: ワンピースカードゲーム速報（@onepiecenyuka）"
+    type: web_search
+    enabled: true
+    area: "全国・通販"
+    queries_per_run: 1
+    url_must_contain_any: ["x.com/onepiecenyuka/"]
+    queries:
+      - 'ワンピースカードゲーム速報 抽選 受付期間'
+      - 'ワンピースカードゲーム速報 抽選受付 告知'
+    stale_days: 7
 
   - id: yodobashi
     name: "ヨドバシ・ドット・コム（Web抽選）"

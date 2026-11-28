@@ -486,3 +486,16 @@ def test_x_without_token_skips(settings, tmp_path, monkeypatch):
     from lottery.collectors import x_account
     monkeypatch.delenv("X_BEARER_TOKEN", raising=False)
     assert x_account.collect({"id": "x", "accounts": ["a"]}, settings, tmp_path).status == "skipped"
+
+
+def test_x_info_account_store_from_text(settings):
+    hits = [SearchHit("https://x.com/onepiecenyuka/status/1",
+                      "ワンピースカードゲーム速報 - 抽選 再販予約通知 on X: \"楽天ブックスで「神の支配」抽選受付が告知\"",
+                      "楽天ブックスで「ONE PIECEカードゲーム 神の支配」抽選受付が告知されました 📅受付期間 2026/11/13(金) 10:00 〜 2026/11/18(水) 23:59"),
+            SearchHit("https://x.com/someoneelse/status/2", "別アカウント ワンピースカード 抽選", "楽天ブックス 抽選")]
+    src = {"id": "x_op", "area": "全国・通販", "queries": ["q"], "url_must_contain_any": ["x.com/onepiecenyuka/"]}
+    res = web_search.collect(src, None, settings, FakeSearch(hits), [6])
+    assert len(res.items) == 1
+    it = res.items[0]
+    assert it.store == "楽天ブックス" and it.category == "ワンピース" and it.area == "全国・通販"
+    assert it.apply_end == datetime(2026, 11, 18, 23, 59, tzinfo=JST)
