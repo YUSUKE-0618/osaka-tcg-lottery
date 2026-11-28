@@ -49,7 +49,7 @@ _PERIOD_HINT = re.compile(r"(?:抽選受付期間|応募受付期間|抽選申�
 DEFAULT_NOISE_WORDS = [
     "まとめ", "解説", "方法", "とは", "徹底", "攻略", "当選率", "倍率", "相場", "在庫", "再販",
     "結果", "当落", "アンケート", "確認", "いつ", "買う", "比較", "ランキング", "おすすめ", "オリパ",
-    "一覧", "最新情報", "入荷", "予約・", "速報まとめ", "新カード公開", "カード公開", "お届けは",
+    "一覧", "最新情報", "入荷", "予約・", "速報まとめ", "新カード公開", "カード公開", "お届けは", "Issue #", "[候補]",
 ]
 
 
@@ -133,6 +133,10 @@ def collect(src: dict, fetcher: PoliteFetcher, settings: dict,
                 continue
             # 店舗名はタイトルかURLにあるものだけ（抜粋に他店と並んで出てくるだけの記事を除く）
             if must_any and not any(m in nfkc(h.title) or m in nfkc(h.url) for m in must_any):
+                continue
+            # 抽選の告知と関係ないサイト（開発用サイト・動画など）は除外
+            if any(d in h.url for d in settings.get("search_exclude_domains",
+                                                    ["github.com", "youtube.com", "gitlab.com"])):
                 continue
             url_any = src.get("url_must_contain_any", [])
             if url_any and not any(u in h.url for u in url_any):
