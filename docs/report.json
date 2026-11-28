@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T04:18:57.563661+09:00",
+ "generated_at": "2026-11-28T10:38:38.542173+09:00",
  "sources": [
   {
    "id": "pokemoncenter_online",
@@ -53,13 +53,14 @@
     "新規 0 件",
     "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 6 件",
+    "Web検索の候補 7 件",
     "https://livepocket.jp/e/qrbnh: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/yf9jp: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/bj-li: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/b24bx: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/bcc-nsp: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/gnkv2: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
+    "https://livepocket.jp/e/nfo4v: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
    ]
   },
   {
@@ -83,18 +84,6 @@
    ]
   },
   {
-   "id": "x_livepocket",
-   "name": "Xの抽選告知（大阪・LivePocket URL）",
-   "status": "ok",
-   "count": 0,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「site:x.com ポケカ 抽選 梅田 OR なんば OR 日本橋 OR 天王寺 OR 東住吉」: 3 件",
-    "検索「site:x.com ポケモンカード 抽選 大阪 livepocket」: 20 件"
-   ]
-  },
-  {
    "id": "yodobashi",
    "name": "ヨドバシ・ドット・コム（Web抽選）",
    "status": "ok",
@@ -102,18 +91,18 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ヨドバシ・ドット・コム ポケモンカード 抽選販売」: 20 件"
+    "検索「ヨドバシ ワンピースカード 抽選販売」: 19 件"
    ]
   },
   {
    "id": "aeon",
    "name": "イオンスタイルオンライン（Web抽選）",
    "status": "ok",
-   "count": 2,
+   "count": 1,
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「イオンスタイルオンライン ポケモンカード 抽選」: 20 件"
+    "検索「イオンスタイルオンライン ワンピースカード 抽選」: 20 件"
    ]
   },
   {
@@ -124,7 +113,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「イトーヨーカドー あべの ポケモンカード 抽選」: 20 件"
+    "検索「イトーヨーカドー あべの 抽選 livepocket」: 20 件"
    ]
   },
   {
@@ -135,7 +124,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「アリオ八尾 ポケモンカード 抽選」: 19 件"
+    "検索「アリオ八尾 抽選 livepocket」: 19 件"
    ]
   },
   {
@@ -146,7 +135,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "検索「アリオ鳳 抽選 livepocket」: 20 件"
    ]
   },
   {
@@ -157,7 +146,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "検索「ビックカメラ なんば店 ワンピースカード 抽選」: 20 件"
    ]
   },
   {
@@ -196,6 +185,17 @@
   {
    "id": "hareruya2",
    "name": "晴れる屋2（通販抽選・LivePocket）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "x_livepocket",
+   "name": "Xの抽選告知（大阪・LivePocket URL）",
    "status": "ok",
    "count": 0,
    "reason": "",
