@@ -176,7 +176,8 @@ def collect(src: dict, fetcher: PoliteFetcher, settings: dict,
             page_url = find_apply_url(nfkc(h.snippet))
             kind = METHOD_WEB if (lp_urls or src.get("method_kind") != "store") else METHOD_STORE
             title = shorten(nfkc(h.title), 120)
-            if src.get("title_prefix"):
+            if src.get("title_prefix") and (not src.get("title_prefix_url")
+                                            or src["title_prefix_url"] in h.url):
                 # ページ名が汎用的な場合（例: Joshin web「c chusen」）は抜粋の商品名からタイトルを作る
                 prods = re.findall(r"[・•]\s*([^・•※]{4,60}?)(?=\s*[・•※]|$)", nfkc(h.snippet))
                 body = "／".join(p.strip() for p in prods[:3]) or shorten(nfkc(h.snippet), 60)

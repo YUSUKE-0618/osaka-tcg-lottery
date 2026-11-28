@@ -262,20 +262,22 @@ sources:
 
   # GitHub上からは joshinweb.jp の robots.txt が 403 で読めないため、検索エンジンに載った同ページの内容（告知）を拾う
   - id: joshin_web_search
-    name: "Joshin webショップ 抽選ページ（検索結果経由・告知）"
+    name: "Joshin webショップ 抽選の告知（検索結果経由：抽選ページ・Xの告知投稿）"
     type: web_search
     enabled: true
     store: "Joshin webショップ"
     area: "オンライン"
     method: "Web申込（会員ランク＋メルマガ購読者に届く案内メールから応募）。受付中かどうかはリンク先で確認"
     queries_per_run: 1
-    url_must_contain_any: ["joshinweb.jp/toy/c_chusen"]
+    url_must_contain_any: ["joshinweb.jp/toy/c_chusen", "x.com/"]
+    must_contain_any: ["Joshin", "ジョーシン", "joshinweb"]
     title_prefix: "Joshin web 抽選販売："
-    freshness: ""   # 同じページが更新され続けるので、期間で絞らない（検索エンジンの最新の内容を使う）
-    debug: true
+    title_prefix_url: "joshinweb.jp"
+    freshness: "pm"   # 告知は月に1〜2回なので直近1か月
     queries:
+      - 'Joshin webショップ 抽選販売 ポケモンカード 受付期間'
       - 'joshinweb.jp 抽選販売 ポケモンカードゲーム'
-      - 'joshinweb.jp 抽選販売 ONE PIECEカードゲーム'
+      - 'Joshin webショップ ONE PIECEカードゲーム 抽選'
     stale_days: 7
 
   - id: joshin_app
