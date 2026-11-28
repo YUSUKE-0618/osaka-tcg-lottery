@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T12:34:15.011156+09:00",
+ "generated_at": "2026-11-28T12:41:50.225550+09:00",
  "sources": [
   {
    "id": "pokemoncenter_online",
@@ -272,17 +272,6 @@
    ]
   },
   {
-   "id": "joshin_app",
-   "name": "ジョーシン（アプリ抽選・店舗受取）",
-   "status": "ok",
-   "count": 3,
-   "reason": "",
-   "notes": [
-    "新規 3 件",
-    "検索「ジョーシンアプリ ポケモンカード 抽選」: 20 件"
-   ]
-  },
-  {
    "id": "manual",
    "name": "手入力（manual.yaml）",
    "status": "ok",
@@ -290,6 +279,28 @@
    "reason": "",
    "notes": [
     "新規 0 件"
+   ]
+  },
+  {
+   "id": "joshin_web_search",
+   "name": "Joshin webショップ 抽選ページ（検索結果経由・告知）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "検索「joshinweb.jp 抽選販売 ポケモンカードゲーム」: 20 件"
+   ]
+  },
+  {
+   "id": "joshin_app",
+   "name": "ジョーシン（アプリ抽選・店舗受取）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "検索「ジョーシンアプリ ポケモンカード 抽選」: 20 件"
    ]
   }
  ],
