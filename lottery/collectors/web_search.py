@@ -17,10 +17,29 @@ from datetime import timedelta
 from ..http import PoliteFetcher
 from ..models import METHOD_STORE, METHOD_WEB, Lottery
 from ..search import BaseSearch
-from ..textutil import (detect_area, detect_category, nfkc, now_jst,
-                        parse_range, shorten)
+from ..textutil import (detect_area, detect_category, find_range_text, nfkc,
+                        now_jst, parse_range, shorten, strip_tags)
 from .base import SourceResult
 from .qr_search import extract_livepocket_urls
+
+_RESULT_HINT = re.compile(r"(?:当選発表|結果発表|抽選結果発表|当落発表|当選連絡)(?:日|予定日?)?[はがを:：\s]*(\d[^。🔗📅\n]{1,40})")
+# 抜粋中の申込ページURL（t.co・X自身・途中で切れたものは使わない）
+_URL = re.compile(r"(?:https?://)?(?:[\w-]+\.)+(?:com|jp|net|shop|store)(?:/[\w\-./?=&%#]*)?")
+_SKIP_HOSTS = ("t.co", "x.com", "twitter.com")
+
+
+def find_apply_url(text: str) -> str:
+    for m in _URL.finditer(text):
+        u = m.group(0)
+        end = m.end()
+        if text[end:end + 1] in ("…", ".") or text[end:end + 3] == "...":
+            continue  # 途中で切れている
+        host = re.sub(r"^https?://", "", u).split("/")[0]
+        if any(host == h or host.endswith("." + h) for h in _SKIP_HOSTS) or "/" not in u.split("//")[-1]:
+            continue
+        return u if u.startswith("http") else "https://" + u
+    return ""
+
 
 _PERIOD_HINT = re.compile(r"(?:抽選受付期間|応募受付期間|抽選申し?込み?期間|応募期間|受付期間|抽選期間|申込期間)"
                           r"[はがを:：\s]*(\d[^。]{4,60})")
@@ -79,6 +98,8 @@ def collect(src: dict, fetcher: PoliteFetcher, settings: dict,
         res.notes.append(f"検索「{q}」: {len(hits)} 件")
         noise = settings.get("search_noise_words", DEFAULT_NOISE_WORDS)
         for h in hits:
+            h.snippet = strip_tags(h.snippet)
+            h.title = strip_tags(h.title)
             text = nfkc(f"{h.title} {h.snippet}")
             if "抽選" not in text:
                 continue
@@ -112,9 +133,13 @@ def collect(src: dict, fetcher: PoliteFetcher, settings: dict,
             start = end = None
             period_raw = ""
             m = _PERIOD_HINT.search(text)
-            if m:
-                period_raw = m.group(1)
-                start, end = parse_range(period_raw)  # 年が無ければ空のまま
+            period_raw = m.group(1).strip() if m else find_range_text(text)
+            period_raw = re.sub(r"\s*まで.*$", "", period_raw)
+            if period_raw:
+                start, end = parse_range(period_raw)  # 年・曜日で確定できなければ空のまま
+            rm = _RESULT_HINT.search(text)
+            result_raw = rm.group(1).strip() if rm else ""
+            page_url = find_apply_url(nfkc(h.snippet))
             kind = METHOD_WEB if (lp_urls or src.get("method_kind") != "store") else METHOD_STORE
             res.items.append(Lottery(
                 category=category,
@@ -127,7 +152,8 @@ def collect(src: dict, fetcher: PoliteFetcher, settings: dict,
                 method=src.get("method", "") or ("LivePocket（Web抽選）" if lp_urls else ""),
                 method_kind=kind,
                 conditions="検索結果の抜粋: " + shorten(nfkc(h.snippet), 160),
-                apply_url=lp_urls[0] if lp_urls else src.get("apply_url", ""),
+                result_text=result_raw,
+                apply_url=lp_urls[0] if lp_urls else (page_url or src.get("apply_url", "")),
                 source_url=h.url,
                 source_id=src["id"],
                 extra={"stale_after": (now + timedelta(days=int(src.get("stale_days", 7)))).isoformat()}

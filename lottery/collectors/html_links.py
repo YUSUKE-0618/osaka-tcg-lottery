@@ -10,8 +10,8 @@ from ..http import FetchBlocked, FetchError, PoliteFetcher
 from ..models import METHOD_WEB, Lottery
 from datetime import timedelta
 
-from ..textutil import (JST, detect_category, label_value, nfkc, page_lines,
-                        parse_one, parse_range, shorten)
+from ..textutil import (JST, detect_category, find_range_text, label_value,
+                        nfkc, page_lines, parse_one, parse_range, shorten)
 from .base import SourceResult
 
 _LP_LINK = re.compile(r"https?://livepocket\.jp/e/[A-Za-z0-9_\-]+")
@@ -82,6 +82,12 @@ def collect(src: dict, fetcher: PoliteFetcher, settings: dict) -> SourceResult:
         # 一覧のリンク文字列先頭の掲載日（例: 2026年11月27日 / 2026.11.27）は商品名から外す
         link_title = re.sub(r"^\s*20\d{2}\s*[年./]\s*\d{1,2}\s*[月./]\s*\d{1,2}\s*日?\s*(\[[^\]]*\]|[(（][^)）]*[)）])?\s*", "", link_text)
         title = link_title or detail["title"]
+        # 期間が本文のラベルに無ければ、タイトルの「12月1日(火)～12月7日(月)」を使う
+        if not detail["period"]:
+            t_range = find_range_text(title)
+            if t_range:
+                detail["period"] = t_range
+                detail["start"], detail["end"] = parse_range(t_range)
         category = (detect_category(title, cats) or detect_category(detail["text"], cats)
                     or src.get("default_category", ""))
         # 対象カテゴリ外（例: ポケカ以外のグッズ抽選）は除外

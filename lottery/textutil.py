@@ -13,7 +13,7 @@ JST = timezone(timedelta(hours=9), "JST")
 _DATE_RE = re.compile(
     r"(?:(?P<y>20\d{2})\s*[年/.\-]\s*)?"
     r"(?P<m>\d{1,2})\s*[月/.\-]\s*(?P<d>\d{1,2})\s*日?"
-    r"\s*(?:[(（][^)）]{1,4}[)）])?"
+    r"\s*(?:[(（](?P<w>[月火水木金土日])[^)）]{0,3}[)）])?"
     r"\s*(?:(?P<H>\d{1,2})\s*[:時]\s*(?P<M>\d{2})?\s*分?)?"
 )
 _RANGE_SPLIT = re.compile(r"\s*[~〜～]\s*")
@@ -49,8 +49,26 @@ def parse_one(text: str, end: bool = False, year_hint: int | None = None) -> dat
         return None
     y = mt.group("y") or year_hint
     if not y:
+        y = year_from_weekday(mt.group("m"), mt.group("d"), mt.group("w"))
+    if not y:
         return None
     return _mk(y, mt.group("m"), mt.group("d"), mt.group("H"), mt.group("M"), end)
+
+
+def year_from_weekday(m, d, w, base: datetime | None = None) -> int | None:
+    """年が書かれていない日付は、書かれた曜日と一致する年（今年の前後1年）が1つだけのときに限りその年にする。
+    曜日が無い・一致する年が無い／複数ある場合は空のまま（推測しない）。"""
+    if not w:
+        return None
+    base = base or now_jst()
+    hits = []
+    for y in (base.year - 1, base.year, base.year + 1):
+        try:
+            if "月火水木金土日"[datetime(y, int(m), int(d)).weekday()] == w:
+                hits.append(y)
+        except ValueError:
+            pass
+    return hits[0] if len(hits) == 1 else None
 
 
 def parse_range(text: str) -> tuple[datetime | None, datetime | None]:
@@ -120,6 +138,25 @@ def detect_area(text: str, areas: list[dict], other: str) -> str:
         if any(nfkc(k) in t for k in a.get("keywords", [])):
             return a["name"]
     return other
+
+
+_TAG = re.compile(r"<[^>]+>")
+
+
+def strip_tags(s: str) -> str:
+    return _TAG.sub("", s or "")
+
+
+_RANGE_IN_TEXT = re.compile(
+    r"((?:20\d{2}\s*[年/.]\s*)?\d{1,2}\s*[月/]\s*\d{1,2}\s*日?\s*(?:[(（][^)）]{1,4}[)）])?\s*(?:\d{1,2}\s*[:時]\s*(?:\d{2})?\s*分?)?"
+    r"\s*[~〜～]\s*"
+    r"(?:20\d{2}\s*[年/.]\s*)?\d{1,2}\s*[月/]\s*\d{1,2}\s*日?\s*(?:[(（][^)）]{1,4}[)）])?\s*(?:\d{1,2}\s*[:時]\s*(?:\d{2})?\s*分?)?)")
+
+
+def find_range_text(text: str) -> str:
+    """本文中の「12月1日(火)～12月7日(月)」のような期間表記を原文のまま取り出す。"""
+    m = _RANGE_IN_TEXT.search(nfkc(text))
+    return m.group(1).strip() if m else ""
 
 
 def shorten(s: str, n: int = 200) -> str:

@@ -39,7 +39,15 @@ def test_parse_range_typo_year_is_not_guessed():
 
 
 def test_parse_no_year_stays_empty():
-    assert parse_range("11/27(金)13:00～11/29(日)18:59") == (None, None)
+    # 曜日も年も無い → 空のまま
+    assert parse_range("11/27 13:00～11/29 18:59") == (None, None)
+
+
+def test_year_confirmed_by_weekday():
+    from lottery.textutil import year_from_weekday
+    s, e = parse_range("11月26日(木) 11時〜11月29日(日) 23時59分")
+    assert s.year == 2026 and e == datetime(2026, 11, 29, 23, 59, tzinfo=JST)
+    assert year_from_weekday(11, 26, "月") is None  # 曜日が合う年が無い → 空
 
 
 def test_japanese_time_format():
@@ -132,7 +140,9 @@ def test_html_links_pco(settings):
     assert old.apply_end == datetime(2026, 11, 4, 16, 59, tzinfo=JST)
     assert old.purchase_text.startswith("2026年11月11日")
     new = by["20261127"]
-    assert new.apply_start is None and new.apply_end is None  # 期間は画像なので空のまま
+    # 本文の期間は画像だが、タイトルの「12月1日（火）～12月7日（月）」は曜日で年が確定するので使う
+    assert new.apply_period_text.startswith("12月1日")
+    assert new.apply_end == datetime(2026, 12, 7, 23, 59, tzinfo=JST)
 
 
 # ---------- 店頭QR ----------
@@ -369,3 +379,15 @@ def test_web_search_drops_summary_articles(settings):
     src = {"id": "aeon", "store": "イオンスタイルオンライン", "queries": ["q"], "must_contain_any": ["イオン"]}
     res = web_search.collect(src, None, settings, FakeSearch(hits), [6])
     assert [i.source_url for i in res.items] == ["https://x.com/p/status/1"]
+
+
+def test_web_search_extracts_period_result_url(settings):
+    hits = [SearchHit("https://x.com/p/status/9", "ポケモンカード抽選予約速報 on X: イオンスタイルオンラインにて抽選",
+                      "【ポケカ抽選情報】 イオンスタイルオンラインにてポケモンカード 抽選販売 📅<strong>応募期間 11月26日(木) 11時〜11月29日(日) 23時59分まで</strong> "
+                      "当選発表 12月3日(木)予定 🔗応募ページ aeonretail.com/Pokemon/lottery ")]
+    src = {"id": "aeon", "store": "イオンスタイルオンライン", "queries": ["q"], "must_contain_any": ["イオン"]}
+    it = web_search.collect(src, None, settings, FakeSearch(hits), [6]).items[0]
+    assert it.apply_period_text.startswith("11月26日(木) 11時")
+    assert it.apply_end == datetime(2026, 11, 29, 23, 59, tzinfo=JST)
+    assert it.result_text.startswith("12月3日(木)")
+    assert it.apply_url == "https://aeonretail.com/Pokemon/lottery"

@@ -98,6 +98,11 @@ main{padding:10px 12px 40px;max-width:760px;margin:0 auto}
 dl{display:grid;grid-template-columns:5.5em 1fr;gap:2px 8px;margin:8px 0 0;font-size:13.5px}
 dt{color:var(--sub)}dd{margin:0;word-break:break-all}
 .deadline{font-weight:700}
+dl.key{font-size:14.5px;grid-template-columns:5em 1fr;background:#faf9f6;border-radius:8px;padding:8px 10px}
+dl.key dt{font-weight:700;color:var(--ink)}
+.na{color:#a0a0a5;font-size:12.5px}
+details.more{margin-top:8px;font-size:13px}
+details.more summary{color:var(--sub)}
 .links{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
 .links a{font-size:13.5px;text-decoration:none;padding:7px 12px;border-radius:8px;border:1px solid var(--line);color:var(--ink)}
 .links a.apply{background:var(--ink);color:#fff;border-color:var(--ink)}
@@ -141,6 +146,12 @@ try { const s = JSON.parse(localStorage.getItem("f") || "{}"); $("#fcat").value 
 
 function catBadge(c){ if(!c) return ""; const cls = c==="ポケカ"?"poke":c==="ワンピース"?"op":"cat"; return `<span class="b ${cls}">${esc(c)}</span>`; }
 function row(label, v, cls=""){ return v ? `<dt>${label}</dt><dd class="${cls}">${esc(v)}</dd>` : ""; }
+function must(label, v, cls=""){ return `<dt>${label}</dt><dd class="${cls}">${v ? esc(v) : '<span class="na">未掲載（情報源で確認）</span>'}</dd>`; }
+function period(r){
+  if (r.period_text) return r.period_text;
+  if (r.start || r.end) return `${r.start || "?"} 〜 ${r.end || "?"}`;
+  return "";
+}
 function card(r){
   const ended = r.status === "終了";
   const kind = r.kind === "Web申込" ? '<span class="b web">Web申込</span>'
@@ -150,13 +161,19 @@ function card(r){
     <div class="badges">${catBadge(r.category)}${kind}${r.is_new?'<span class="b new">新着48h</span>':""}${r.closing?'<span class="b close">締切24h以内</span>':""}${ended?'<span class="b end">終了</span>':""}</div>
     <div class="title">${esc(r.title)}</div>
     <div class="meta">${esc(r.store)}${r.area?" ・ "+esc(r.area):""}</div>
-    <dl>
-      ${row("申込開始", r.start)}${row("締切", r.end, "deadline")}
-      ${(!r.start && !r.end) ? row("受付期間", r.period_text) : ""}
-      ${row("結果発表", r.result)}${row("購入期間", r.purchase)}
-      ${row("申込方法", r.method)}${row("条件", r.conditions)}${row("初検出", r.first_seen)}
+    <dl class="key">
+      ${must("抽選期間", period(r))}
+      ${must("結果発表", r.result)}
+      ${row("購入期間", r.purchase)}
     </dl>
-    <div class="links">${apply?`<a class="apply" href="${esc(apply)}" target="_blank" rel="noopener">申込ページを開く</a>`:""}${src?`<a href="${esc(src)}" target="_blank" rel="noopener">情報源</a>`:""}</div>
+    <div class="links">
+      ${apply ? `<a class="apply" href="${esc(apply)}" target="_blank" rel="noopener">申込ページを開く</a>` : ""}
+      ${src ? `<a class="${apply ? "" : "apply"}" href="${esc(src)}" target="_blank" rel="noopener">${apply ? "情報源" : "詳細を見る（申込リンクはこちらで確認）"}</a>` : ""}
+    </div>
+    <details class="more"><summary>申込方法・条件など</summary><dl>
+      ${row("申込方法", r.method)}${row("条件", r.conditions)}${row("初検出", r.first_seen)}
+      ${row("申込URL", apply)}${row("情報源URL", src)}
+    </dl></details>
   </div>`;
 }
 function draw(){
