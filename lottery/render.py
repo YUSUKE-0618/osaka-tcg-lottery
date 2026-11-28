@@ -152,15 +152,24 @@ function period(r){
   if (r.start || r.end) return `${r.start || "?"} 〜 ${r.end || "?"}`;
   return "";
 }
+function cleanTitle(t){
+  // 「○○ on X: "本文"」は「本文」だけにして長さをそろえる
+  const m = /^(.+?) on X: "?([\s\S]*)$/.exec(t || "");
+  let body = m ? m[2] : (t || ""), via = m ? `Xの投稿（${m[1]}）` : "";
+  body = body.replace(/https?:\/\/t\.co\/\S+/g, "").replace(/\s+/g, " ").trim();
+  if (body.length > 70) body = body.slice(0, 69) + "…";
+  return {body, via};
+}
 function card(r){
   const ended = r.status === "終了";
+  const ct = cleanTitle(r.title);
   const kind = r.kind === "Web申込" ? '<span class="b web">Web申込</span>'
     : r.kind === "要来店（店頭QR）" ? '<span class="b qr">要来店QR</span>' : '<span class="b qr">要来店（店頭）</span>';
   const apply = safeUrl(r.apply_url), src = safeUrl(r.source_url);
   return `<div class="card ${ended?"ended":""}">
     <div class="badges">${catBadge(r.category)}${kind}${r.is_new?'<span class="b new">新着48h</span>':""}${r.closing?'<span class="b close">締切24h以内</span>':""}${ended?'<span class="b end">終了</span>':""}</div>
-    <div class="title">${esc(r.title)}</div>
-    <div class="meta">${esc(r.store)}${r.area?" ・ "+esc(r.area):""}</div>
+    <div class="title">${esc(ct.body)}</div>
+    <div class="meta">${esc(r.store)}${r.area?" ・ "+esc(r.area):""}${ct.via?" ・ "+esc(ct.via):""}</div>
     <dl class="key">
       ${must("抽選期間", period(r))}
       ${must("結果発表", r.result)}
