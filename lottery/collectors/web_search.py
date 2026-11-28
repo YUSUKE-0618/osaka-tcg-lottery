@@ -32,8 +32,8 @@ def find_apply_url(text: str) -> str:
     for m in _URL.finditer(text):
         u = m.group(0)
         end = m.end()
-        if text[end:end + 1] in ("…", ".") or text[end:end + 3] == "...":
-            continue  # 途中で切れている
+        if u.endswith(".") or text[end:end + 1] in ("…", "."):
+            continue  # 「...」「…」で途中で切れている
         host = re.sub(r"^https?://", "", u).split("/")[0]
         if any(host == h or host.endswith("." + h) for h in _SKIP_HOSTS) or "/" not in u.split("//")[-1]:
             continue

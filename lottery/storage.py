@@ -6,7 +6,7 @@ import sqlite3
 from datetime import datetime
 from pathlib import Path
 
-from .models import Lottery
+from .models import Lottery, norm
 from .textutil import JST
 
 SCHEMA = """
@@ -50,7 +50,18 @@ class Store:
             self.conn.execute("UPDATE lotteries SET data=?, last_seen=? WHERE key=?",
                               (json.dumps(merged, ensure_ascii=False), now.isoformat(), key))
             return False
-        lot.first_seen = now
+        # 締切が後からわかった場合など、同じ抽選の古い行（締切なし）が残らないように置き換える
+        first_seen = now
+        same = (norm(lot.title), norm(lot.store), (lot.apply_url or lot.source_url).strip())
+        for k, data in self.conn.execute("SELECT key, data FROM lotteries").fetchall():
+            d = json.loads(data)
+            if (norm(d.get("title", "")), norm(d.get("store", "")),
+                    (d.get("apply_url") or d.get("source_url") or "").strip()) == same \
+                    or (d.get("source_url") == lot.source_url and norm(d.get("title", "")) == norm(lot.title)):
+                if d.get("first_seen"):
+                    first_seen = min(first_seen, datetime.fromisoformat(d["first_seen"]))
+                self.conn.execute("DELETE FROM lotteries WHERE key=?", (k,))
+        lot.first_seen = first_seen
         lot.last_seen = now
         self.conn.execute("INSERT INTO lotteries(key, data, first_seen, last_seen) VALUES (?,?,?,?)",
                           (key, json.dumps(lot.to_dict(), ensure_ascii=False),

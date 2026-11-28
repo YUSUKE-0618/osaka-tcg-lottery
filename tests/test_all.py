@@ -391,3 +391,18 @@ def test_web_search_extracts_period_result_url(settings):
     assert it.apply_end == datetime(2026, 11, 29, 23, 59, tzinfo=JST)
     assert it.result_text.startswith("12月3日(木)")
     assert it.apply_url == "https://aeonretail.com/Pokemon/lottery"
+
+
+def test_truncated_url_not_used():
+    assert web_search.find_apply_url("応募ページ aeonretail.com/Page/k-entry_0...... ") == ""
+    assert web_search.find_apply_url("応募ページ aeonretail.com/Page/entry ") == "https://aeonretail.com/Page/entry"
+
+
+def test_row_replaced_when_deadline_found(tmp_path):
+    st = Store(tmp_path / "d.db")
+    t0 = datetime(2026, 11, 27, tzinfo=JST)
+    st.upsert(Lottery(title="T", store="S", source_url="https://x/1"), t0)
+    st.upsert(Lottery(title="T", store="S", source_url="https://x/1", apply_end=t0 + timedelta(days=3)),
+              t0 + timedelta(hours=6))
+    rows = st.all()
+    assert len(rows) == 1 and rows[0].apply_end and rows[0].first_seen == t0
