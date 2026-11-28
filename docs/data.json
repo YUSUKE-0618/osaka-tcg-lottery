@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/28(土) 22:23",
+ "generated_at": "2026/11/29(日) 04:15",
  "rows": [
   {
    "category": "ポケカ",
@@ -20,7 +20,7 @@
    "first_seen": "2026/11/28(土) 12:17",
    "status": "受付中・予定",
    "is_new": true,
-   "closing": false
+   "closing": true
   },
   {
    "category": "ワンピース",
@@ -41,7 +41,7 @@
    "first_seen": "2026/11/28(土) 11:49",
    "status": "受付中・予定",
    "is_new": true,
-   "closing": false
+   "closing": true
   },
   {
    "category": "ポケカ",
@@ -68,17 +68,17 @@
    "category": "ポケカ",
    "title": "あき【トレカLIFE】 on X: \"#ポケモンカード 抽選🔗 ・大阪府 ハドウシーカー https://t.co/iks6fZdCnM ・イオンスタイルオンライン ポケモンカード スターターセット ドラゴンボールカード BRIGHTNE…",
    "store": "イオンスタイルオンライン",
-   "area": "オンライン",
+   "area": "",
    "start": "",
    "end": "",
    "end_ts": null,
    "period_text": "",
    "result": "",
    "purchase": "",
-   "method": "Web申込（イオンスタイルオンライン会員）",
+   "method": "LivePocket（Web抽選）",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: #ポケモンカード 抽選🔗 ・大阪府 ハドウシーカー https://t.co/iks6fZdCnM ・イオンスタイルオンライン ポケモンカード スターターセット ドラゴンボールカード BRIGHTNESS OF HOPE https://t.co/2TSgJBaTPk 忘れないように いいね/保存&フォローも是非👍 …",
-   "apply_url": "",
+   "conditions": "検索結果の抜粋: #ポケモンカード 抽選🔗 ・大阪府 ハドウシーカー livepocket.jp/e/gufw7 ・イオンスタイルオンライン ポケモンカード スターターセット ドラゴンボールカード BRIGHTNESS OF HOPE aeonretail.com/Page/k-entry_0... #ポケモンカード 抽選🔗 ・大阪府…",
+   "apply_url": "https://livepocket.jp/e/gufw7",
    "source_url": "https://x.com/AkiPokemonLife/status/2125943587301204263",
    "first_seen": "2026/11/28(土) 01:57",
    "status": "受付中・予定",
@@ -553,17 +553,6 @@
    ]
   },
   {
-   "id": "ario_yao",
-   "name": "アリオ八尾（イトーヨーカドー）",
-   "status": "ok",
-   "count": 0,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「アリオ八尾 抽選 livepocket」: 19 件"
-   ]
-  },
-  {
    "id": "ario_otori",
    "name": "アリオ鳳（イトーヨーカドー）",
    "status": "ok",
@@ -571,7 +560,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「アリオ鳳 抽選 livepocket」: 20 件"
+    "検索「アリオ鳳 ポケモンカード 抽選」: 19 件"
    ]
   },
   {
@@ -582,7 +571,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ビックカメラ なんば店 ワンピースカード 抽選」: 20 件"
+    "検索「ビックカメラ なんば店 ポケモンカード 抽選」: 19 件"
    ]
   },
   {
@@ -593,7 +582,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ゲオ ワンピースカード 抽選販売」: 20 件"
+    "検索「ゲオ ポケモンカード 抽選販売」: 20 件"
    ]
   },
   {
@@ -604,7 +593,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ヤマダデンキ ワンピースカード 抽選」: 20 件"
+    "検索「ヤマダデンキ ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -615,7 +604,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ドラゴンスター 日本橋 ワンピースカード 抽選」: 20 件"
+    "検索「ドラゴンスター 日本橋 ポケモンカード 抽選」: 18 件"
    ]
   },
   {
@@ -626,17 +615,18 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「晴れる屋2 大阪 抽選」: 17 件"
+    "検索「晴れる屋2 ポケモンカード 抽選販売」: 20 件"
    ]
   },
   {
    "id": "x_livepocket",
    "name": "Xの抽選告知（大阪・LivePocket URL）",
    "status": "ok",
-   "count": 0,
+   "count": 1,
    "reason": "",
    "notes": [
-    "新規 0 件",
+    "新規 1 件",
+    "検索「site:x.com ワンピースカード 抽選 大阪 livepocket」: 20 件",
     "今回の検索回数の上限に達したため残りは次回"
    ]
   },
@@ -730,6 +720,17 @@
   {
    "id": "itoyokado_abeno",
    "name": "イトーヨーカドー あべの店",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "ario_yao",
+   "name": "アリオ八尾（イトーヨーカドー）",
    "status": "ok",
    "count": 0,
    "reason": "",
