@@ -171,6 +171,20 @@ sources:
       "駿河屋 日本橋": "駿河屋 日本橋"
     stale_days: 7
 
+  - id: x_onchainoutlaw_search
+    name: "@OnchainOutlaw の投稿（Brave検索経由）"
+    type: web_search
+    enabled: true
+    queries_per_run: 1
+    url_must_contain_any: ["x.com/OnchainOutlaw/", "twitter.com/OnchainOutlaw/"]
+    require_osaka_word: false
+    debug: true   # 検索結果の中身を report.json の notes に出す（確認用）
+    queries:
+      - 'site:x.com/OnchainOutlaw 抽選 大阪府'
+    known_stores:
+      "東住吉": "古本市場 東住吉店"
+    stale_days: 3
+
   - id: yodobashi
     name: "ヨドバシ・ドット・コム（Web抽選）"
     type: web_search

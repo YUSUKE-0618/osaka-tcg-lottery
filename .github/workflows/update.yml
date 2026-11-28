@@ -3,7 +3,12 @@ name: update-lottery-list
 on:
   schedule:
     - cron: "17 */6 * * *"   # 6時間ごと（UTC。混雑する0分を避けて17分）
-  workflow_dispatch: {}       # 手動実行ボタン
+  workflow_dispatch:          # 手動実行ボタン
+    inputs:
+      only:
+        description: "一部の情報源だけ実行（source id をカンマ区切り。空なら全部）"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -38,7 +43,9 @@ jobs:
           GOOGLE_CSE_KEY: ${{ secrets.GOOGLE_CSE_KEY }}
           GOOGLE_CSE_CX: ${{ secrets.GOOGLE_CSE_CX }}
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
-        run: python main.py
+          ONLY: ${{ github.event.inputs.only }}
+        run: |
+          if [ -n "$ONLY" ]; then python main.py --only "$ONLY"; else python main.py; fi
 
       - name: Commit results
         run: |

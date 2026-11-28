@@ -114,6 +114,11 @@ def main(argv=None) -> int:
     qr_pending = [p for p in qr_pending if p["store"] not in live_stores]
     report = [r.summary() for r in results]
     report_path = Path(args.out) / "report.json"
+    if args.only and not args.render_only and report_path.exists():
+        prev = json.loads(report_path.read_text(encoding="utf-8"))
+        ran = {r.source_id for r in results}
+        report = [s for s in prev.get("sources", []) if s["id"] not in ran] + report
+        qr_pending = [p for p in prev.get("qr_pending", []) if p.get("source_id") not in ran] + qr_pending
     if args.render_only and report_path.exists():
         prev = json.loads(report_path.read_text(encoding="utf-8"))
         report, qr_pending = prev.get("sources", []), prev.get("qr_pending", [])

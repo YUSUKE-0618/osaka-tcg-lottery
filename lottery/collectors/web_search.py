@@ -96,6 +96,9 @@ def collect(src: dict, fetcher: PoliteFetcher, settings: dict,
             res.notes.append(f"検索失敗「{q}」: {type(e).__name__}: {str(e)[:120]}")
             continue
         res.notes.append(f"検索「{q}」: {len(hits)} 件")
+        if src.get("debug"):
+            for h in hits[:8]:
+                res.notes.append(f"  hit: {h.url} | {strip_tags(h.title)[:50]} | {strip_tags(h.snippet)[:120]}")
         noise = settings.get("search_noise_words", DEFAULT_NOISE_WORDS)
         for h in hits:
             h.snippet = strip_tags(h.snippet)
