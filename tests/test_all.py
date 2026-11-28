@@ -421,3 +421,68 @@ def test_manual_entries(tmp_path):
     res = manual.collect({"id": "manual"}, tmp_path)
     assert len(res.items) == 1 and res.items[0].apply_end == datetime(2026, 11, 29, 23, 59, tzinfo=JST)
     assert any("必須" in n for n in res.notes)
+
+
+# ---------- X API ----------
+POST = """🏯近畿地方 | 大阪府2件
+《古本市場　東住吉店（大阪府）- 1件》
+・ワンピースカード抽選販売（ブースターパック　神の支配）
+https://t.co/AAA - 11/29(日)23:59〆
+
+《ふるいちイオンモール茨木店（大阪府）- 1件》
+・ワンピースカード抽選販売
+https://t.co/BBB - 11/29(日)21:00〆
+
+《古本市場 市川鬼高店（千葉県）- 1件》
+・ポケモンカード抽選
+https://t.co/CCC - 11/30(月)23:59〆"""
+
+
+def test_x_parse_post():
+    from lottery.collectors.x_account import parse_post, expand_urls
+    text = expand_urls(POST, {"urls": [{"url": "https://t.co/AAA", "expanded_url": "https://livepocket.jp/e/07lnd"},
+                                       {"url": "https://t.co/BBB", "expanded_url": "https://livepocket.jp/e/a5-yn"}]})
+    got = parse_post(text)
+    assert got[0] == {"store": "古本市場 東住吉店", "pref": "大阪府",
+                      "title": "ワンピースカード抽選販売(ブースターパック 神の支配)",
+                      "url": "https://livepocket.jp/e/07lnd", "deadline_text": "11/29(日)23:59"}
+    assert got[1]["url"] == "https://livepocket.jp/e/a5-yn" and got[2]["pref"] == "千葉県"
+
+
+def test_x_collect_osaka_city_only(settings, tmp_path, monkeypatch):
+    from lottery.collectors import x_account
+    monkeypatch.setenv("X_BEARER_TOKEN", "dummy")
+
+    class R:
+        def __init__(self, j): self._j = j
+        def raise_for_status(self): pass
+        def json(self): return self._j
+
+    class S:
+        calls = []
+        def get(self, url, headers=None, params=None, timeout=None):
+            S.calls.append((url, params))
+            if "/users/by/username/" in url:
+                return R({"data": {"id": "42"}})
+            return R({"data": [{"id": "900", "text": POST, "entities": {"urls": [
+                {"url": "https://t.co/AAA", "expanded_url": "https://livepocket.jp/e/07lnd"},
+                {"url": "https://t.co/BBB", "expanded_url": "https://livepocket.jp/e/a5-yn"}]}}],
+                "meta": {"newest_id": "900"}})
+    src = {"id": "x", "accounts": ["OnchainOutlaw"], "allow_stores": []}
+    res = x_account.collect(src, settings, tmp_path, session=S())
+    assert [(i.store, i.apply_url, i.area, i.category) for i in res.items] == [
+        ("古本市場 東住吉店", "https://livepocket.jp/e/07lnd", "東住吉", "ワンピース")]
+    it = res.items[0]
+    assert it.apply_end == datetime(2026, 11, 29, 23, 59, tzinfo=JST)
+    assert it.source_url == "https://x.com/OnchainOutlaw/status/900"
+    assert any("茨木" in n for n in res.notes)
+    # 2回目は since_id つきで新しい投稿だけ
+    x_account.collect(src, settings, tmp_path, session=S())
+    assert S.calls[-1][1]["since_id"] == "900"
+    assert sum("/users/by/username/" in c[0] for c in S.calls) == 1
+
+
+def test_x_without_token_skips(settings, tmp_path, monkeypatch):
+    from lottery.collectors import x_account
+    monkeypatch.delenv("X_BEARER_TOKEN", raising=False)
+    assert x_account.collect({"id": "x", "accounts": ["a"]}, settings, tmp_path).status == "skipped"

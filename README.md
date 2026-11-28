@@ -75,6 +75,14 @@ python main.py
 スマホでは GitHub Pages のURL（`https://<ユーザー名>.github.io/<リポジトリ名>/`）を開いてください。
 ページには `noindex` を付けていますが、公開リポジトリの Pages は誰でも見られる点にご注意ください。
 
+## Xのアカウントを見張る（X API・従量課金）
+
+`sources.yaml` の `x_accounts` の `accounts` に書いたアカウントの新しい投稿だけを6時間ごとに読み、
+《店舗名（大阪府）》のブロックにある抽選URL（LivePocket など）を店舗名とセットで取り込みます。
+GitHub の Secrets に `X_BEARER_TOKEN` を登録したときだけ動きます。料金は投稿の読み取り1件あたり約0.005ドルで、
+1回の読み取りは `max_posts_per_run` 件までに抑えています。大阪市内のエリア名が店舗名に無い店舗は
+`allow_stores` に足すと取り込みます（除外した店舗名は `docs/report.json` の notes に出ます）。
+
 ## 見つけた抽選を手で追加する（manual.yaml）
 
 Xの投稿や店頭で見つけた抽選は、`manual.yaml` に書き足すと次の自動更新で一覧に載ります。
