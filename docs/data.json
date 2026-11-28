@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/28(土) 12:17",
+ "generated_at": "2026/11/28(土) 12:19",
  "rows": [
   {
    "category": "ポケカ",
@@ -39,27 +39,6 @@
    "apply_url": "https://livepocket.jp/e/07lnd",
    "source_url": "https://x.com/OnchainOutlaw/status/2126478909420265871",
    "first_seen": "2026/11/28(土) 11:49",
-   "status": "受付中・予定",
-   "is_new": true,
-   "closing": false
-  },
-  {
-   "category": "ポケカ",
-   "title": "ポケカ予約速報@ポケモンカード情報 on X: \"FUTURISTIC BOX追加抽選のお届けは来年9月です\" / X",
-   "store": "ポケモンセンターオンライン",
-   "area": "全国・通販",
-   "start": "2026/12/01(火) 14:00",
-   "end": "2026/12/07(月) 16:59",
-   "end_ts": 1796630340.0,
-   "period_text": "12月1日(火)14:00~12月7日(月)16:59",
-   "result": "",
-   "purchase": "",
-   "method": "",
-   "kind": "Web申込",
-   "conditions": "検索結果の抜粋: ポケカ予約速報@ポケモ...追加抽選が発表!!いいねで保存🔖 📅抽選応募期間 12月1日(火)14:00~12月7日(月)16:59 🎯抽選結果発表日 ・「30th CELEBRATION」BOX:12月16日(水)15:00~ ... ポケカ予約速報@ポケモンカード情報 · @pokecachan8h · 【ポケカ…",
-   "apply_url": "",
-   "source_url": "https://x.com/pokecachan/status/2126245262566015459",
-   "first_seen": "2026/11/28(土) 12:17",
    "status": "受付中・予定",
    "is_new": true,
    "closing": false
@@ -255,27 +234,6 @@
   },
   {
    "category": "ワンピース",
-   "title": "ワンピースカードゲーム速報 - 抽選 再販予約通知 on X: \"【新カード公開】 「ONE PIECEカードゲーム スタートデッキ『バロックワークス』」ボーナスパックに収録✨ パラレル版 ✅Mr.0(クロコダイル) ✅ミス・ゴールデンウ…",
-   "store": "店舗未確認（リンク先で確認）",
-   "area": "全国・通販",
-   "start": "",
-   "end": "",
-   "end_ts": null,
-   "period_text": "",
-   "result": "",
-   "purchase": "",
-   "method": "",
-   "kind": "Web申込",
-   "conditions": "検索結果の抜粋: 世界最強の戦士、決戦の刻、ワンピースマガジン、受け継がれる意志などの再販・抽選・予約販売情報 新カード イベント情報等を速報でお知らせします!! 個人的に気になるワンピース関連グッズもたまに掲載✨ ポストにはアフィリエイト広告を利用しています。【広告】【PR】 #ad 等で明示 ファンアカウントです。 · Show …",
-   "apply_url": "",
-   "source_url": "https://x.com/onepiecenyuka/status/2124053711983182313",
-   "first_seen": "2026/11/28(土) 12:17",
-   "status": "受付中・予定",
-   "is_new": true,
-   "closing": false
-  },
-  {
-   "category": "ワンピース",
    "title": "ワンピースカードゲーム速報 - 抽選 再販予約通知 on X: \"イオンスタイルオンラインでイオンカード限定「ONE PIECEカードゲーム スタートデッキ 砂漠の王女と海賊たち/スタートデッキ バロックワークス」抽選受付開始しました✨\"…",
    "store": "イオンスタイルオンライン",
    "area": "全国・通販",
@@ -403,16 +361,6 @@
  ],
  "qr_pending": [],
  "report": [
-  {
-   "id": "manual",
-   "name": "手入力（manual.yaml）",
-   "status": "ok",
-   "count": 1,
-   "reason": "",
-   "notes": [
-    "新規 0 件"
-   ]
-  },
   {
    "id": "pokemoncenter_online",
    "name": "ポケモンセンターオンライン（お知らせ）",
@@ -671,6 +619,16 @@
    "notes": [
     "新規 7 件",
     "検索「ワンピースカードゲーム速報 抽選 受付期間」: 20 件"
+   ]
+  },
+  {
+   "id": "manual",
+   "name": "手入力（manual.yaml）",
+   "status": "ok",
+   "count": 1,
+   "reason": "",
+   "notes": [
+    "新規 0 件"
    ]
   }
  ]

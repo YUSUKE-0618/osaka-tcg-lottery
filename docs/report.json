@@ -1,16 +1,6 @@
 {
- "generated_at": "2026-11-28T12:17:10.863857+09:00",
+ "generated_at": "2026-11-28T12:19:00.004609+09:00",
  "sources": [
-  {
-   "id": "manual",
-   "name": "手入力（manual.yaml）",
-   "status": "ok",
-   "count": 1,
-   "reason": "",
-   "notes": [
-    "新規 0 件"
-   ]
-  },
   {
    "id": "pokemoncenter_online",
    "name": "ポケモンセンターオンライン（お知らせ）",
@@ -269,6 +259,16 @@
    "notes": [
     "新規 7 件",
     "検索「ワンピースカードゲーム速報 抽選 受付期間」: 20 件"
+   ]
+  },
+  {
+   "id": "manual",
+   "name": "手入力（manual.yaml）",
+   "status": "ok",
+   "count": 1,
+   "reason": "",
+   "notes": [
+    "新規 0 件"
    ]
   }
  ],
