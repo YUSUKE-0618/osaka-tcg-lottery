@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T11:49:14.381618+09:00",
+ "generated_at": "2026-11-28T11:49:36.551513+09:00",
  "sources": [
   {
    "id": "manual",
@@ -8,7 +8,205 @@
    "count": 1,
    "reason": "",
    "notes": [
-    "新規 1 件"
+    "新規 0 件"
+   ]
+  },
+  {
+   "id": "pokemoncenter_online",
+   "name": "ポケモンセンターオンライン（お知らせ）",
+   "status": "ok",
+   "count": 4,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "「抽選」を含むリンク 4 件"
+   ]
+  },
+  {
+   "id": "onepiece_official",
+   "name": "ONE PIECEカードゲーム公式（お知らせ）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "「抽選」を含むリンク 0 件"
+   ]
+  },
+  {
+   "id": "pokemoncenter_osaka",
+   "name": "ポケモンセンターオーサカ／オーサカDX（公式店舗ページ）",
+   "status": "excluded",
+   "count": 0,
+   "reason": "pokemon.co.jp の robots.txt で店舗ページ（/shop/）が禁止されているため取得しない",
+   "notes": [
+    "新規 0 件"
+   ]
+  },
+  {
+   "id": "livepocket",
+   "name": "LivePocket（キーワード検索）",
+   "status": "blocked",
+   "count": 0,
+   "reason": "LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+   "notes": [
+    "新規 0 件"
+   ]
+  },
+  {
+   "id": "furu1_higashisumiyoshi",
+   "name": "古本市場 東住吉店（店頭QR）",
+   "status": "ok",
+   "count": 0,
+   "reason": "申込URL未検出。要来店（店頭QR）として表示",
+   "notes": [
+    "新規 0 件",
+    "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "LivePocket内検索の候補 0 件",
+    "Web検索の候補 2 件",
+    "https://livepocket.jp/e/qrbnh: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
+   ]
+  },
+  {
+   "id": "kiddyland_umeda",
+   "name": "キデイランド大阪梅田店",
+   "status": "excluded",
+   "count": 0,
+   "reason": "店舗独自の抽選ページは未確認。キデイランドは LivePocket で抽選を行う例があるため livepocket 検索（キーワード「キデイランド 大阪梅田」）で拾います。",
+   "notes": [
+    "新規 0 件"
+   ]
+  },
+  {
+   "id": "surugaya_nipponbashi",
+   "name": "駿河屋 日本橋",
+   "status": "excluded",
+   "count": 0,
+   "reason": "店舗独自の抽選ページは未確認。駿河屋の店舗抽選は LivePocket の例があるため livepocket 検索（キーワード「駿河屋 日本橋」）で拾います。",
+   "notes": [
+    "新規 0 件"
+   ]
+  },
+  {
+   "id": "yodobashi",
+   "name": "ヨドバシ・ドット・コム（Web抽選）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "検索「ヨドバシ ワンピースカード 抽選販売」: 19 件"
+   ]
+  },
+  {
+   "id": "aeon",
+   "name": "イオンスタイルオンライン（Web抽選）",
+   "status": "ok",
+   "count": 1,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "検索「イオンスタイルオンライン ワンピースカード 抽選」: 20 件"
+   ]
+  },
+  {
+   "id": "itoyokado_abeno",
+   "name": "イトーヨーカドー あべの店",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "検索「イトーヨーカドー あべの 抽選 livepocket」: 20 件"
+   ]
+  },
+  {
+   "id": "ario_yao",
+   "name": "アリオ八尾（イトーヨーカドー）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "検索「アリオ八尾 抽選 livepocket」: 19 件"
+   ]
+  },
+  {
+   "id": "ario_otori",
+   "name": "アリオ鳳（イトーヨーカドー）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "検索「アリオ鳳 抽選 livepocket」: 20 件"
+   ]
+  },
+  {
+   "id": "biccamera_namba",
+   "name": "ビックカメラ なんば店（店頭レジ受付）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "検索「ビックカメラ なんば店 ワンピースカード 抽選」: 20 件"
+   ]
+  },
+  {
+   "id": "geo",
+   "name": "ゲオ（Web抽選・店舗受取）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "yamada",
+   "name": "ヤマダデンキ（アプリ抽選）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "dragonstar_nipponbashi",
+   "name": "ドラゴンスター 日本橋本店",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "hareruya2",
+   "name": "晴れる屋2（通販抽選・LivePocket）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "x_livepocket",
+   "name": "Xの抽選告知（大阪・LivePocket URL）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
    ]
   }
  ],
