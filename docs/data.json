@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/28(土) 11:28",
+ "generated_at": "2026/11/28(土) 11:30",
  "rows": [
   {
    "category": "ポケカ",
@@ -15,7 +15,7 @@
    "method": "Web申込（イオンスタイルオンライン会員）",
    "kind": "Web申込",
    "conditions": "検索結果の抜粋: 【ポケカ抽選情報】 ...売の事前エントリーに追加されました。 📅応募期間 11月26日(木) 11時〜11月29日(日) 23時59分まで 🔗応募ページ aeonretail.com/Page/k-entry_0...... 【ポケカ抽選情報】 イオンスタイルオンラインにてポケモンカード「スターターセットex 3種…",
-   "apply_url": "https://aeonretail.com/Page/k-entry_0......",
+   "apply_url": "",
    "source_url": "https://x.com/pokecayoyaku/status/2125743132105175539",
    "first_seen": "2026/11/28(土) 11:28",
    "status": "受付中・予定",
@@ -39,27 +39,6 @@
    "apply_url": "",
    "source_url": "https://www.pokemoncenter-online.com/news/?id=20261127",
    "first_seen": "2026/11/28(土) 11:28",
-   "status": "受付中・予定",
-   "is_new": true,
-   "closing": false
-  },
-  {
-   "category": "ポケカ",
-   "title": "12月1日(火)~12月7日(月)ポケモンカードゲーム30周年記念商品の抽選販売について",
-   "store": "ポケモンセンターオンライン",
-   "area": "オンライン",
-   "start": "",
-   "end": "",
-   "end_ts": null,
-   "period_text": "",
-   "result": "",
-   "purchase": "",
-   "method": "Web申込（ポケモンセンターオンライン・要ログイン）",
-   "kind": "Web申込",
-   "conditions": "",
-   "apply_url": "",
-   "source_url": "https://www.pokemoncenter-online.com/news/?id=20261127",
-   "first_seen": "2026/11/28(土) 00:08",
    "status": "受付中・予定",
    "is_new": true,
    "closing": false
@@ -102,27 +81,6 @@
    "apply_url": "",
    "source_url": "https://www.pokemoncenter-online.com/news/?id=20261120",
    "first_seen": "2026/11/28(土) 00:08",
-   "status": "受付中・予定",
-   "is_new": true,
-   "closing": false
-  },
-  {
-   "category": "ポケカ",
-   "title": "ポケモンカード抽選予約速報 on X: \"【ポケカ抽選情報】 イオンスタイルオンラインにてポケモンカード「スターターセットex 3種」の抽選応募受付が予告されています⚡ 「トレーディングカードゲーム」抽選販売の事前エントリーに追加されまし…",
-   "store": "イオンスタイルオンライン",
-   "area": "オンライン",
-   "start": "",
-   "end": "",
-   "end_ts": null,
-   "period_text": "11月26日(木) 11時〜11月29日(日) 23時59分まで 🔗応募ページ https://t.co/keHVBmPG",
-   "result": "",
-   "purchase": "",
-   "method": "Web申込（イオンスタイルオンライン会員）",
-   "kind": "Web申込",
-   "conditions": "検索結果の抜粋: 【ポケカ抽選情報】 ...売の事前エントリーに追加されました。 📅<strong>応募期間 11月26日(木) 11時〜11月29日(日) 23時59分まで</strong> 🔗応募ページ aeonretail.com/Page/k-entry_0...... 【ポケカ抽選情報】 イオンスタイルオンラインにてポケモン…",
-   "apply_url": "",
-   "source_url": "https://x.com/pokecayoyaku/status/2125743132105175539",
-   "first_seen": "2026/11/28(土) 01:57",
    "status": "受付中・予定",
    "is_new": true,
    "closing": false
@@ -186,7 +144,7 @@
    "count": 4,
    "reason": "",
    "notes": [
-    "新規 1 件",
+    "新規 0 件",
     "「抽選」を含むリンク 4 件"
    ]
   },
