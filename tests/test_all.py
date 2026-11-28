@@ -538,3 +538,10 @@ def test_joshin_title_from_snippet(settings):
     it = web_search.collect(src, None, settings, FakeSearch(hits), [6]).items[0]
     assert it.title.startswith("Joshin web 抽選販売：ポケモンカードゲーム MEGA 拡張パック『ストームエメラルダ』")
     assert it.category == "ポケカ"
+
+
+def test_start_only_announcement_ends_after_5_days():
+    t0 = datetime(2026, 11, 17, 13, 0, tzinfo=JST)
+    lot = Lottery(title="Joshin", store="J", apply_start=t0)
+    assert not is_ended(lot, t0 + timedelta(days=3))
+    assert is_ended(lot, t0 + timedelta(days=6))

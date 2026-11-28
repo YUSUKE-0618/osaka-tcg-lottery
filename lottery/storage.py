@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import json
 import sqlite3
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 
 from .models import Lottery, norm
@@ -95,6 +95,9 @@ ENDED_WORDS = ("販売終了", "受付終了", "中止")
 
 def is_ended(lot: Lottery, now: datetime) -> bool:
     if lot.apply_end and lot.apply_end < now:
+        return True
+    # 締切が無く開始日だけわかる告知は、開始から5日たったら終了扱い（多くの抽選の受付は数日のため）
+    if not lot.apply_end and lot.apply_start and now - lot.apply_start > timedelta(days=5):
         return True
     # 締切が取れない記事は、掲載から stale_days 日（既定14日）で終了扱い
     stale = (lot.extra or {}).get("stale_after")
