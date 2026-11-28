@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/28(土) 12:32",
+ "generated_at": "2026/11/28(土) 12:34",
  "rows": [
   {
    "category": "ポケカ",
@@ -60,69 +60,6 @@
    "apply_url": "",
    "source_url": "https://www.pokemoncenter-online.com/news/?id=20261127",
    "first_seen": "2026/11/28(土) 11:28",
-   "status": "受付中・予定",
-   "is_new": true,
-   "closing": false
-  },
-  {
-   "category": "ポケカ",
-   "title": "【ゲーム】[候補] Joshin / ポケモンカードゲーム MEGA スタートデッキ100 バトルコレクション · Issue #939 · supremebuyer1991-svg/card-lottery-bot · GitHub",
-   "store": "ジョーシン（アプリ抽選・店舗受取）",
-   "area": "オンライン",
-   "start": "",
-   "end": "",
-   "end_ts": null,
-   "period_text": "",
-   "result": "",
-   "purchase": "",
-   "method": "ジョーシンアプリから応募（会員ランク条件あり）。当選者は指定店舗で購入",
-   "kind": "Web申込",
-   "conditions": "検索結果の抜粋: ゲーム: pokemon 店舗: Joshin ... 2026-11-17T13:00:00+09:00 〜 None 当選発表: ハドウシーカー:11月27日(金)・12月4日(金) 午後以降、その他:11月24日(火)・1...... ゲーム: pokemon 店舗: Joshin 商品: ポケモンカードゲーム…",
-   "apply_url": "https://nyuka-now.com/archives/162248",
-   "source_url": "https://github.com/supremebuyer1991-svg/card-lottery-bot/issues/939",
-   "first_seen": "2026/11/28(土) 12:32",
-   "status": "受付中・予定",
-   "is_new": true,
-   "closing": false
-  },
-  {
-   "category": "ポケカ",
-   "title": "【ゲーム】[候補] Joshin / ポケモンカードゲーム MEGA 拡張パック「ストームエメラルダ」 · Issue #942 · supremebuyer1991-svg/card-lottery-bot · GitHub",
-   "store": "ジョーシン（アプリ抽選・店舗受取）",
-   "area": "オンライン",
-   "start": "",
-   "end": "",
-   "end_ts": null,
-   "period_text": "",
-   "result": "",
-   "purchase": "",
-   "method": "ジョーシンアプリから応募（会員ランク条件あり）。当選者は指定店舗で購入",
-   "kind": "Web申込",
-   "conditions": "検索結果の抜粋: ゲーム: pokemon 店舗: Joshin ... 2026-11-17T13:00:00+09:00 〜 None 当選発表: ハドウシーカー:11月27日(金)・12月4日(金) 午後以降、その他:11月24日(火)・12月...... ゲーム: pokemon 店舗: Joshin 商品: ポケモンカードゲ…",
-   "apply_url": "https://nyuka-now.com/archives/162248",
-   "source_url": "https://github.com/supremebuyer1991-svg/card-lottery-bot/issues/942",
-   "first_seen": "2026/11/28(土) 12:32",
-   "status": "受付中・予定",
-   "is_new": true,
-   "closing": false
-  },
-  {
-   "category": "ポケカ",
-   "title": "【ゲーム】[候補] Joshin / ポケモンカードゲーム ハイクラスパック「MEGAドリームex」 · Issue #940 · supremebuyer1991-svg/card-lottery-bot · GitHub",
-   "store": "ジョーシン（アプリ抽選・店舗受取）",
-   "area": "オンライン",
-   "start": "",
-   "end": "",
-   "end_ts": null,
-   "period_text": "",
-   "result": "",
-   "purchase": "",
-   "method": "ジョーシンアプリから応募（会員ランク条件あり）。当選者は指定店舗で購入",
-   "kind": "Web申込",
-   "conditions": "検索結果の抜粋: ゲーム: pokemon 店舗: Joshin 商品: ポケモンカードゲーム ハイクラスパック「MEGAドリームex」 受付: 2026-11-17T13:00:00+09:00 〜 None 当選発表: ハドウシーカー:11月27日(金)・12月4日(金) 午後以降、その他:11月24日(火)・12月1日(火) 午…",
-   "apply_url": "https://nyuka-now.com/archives/162248",
-   "source_url": "https://github.com/supremebuyer1991-svg/card-lottery-bot/issues/940",
-   "first_seen": "2026/11/28(土) 12:32",
    "status": "受付中・予定",
    "is_new": true,
    "closing": false
@@ -685,16 +622,6 @@
    ]
   },
   {
-   "id": "manual",
-   "name": "手入力（manual.yaml）",
-   "status": "ok",
-   "count": 1,
-   "reason": "",
-   "notes": [
-    "新規 0 件"
-   ]
-  },
-  {
    "id": "joshin_web",
    "name": "Joshin webショップ（抽選販売ページ）",
    "status": "blocked",
@@ -713,6 +640,16 @@
    "notes": [
     "新規 3 件",
     "検索「ジョーシンアプリ ポケモンカード 抽選」: 20 件"
+   ]
+  },
+  {
+   "id": "manual",
+   "name": "手入力（manual.yaml）",
+   "status": "ok",
+   "count": 1,
+   "reason": "",
+   "notes": [
+    "新規 0 件"
    ]
   }
  ]
