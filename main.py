@@ -14,7 +14,7 @@ import json
 import sys
 from pathlib import Path
 
-from lottery.collectors import html_links, livepocket, qr_search, web_search
+from lottery.collectors import html_links, livepocket, manual, qr_search, web_search
 from lottery.collectors.base import SourceResult
 from lottery.config import load_config
 from lottery.http import PoliteFetcher
@@ -41,6 +41,8 @@ def run_source(src: dict, fetcher: PoliteFetcher, settings: dict, searcher,
             return html_links.collect(src, fetcher, settings)
         if t == "qr_search":
             return qr_search.collect(src, fetcher, settings, searcher)
+        if t == "manual":
+            return manual.collect(src, ROOT)
         if t == "web_search":
             return web_search.collect(src, fetcher, settings, searcher,
                                       query_budget if query_budget is not None else [99])
@@ -105,6 +107,9 @@ def main(argv=None) -> int:
         print(f"絞り込み条件に合わないWeb検索データを {removed} 件削除")
     lots = store.all()
     qr_pending = [p for r in results for p in r.qr_pending]
+    # 申込URLつきの抽選が受付中・予定にある店舗は「要来店（店頭QR）」欄から外す
+    live_stores = {l.store for l in lots if l.apply_url and not is_ended(l, now)}
+    qr_pending = [p for p in qr_pending if p["store"] not in live_stores]
     report = [r.summary() for r in results]
     report_path = Path(args.out) / "report.json"
     if args.render_only and report_path.exists():

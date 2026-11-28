@@ -406,3 +406,18 @@ def test_row_replaced_when_deadline_found(tmp_path):
               t0 + timedelta(hours=6))
     rows = st.all()
     assert len(rows) == 1 and rows[0].apply_end and rows[0].first_seen == t0
+
+
+def test_manual_entries(tmp_path):
+    from lottery.collectors import manual
+    (tmp_path / "manual.yaml").write_text("""entries:
+  - category: ワンピース
+    title: "抽選A"
+    store: "古本市場 東住吉店"
+    period: "2026年11月28日(土) 09:30 〜 2026年11月29日(日) 23:59"
+    apply_url: "https://livepocket.jp/e/07lnd"
+  - title: "店舗なし"
+""", encoding="utf-8")
+    res = manual.collect({"id": "manual"}, tmp_path)
+    assert len(res.items) == 1 and res.items[0].apply_end == datetime(2026, 11, 29, 23, 59, tzinfo=JST)
+    assert any("必須" in n for n in res.notes)
