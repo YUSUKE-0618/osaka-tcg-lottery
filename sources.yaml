@@ -174,11 +174,11 @@ sources:
 
   # @OnchainOutlaw は Brave の検索結果に投稿が出てこなかった（2026/11/28 確認）ため無効。X API（x_accounts）で取得する
   - id: x_onchainoutlaw_search
-    name: "@OnchainOutlaw（ライポケ通知）の投稿（Brave検索経由）"
+    # アカウント名・表示名「ライポケ通知」のどちらでも検索結果に出ない（2026/11/28 確認）ため停止。X API（x_accounts）で取得する
+    name: "@OnchainOutlaw（ライポケ通知）の投稿（Brave検索経由・停止中）"
     type: web_search
-    enabled: true
-    debug: true
-    queries_per_run: 3
+    enabled: false
+    queries_per_run: 1
     url_must_contain_any: ["x.com/OnchainOutlaw/", "twitter.com/OnchainOutlaw/"]
     queries:
       - '"ライポケ通知" 抽選 大阪府'
