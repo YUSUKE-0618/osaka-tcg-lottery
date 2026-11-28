@@ -159,7 +159,8 @@ sources:
     # URLは必須にせず「Xの投稿」で「大阪市内のエリア名」があるものを拾う（申込リンクは投稿を開いて確認）
     require_livepocket_url: false
     url_must_contain_any: ["x.com/", "twitter.com/"]
-    require_osaka_word: true      # 抜粋に大阪市内のエリア名が書かれているものだけ
+    require_osaka_word: true      # 抜粋に大阪市内のエリア名（または extra_osaka_words）が書かれているものだけ
+    extra_osaka_words: ["大阪府"]   # 「・大阪府 ハドウシーカー livepocket.jp/e/…」のような投稿も拾う（市外の可能性あり・店舗未確認で表示）
     queries:
       - 'site:x.com ポケモンカード 抽選 大阪 livepocket'
       - 'site:x.com ワンピースカード 抽選 大阪 livepocket'
@@ -171,21 +172,15 @@ sources:
       "駿河屋 日本橋": "駿河屋 日本橋"
     stale_days: 7
 
+  # @OnchainOutlaw は Brave の検索結果に投稿が出てこなかった（2026/11/28 確認）ため無効。X API（x_accounts）で取得する
   - id: x_onchainoutlaw_search
-    name: "@OnchainOutlaw の投稿（Brave検索経由）"
+    name: "@OnchainOutlaw の投稿（Brave検索経由・検索に出ないため停止中）"
     type: web_search
-    enabled: true
-    queries_per_run: 3
-    url_must_contain_any: ["x.com/OnchainOutlaw/", "twitter.com/OnchainOutlaw/"]
-    require_osaka_word: false
-    debug: true   # 検索結果の中身を report.json の notes に出す（確認用）
+    enabled: false
+    queries_per_run: 1
+    url_must_contain_any: ["x.com/OnchainOutlaw/"]
     queries:
       - 'site:x.com/OnchainOutlaw 抽選 大阪府'
-      - 'OnchainOutlaw 抽選 livepocket'
-      - 'site:x.com OnchainOutlaw'
-    known_stores:
-      "東住吉": "古本市場 東住吉店"
-    stale_days: 3
 
   - id: yodobashi
     name: "ヨドバシ・ドット・コム（Web抽選）"

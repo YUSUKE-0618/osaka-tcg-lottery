@@ -81,7 +81,8 @@ def collect(src: dict, fetcher: PoliteFetcher, settings: dict,
     must_any = [nfkc(x) for x in src.get("must_contain_any", [])]
     need_lp = bool(src.get("require_livepocket_url", False))
     need_osaka = bool(src.get("require_osaka_word", False))
-    osaka_words = [nfkc(k) for a in settings.get("areas", []) for k in a.get("keywords", [])] + ["大阪市"]
+    osaka_words = ([nfkc(k) for a in settings.get("areas", []) for k in a.get("keywords", [])] + ["大阪市"]
+                   + [nfkc(w) for w in src.get("extra_osaka_words", [])])
     known_stores = src.get("known_stores", {})  # 抜粋中の語 → 店舗名
     seen: set[str] = set()
 
