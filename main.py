@@ -14,7 +14,7 @@ import json
 import sys
 from pathlib import Path
 
-from lottery.collectors import html_links, livepocket, manual, qr_search, web_search, x_account
+from lottery.collectors import html_links, livepocket, manual, page_watch, qr_search, web_search, x_account
 from lottery.collectors.base import SourceResult
 from lottery.config import load_config
 from lottery.http import PoliteFetcher
@@ -41,6 +41,8 @@ def run_source(src: dict, fetcher: PoliteFetcher, settings: dict, searcher,
             return html_links.collect(src, fetcher, settings)
         if t == "qr_search":
             return qr_search.collect(src, fetcher, settings, searcher)
+        if t == "page_watch":
+            return page_watch.collect(src, fetcher, settings)
         if t == "x_account":
             return x_account.collect(src, settings, ROOT)
         if t == "manual":

@@ -505,3 +505,26 @@ def test_cut_field_and_display_name():
     assert web_search.cut_field("12月1日(火)14:00~12月7日(月)16:59 🎯抽選結果発表日 ・30th") == "12月1日(火)14:00~12月7日(月)16:59"
     assert web_search.cut_field("12月4日(金) 18時 🛒購入期間 12月4日") == "12月4日(金) 18時"
     assert "抽選" not in web_search.title_body('ワンピースカードゲーム速報 - 抽選 再販予約通知 on X: "【新カード公開】"')
+
+
+JOSHIN = """<html><body><header>menu</header><h1>抽選販売について</h1>
+<h2>ポケモンカードゲーム</h2>
+<ul><li>MEGA 拡張パック 『ハドウシーカー』</li><li>スタートデッキ100『バトルコレクション』</li><li>※写真と実際の商品は異なる場合があります</li></ul>
+<p>11/17(火) からの抽選販売の応募受付は終了いたしました。</p>
+<h3>当選発表・ご購入について</h3>
+<p>ハドウシーカーは11/27(金)午後以降・12/4(金)午後以降、順次メールにてご案内させていただきます。</p>
+<h2>抽選販売の注意事項</h2><p>注意</p></body></html>"""
+
+
+def test_page_watch_joshin(settings):
+    from lottery.collectors import page_watch
+    f, _ = fetcher_with({"https://joshinweb.jp/robots.txt": (200, "User-agent: *\nDisallow: /cgi-bin/\n"),
+                         "https://joshinweb.jp/toy/c_chusen.html": JOSHIN})
+    res = page_watch.collect({"id": "j", "url": "https://joshinweb.jp/toy/c_chusen.html", "store": "Joshin webショップ"},
+                             f, settings)
+    assert len(res.items) == 1
+    it = res.items[0]
+    assert it.category == "ポケカ" and "ハドウシーカー" in it.title and "※" not in it.title
+    assert it.status_text == "受付終了"
+    assert it.result_text.startswith("ハドウシーカーは11/27(金)午後以降")
+    assert is_ended(it, datetime(2026, 11, 28, tzinfo=JST))

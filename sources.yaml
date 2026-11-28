@@ -43,7 +43,7 @@ settings:
     "GEO": "ゲオ"
     "ヤマダ": "ヤマダデンキ"
     "エディオン": "エディオン"
-    "ジョーシン": "Joshin"
+    "ジョーシン": "ジョーシン"
     "Joshin": "Joshin"
     "楽天ブックス": "楽天ブックス"
     "Amazon": "Amazon"
@@ -249,6 +249,29 @@ sources:
     queries:
       - 'ワンピースカードゲーム速報 抽選 受付期間'
       - 'ワンピースカードゲーム速報 抽選受付 告知'
+    stale_days: 7
+
+  - id: joshin_web
+    name: "Joshin webショップ（抽選販売ページ）"
+    type: page_watch
+    enabled: true
+    url: "https://joshinweb.jp/toy/c_chusen.html"
+    store: "Joshin webショップ"
+    area: "オンライン"
+    method: "Web申込（ジョーシンスマイルプログラムの会員ランク＋メルマガ購読者に届く案内メールから応募）"
+
+  - id: joshin_app
+    name: "ジョーシン（アプリ抽選・店舗受取）"
+    type: web_search
+    enabled: true
+    store: "ジョーシン（アプリ抽選・店舗受取）"
+    area: "オンライン"
+    method: "ジョーシンアプリから応募（会員ランク条件あり）。当選者は指定店舗で購入"
+    queries_per_run: 1
+    must_contain_any: ["ジョーシン", "Joshin", "上新電機"]
+    queries:
+      - 'ジョーシンアプリ ポケモンカード 抽選'
+      - 'ジョーシン ワンピースカード 抽選'
     stale_days: 7
 
   - id: yodobashi
