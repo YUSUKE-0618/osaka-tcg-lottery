@@ -260,6 +260,22 @@ sources:
     area: "オンライン"
     method: "Web申込（ジョーシンスマイルプログラムの会員ランク＋メルマガ購読者に届く案内メールから応募）"
 
+  # GitHub上からは joshinweb.jp の robots.txt が 403 で読めないため、検索エンジンに載った同ページの内容（告知）を拾う
+  - id: joshin_web_search
+    name: "Joshin webショップ 抽選ページ（検索結果経由・告知）"
+    type: web_search
+    enabled: true
+    store: "Joshin webショップ"
+    area: "オンライン"
+    method: "Web申込（会員ランク＋メルマガ購読者に届く案内メールから応募）。受付中かどうかはリンク先で確認"
+    queries_per_run: 1
+    url_must_contain_any: ["joshinweb.jp/toy/c_chusen"]
+    title_prefix: "Joshin web 抽選販売："
+    queries:
+      - 'joshinweb.jp 抽選販売 ポケモンカードゲーム'
+      - 'joshinweb.jp 抽選販売 ONE PIECEカードゲーム'
+    stale_days: 7
+
   - id: joshin_app
     name: "ジョーシン（アプリ抽選・店舗受取）"
     type: web_search

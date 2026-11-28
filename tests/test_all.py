@@ -528,3 +528,13 @@ def test_page_watch_joshin(settings):
     assert it.status_text == "受付終了"
     assert it.result_text.startswith("ハドウシーカーは11/27(金)午後以降")
     assert is_ended(it, datetime(2026, 11, 28, tzinfo=JST))
+
+
+def test_joshin_title_from_snippet(settings):
+    hits = [SearchHit("https://joshinweb.jp/toy/c_chusen.html", "c chusen",
+                      "抽選販売について ポケモンカードゲーム こちらは下記商品の抽選販売となります。 ・ポケモンカードゲーム MEGA 拡張パック『ストームエメラルダ』 ・ポケモンカードゲーム スターターセットex『イーブイex』 ※スターターセットのご応募はいずれか一つ")]
+    src = {"id": "jw", "store": "Joshin webショップ", "queries": ["q"],
+           "url_must_contain_any": ["joshinweb.jp/toy/c_chusen"], "title_prefix": "Joshin web 抽選販売："}
+    it = web_search.collect(src, None, settings, FakeSearch(hits), [6]).items[0]
+    assert it.title.startswith("Joshin web 抽選販売：ポケモンカードゲーム MEGA 拡張パック『ストームエメラルダ』")
+    assert it.category == "ポケカ"
