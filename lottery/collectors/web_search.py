@@ -110,7 +110,7 @@ def collect(src: dict, fetcher: PoliteFetcher, settings: dict,
             break
         query_budget[0] -= 1
         try:
-            hits = searcher.search(q)
+            hits = searcher.search(q, src.get("freshness", "pw"))
         except Exception as e:
             res.notes.append(f"検索失敗「{q}」: {type(e).__name__}: {str(e)[:120]}")
             continue

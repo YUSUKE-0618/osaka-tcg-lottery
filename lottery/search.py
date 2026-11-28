@@ -39,7 +39,7 @@ class BaseSearch:
             time.sleep(wait)
         self._last = time.monotonic()
 
-    def search(self, query: str) -> list[SearchHit]:
+    def search(self, query: str, freshness: str = "pw") -> list[SearchHit]:
         raise NotImplementedError
 
 
@@ -51,10 +51,12 @@ class BraveSearch(BaseSearch):
         super().__init__(**kw)
         self.key = key
 
-    def search(self, query: str) -> list[SearchHit]:
+    def search(self, query: str, freshness: str = "pw") -> list[SearchHit]:
         self._throttle()
-        r = requests.get(self.URL, params={"q": query, "count": 20, "country": "JP",
-                                           "search_lang": "jp", "freshness": "pw"},
+        params = {"q": query, "count": 20, "country": "JP", "search_lang": "jp"}
+        if freshness:
+            params["freshness"] = freshness
+        r = requests.get(self.URL, params=params,
                          headers={"X-Subscription-Token": self.key, "Accept": "application/json"},
                          timeout=self.timeout)
         r.raise_for_status()
@@ -74,10 +76,12 @@ class GoogleCSE(BaseSearch):
         super().__init__(**kw)
         self.key, self.cx = key, cx
 
-    def search(self, query: str) -> list[SearchHit]:
+    def search(self, query: str, freshness: str = "pw") -> list[SearchHit]:
         self._throttle()
-        r = requests.get(self.URL, params={"key": self.key, "cx": self.cx, "q": query,
-                                           "num": 10, "lr": "lang_ja", "dateRestrict": "w1"},
+        params = {"key": self.key, "cx": self.cx, "q": query, "num": 10, "lr": "lang_ja"}
+        if freshness:
+            params["dateRestrict"] = {"pd": "d1", "pw": "w1", "pm": "m1"}.get(freshness, "w1")
+        r = requests.get(self.URL, params=params,
                          timeout=self.timeout)
         r.raise_for_status()
         return [SearchHit(it.get("link", ""), it.get("title", ""), it.get("snippet", ""))

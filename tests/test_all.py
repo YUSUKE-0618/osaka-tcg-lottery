@@ -152,7 +152,7 @@ class FakeSearch(BaseSearch):
         self.min_interval = 0
         self.hits = hits
 
-    def search(self, q):
+    def search(self, q, freshness="pw"):
         return self.hits
 
 
@@ -348,7 +348,7 @@ def test_web_search_budget_and_rotation(settings):
     budget = [1]
     class Count(FakeSearch):
         n = 0
-        def search(self, q):
+        def search(self, q, freshness="pw"):
             Count.n += 1
             return []
     web_search.collect({"id": "x", "queries": qs, "queries_per_run": 4}, None, settings, Count([]), budget)
