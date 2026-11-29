@@ -1,48 +1,6 @@
 {
- "generated_at": "2026/11/29(日) 22:24",
+ "generated_at": "2026/11/30(月) 04:16",
  "rows": [
-  {
-   "category": "ポケカ",
-   "title": "ポケモンカード抽選予約速報 on X: \"【ポケカ抽選情報】 イオンスタイルオンラインにてポケモンカード「スターターセットex 3種」の抽選応募受付が予告されています⚡ 「トレーディングカードゲーム」抽選販売の事前エントリーに追加されまし…",
-   "store": "イオンスタイルオンライン",
-   "area": "全国・通販",
-   "start": "2026/11/26(木) 11:00",
-   "end": "2026/11/29(日) 23:59",
-   "end_ts": 1795964340.0,
-   "period_text": "11月26日(木) 11時〜11月29日(日) 23時59分",
-   "result": "",
-   "purchase": "",
-   "method": "",
-   "kind": "Web申込",
-   "conditions": "検索結果の抜粋: 【ポケカ抽選情報】 ...事前エントリーに追加されました。 📅応募期間 11月26日(木) 11時〜11月29日(日) 23時59分まで 🔗応募ページ https://t.co/keHVBmPGH9... ポケモンカード抽選予約速報 · @pokecayoyaku · Fan account · Show trans…",
-   "apply_url": "",
-   "source_url": "https://x.com/pokecayoyaku/status/2125743132105175539",
-   "first_seen": "2026/11/28(土) 12:17",
-   "status": "受付中・予定",
-   "is_new": true,
-   "closing": true
-  },
-  {
-   "category": "ワンピース",
-   "title": "ワンピースカード抽選販売（ブースターパック 神の支配）",
-   "store": "古本市場 東住吉店",
-   "area": "東住吉",
-   "start": "2026/11/28(土) 09:30",
-   "end": "2026/11/29(日) 23:59",
-   "end_ts": 1795964340.0,
-   "period_text": "2026年11月28日(土) 09:30 〜 2026年11月29日(日) 23:59",
-   "result": "2026年11月30日(月)〜12月2日(水)",
-   "purchase": "2026年12月5日(土)〜12月6日(日)（店頭で購入）",
-   "method": "LivePocket（店頭QRの飛び先・要会員登録）",
-   "kind": "Web申込",
-   "conditions": "1人1回。当選者本人のみ購入可。購入時に住所入りの身分証と「ふるいちアプリ」の提示が必要",
-   "apply_url": "https://livepocket.jp/e/07lnd",
-   "source_url": "https://x.com/OnchainOutlaw/status/2126478909420265871",
-   "first_seen": "2026/11/28(土) 11:49",
-   "status": "受付中・予定",
-   "is_new": true,
-   "closing": true
-  },
   {
    "category": "ポケカ",
    "title": "12月1日(火)~12月7日(月)ポケモンカードゲーム30周年記念商品の抽選販売について",
@@ -103,7 +61,7 @@
    "source_url": "https://www.pokemoncenter-online.com/news/?id=20261120",
    "first_seen": "2026/11/28(土) 00:08",
    "status": "受付中・予定",
-   "is_new": true,
+   "is_new": false,
    "closing": false
   },
   {
@@ -119,8 +77,8 @@
    "purchase": "",
    "method": "",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: 【ポケカ抽選情報】 ... ・メガシンフォニア ・ホワイトフレア 📅応募期間 12月20日(日) 23時59分まで 👉35,800円(税込) 👉当選者50名 👉会員限定、購入履歴が必要 ... 【ポケカ抽選情報】 エディオンネットショップにてポケモンカード福袋の抽選応募受付が開始⚡ ✅対象商品 ・拡張パック 30th…",
-   "apply_url": "https://edion-cp.com/edionnet01031",
+   "conditions": "検索結果の抜粋: 【ポケカ抽選情報】 エディオンネットショップにてポケモンカード福袋の抽選応募受付が開始⚡ ✅対象商品 ・拡張パック 30th CELEBRATION ・ストームエメラルダ ・アビスアイ ... 【ポケカ抽選情報】 エディオンネットショップにてポケモンカード福袋の抽選応募受付が開始⚡ ✅対象商品 ・拡張パック 30th…",
+   "apply_url": "",
    "source_url": "https://x.com/pokecayoyaku/status/2125418833410511289",
    "first_seen": "2026/11/28(土) 12:17",
    "status": "受付中・予定",
@@ -140,8 +98,8 @@
    "purchase": "",
    "method": "",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: ポケモンカード抽選予約速報 ...意「いいね&ブックマーク」で忘れずチェック! 📅受付期間 11月27日 17時 ~ 🔗拡張パック 30th CELEBRATION 1999.co.jp/11371442 🔗30th CELEBRATION ... ポケモンカード抽選予約速報 · @pokecayoyaku · Fa…",
-   "apply_url": "https://1999.co.jp/11371442",
+   "conditions": "検索結果の抜粋: 【ポケカ抽選情報】 ...意「いいね&ブックマーク」で忘れずチェック! 📅受付期間 11月27日 17時 ~ 🔗拡張パック 30th CELEBRATION https://t.co/tG5km6xyCV 🔗30th CELEBRATION ... 【ポケカ抽選情報】 ホビーサーチで「ポケモンカードゲーム」各種の抽選…",
+   "apply_url": "",
    "source_url": "https://x.com/pokecayoyaku/status/2125824116800545055",
    "first_seen": "2026/11/28(土) 12:17",
    "status": "受付中・予定",
@@ -174,15 +132,15 @@
    "title": "ポケモンカード抽選予約速報 on X: \"ローソン Loppi「プレミアムデッキセット エーフィ・ブラッキー」抽選受付開始です⚡ ✅当選した場合の受取期間 2026年12月18日(金)以降 受け取り開始より7日間 過ぎると受取が出来なくな…",
    "store": "ローソン（Loppi）",
    "area": "全国・通販",
-   "start": "2026/11/29(日) 23:30",
+   "start": "",
    "end": "",
    "end_ts": null,
-   "period_text": "11月29日(日) 23時30分",
-   "result": "12月4日(金) 18時 ·",
+   "period_text": "",
+   "result": "",
    "purchase": "",
    "method": "",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: ポケモンカード抽選予約速報 ... エーフィ・ブラッキー」の抽選応募受付が開始⚡ 📅応募期間 11月29日(日) 23時30分まで ※Loppi抽選申込は、2026年11月25日(水)10:00までにローソンWEB会... ローソン Loppi「プレミアムデッキセット エーフィ・ブラッキー」抽選受付開始です⚡ ✅当選…",
+   "conditions": "検索結果の抜粋: ローソン Loppi「プレミアムデッキセット エーフィ・ブラッキー」抽選受付開始です⚡ ✅当選した場合の受取期間 2026年12月18日(金)以降 受け取り開始より7日間 過ぎると受取が出来なくなります。 既に記載しています... ポケモンカード抽選予約速報 · @pokecayoyaku · Fan account…",
    "apply_url": "",
    "source_url": "https://x.com/pokecayoyaku/status/2125468508662403124",
    "first_seen": "2026/11/28(土) 12:17",
@@ -318,6 +276,48 @@
   },
   {
    "category": "ポケカ",
+   "title": "ポケモンカード抽選予約速報 on X: \"【ポケカ抽選情報】 イオンスタイルオンラインにてポケモンカード「スターターセットex 3種」の抽選応募受付が予告されています⚡ 「トレーディングカードゲーム」抽選販売の事前エントリーに追加されまし…",
+   "store": "イオンスタイルオンライン",
+   "area": "全国・通販",
+   "start": "2026/11/26(木) 11:00",
+   "end": "2026/11/29(日) 23:59",
+   "end_ts": 1795964340.0,
+   "period_text": "11月26日(木) 11時〜11月29日(日) 23時59分",
+   "result": "",
+   "purchase": "",
+   "method": "",
+   "kind": "Web申込",
+   "conditions": "検索結果の抜粋: 【ポケカ抽選情報】 イオンスタイルオンラインにてポケモンカード「スターターセットex 3種」の抽選応募受付が予告されています⚡ 「トレーディングカードゲーム」抽選販売の事前エントリーに追加されました。 ... ポケモンカード抽選予約速報 · @pokecayoyaku · Fan account · Show tra…",
+   "apply_url": "",
+   "source_url": "https://x.com/pokecayoyaku/status/2125743132105175539",
+   "first_seen": "2026/11/28(土) 12:17",
+   "status": "終了",
+   "is_new": true,
+   "closing": false
+  },
+  {
+   "category": "ワンピース",
+   "title": "ワンピースカード抽選販売（ブースターパック 神の支配）",
+   "store": "古本市場 東住吉店",
+   "area": "東住吉",
+   "start": "2026/11/28(土) 09:30",
+   "end": "2026/11/29(日) 23:59",
+   "end_ts": 1795964340.0,
+   "period_text": "2026年11月28日(土) 09:30 〜 2026年11月29日(日) 23:59",
+   "result": "2026年11月30日(月)〜12月2日(水)",
+   "purchase": "2026年12月5日(土)〜12月6日(日)（店頭で購入）",
+   "method": "LivePocket（店頭QRの飛び先・要会員登録）",
+   "kind": "Web申込",
+   "conditions": "1人1回。当選者本人のみ購入可。購入時に住所入りの身分証と「ふるいちアプリ」の提示が必要",
+   "apply_url": "https://livepocket.jp/e/07lnd",
+   "source_url": "https://x.com/OnchainOutlaw/status/2126478909420265871",
+   "first_seen": "2026/11/28(土) 11:49",
+   "status": "終了",
+   "is_new": true,
+   "closing": false
+  },
+  {
+   "category": "ポケカ",
    "title": "★ポケモンカード新作・再販速報 on X: \"Joshin webショップにて拡張パック「ハドウシーカー」を含むポケカ各種BOXの抽選が開始📣 https://t.co/pDwa9zpbWO 📅応募期間 11/17(火)13時以降順次メー…",
    "store": "Joshin webショップ",
    "area": "オンライン",
@@ -397,7 +397,7 @@
    "source_url": "https://www.pokemoncenter-online.com/news/?id=20261030",
    "first_seen": "2026/11/28(土) 00:08",
    "status": "終了",
-   "is_new": true,
+   "is_new": false,
    "closing": false
   },
   {
@@ -418,7 +418,7 @@
    "source_url": "https://www.pokemoncenter-online.com/news/?id=20260929",
    "first_seen": "2026/11/28(土) 00:08",
    "status": "終了",
-   "is_new": true,
+   "is_new": false,
    "closing": false
   },
   {
@@ -443,7 +443,14 @@
    "closing": false
   }
  ],
- "qr_pending": [],
+ "qr_pending": [
+  {
+   "store": "古本市場 東住吉店",
+   "area": "東住吉",
+   "period": "",
+   "source_id": "furu1_higashisumiyoshi"
+  }
+ ],
  "report": [
   {
    "id": "x_accounts",
@@ -553,17 +560,6 @@
    ]
   },
   {
-   "id": "yamada",
-   "name": "ヤマダデンキ（アプリ抽選）",
-   "status": "ok",
-   "count": 0,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「ヤマダデンキ ワンピースカード 抽選」: 20 件"
-   ]
-  },
-  {
    "id": "dragonstar_nipponbashi",
    "name": "ドラゴンスター 日本橋本店",
    "status": "ok",
@@ -571,7 +567,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ドラゴンスター 日本橋 ワンピースカード 抽選」: 20 件"
+    "検索「ドラゴンスター 日本橋 ポケモンカード 抽選」: 18 件"
    ]
   },
   {
@@ -582,7 +578,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「晴れる屋2 大阪 抽選」: 19 件"
+    "検索「晴れる屋2 ポケモンカード 抽選販売」: 20 件"
    ]
   },
   {
@@ -593,8 +589,8 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「site:x.com ワンピースカード 抽選 大阪 livepocket」: 20 件",
-    "検索「site:x.com ポケカ 抽選 梅田 OR なんば OR 日本橋 OR 天王寺 OR 東住吉」: 4 件"
+    "検索「site:x.com ポケモンカード 抽選 大阪 livepocket」: 20 件",
+    "検索「site:x.com ワンピースカード 抽選 大阪 livepocket」: 20 件"
    ]
   },
   {
@@ -615,7 +611,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ポケカ予約速報 抽選 受付開始」: 20 件"
+    "検索「ポケカ予約速報 抽選 応募期間」: 19 件"
    ]
   },
   {
@@ -626,18 +622,18 @@
    "reason": "",
    "notes": [
     "新規 2 件",
-    "検索「ポケモンカード抽選予約速報 ポケカ抽選情報 受付期間」: 20 件"
+    "検索「ポケモンカード抽選予約速報 抽選 受付開始」: 20 件"
    ]
   },
   {
    "id": "x_onepiecenyuka",
    "name": "X: ワンピースカードゲーム速報（@onepiecenyuka）",
    "status": "ok",
-   "count": 0,
+   "count": 5,
    "reason": "",
    "notes": [
     "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "検索「ワンピースカードゲーム速報 抽選 受付期間」: 20 件"
    ]
   },
   {
@@ -731,6 +727,17 @@
   {
    "id": "geo",
    "name": "ゲオ（Web抽選・店舗受取）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "yamada",
+   "name": "ヤマダデンキ（アプリ抽選）",
    "status": "ok",
    "count": 0,
    "reason": "",
