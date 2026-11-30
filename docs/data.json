@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/30(月) 22:44",
+ "generated_at": "2026/12/01(火) 04:27",
  "rows": [
   {
    "category": "ポケカ",
@@ -14,7 +14,7 @@
    "purchase": "",
    "method": "",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: 【ポケカ抽選予告】 ...ット)」の抽選応募受付が明日開始⚡ 📅応募期間 11月30日(月) 11時〜12月3日(木) 17時59分 ※店舗レンタル会員機能付きPontaカードとゲオアプリ... 【ポケカ抽選予告】 GEO(ゲオ)にて「拡張パック ハドウシーカー」「30th CELEBRATION カードセット(9種…",
+   "conditions": "検索結果の抜粋: 【ポケカ抽選予告】 GEO(ゲオ)にて「拡張パック ハドウシーカー」「30th CELEBRATION カードセット(9種セット)」の抽選応募受付が明日開始⚡ 📅応募期間 11月30日(月) 11時〜12月3日(木) ... 【ポケカ抽選予告】 GEO(ゲオ)にて「拡張パック ハドウシーカー」「30th CELEBR…",
    "apply_url": "",
    "source_url": "https://x.com/pokecayoyaku/status/2126968062369050765",
    "first_seen": "2026/11/30(月) 22:44",
@@ -47,21 +47,21 @@
    "category": "ポケカ",
    "title": "あき【トレカLIFE】 on X: \"#ポケモンカード 抽選🔗 ・大阪府 ハドウシーカー https://t.co/iks6fZdCnM ・イオンスタイルオンライン ポケモンカード スターターセット ドラゴンボールカード BRIGHTNE…",
    "store": "イオンスタイルオンライン",
-   "area": "",
+   "area": "オンライン",
    "start": "",
    "end": "",
    "end_ts": null,
    "period_text": "",
    "result": "",
    "purchase": "",
-   "method": "LivePocket（Web抽選）",
+   "method": "Web申込（イオンスタイルオンライン会員）",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: #ポケモンカード 抽選🔗 ・大阪府 ハドウシーカー livepocket.jp/e/gufw7 ・イオンスタイルオンライン ポケモンカード スターターセット ドラゴンボールカード BRIGHTNESS OF HOPE aeonretail.com/Page/k-entry_0... #ポケモンカード 抽選🔗 ・大阪府…",
-   "apply_url": "https://livepocket.jp/e/gufw7",
+   "conditions": "検索結果の抜粋: #ポケモンカード 抽選🔗 ・大阪府 ハドウシーカー https://t.co/iks6fZdCnM ・イオンスタイルオンライン ポケモンカード スターターセット ドラゴンボールカード BRIGHTNESS OF HOPE https://t.co/2TSgJBaTPk 忘れないように いいね/保存&フォローも是非👍 …",
+   "apply_url": "",
    "source_url": "https://x.com/AkiPokemonLife/status/2125943587301204263",
    "first_seen": "2026/11/29(日) 04:15",
    "status": "受付中・予定",
-   "is_new": true,
+   "is_new": false,
    "closing": false
   },
   {
@@ -77,7 +77,7 @@
    "purchase": "",
    "method": "Web申込（イオンスタイルオンライン会員）",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: ポケカ30周年BOX(30th ...予約・抽選・ポケセンオンライン再販情報をお知らせ💡 | PSA鑑定 | 高騰情報📈 | 宣伝などはDMより相談可能です | Amazonアソシエイト・プログラムに参加 | eBay Partnerに参加しています ... 【イオンスタイルオンライン】エント... ポケカ30周年B…",
+   "conditions": "検索結果の抜粋: ポケカ30周年BOX(30th CELEBRATION)予約情報を速報します🔔 フォロー&amp;通知ONで予約・抽選・ポケセンオンライン再販情報をお知らせ💡 | PSA鑑定 | 高騰情報📈 | 宣伝などはDMより相談可能です | Amazonアソシエイト・プログラムに参加 | eBay Partnerに参加していま…",
    "apply_url": "",
    "source_url": "https://x.com/pokecachan/status/2127189915284947133",
    "first_seen": "2026/11/30(月) 22:44",
@@ -140,8 +140,8 @@
    "purchase": "",
    "method": "",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: ポケモンカード抽選予約速報 ...意「いいね&ブックマーク」で忘れずチェック! 📅受付期間 11月27日 17時 ~ 🔗拡張パック 30th CELEBRATION 1999.co.jp/11371442 🔗30th CELEBRATION ... ポケモンカード抽選予約速報 · @pokecayoyaku · Fa…",
-   "apply_url": "https://1999.co.jp/11371442",
+   "conditions": "検索結果の抜粋: 【ポケカ抽選情報】 ...意「いいね&ブックマーク」で忘れずチェック! 📅受付期間 11月27日 17時 ~ 🔗拡張パック 30th CELEBRATION https://t.co/tG5km6xyCV 🔗30th CELEBRATION ... 【ポケカ抽選情報】 ホビーサーチで「ポケモンカードゲーム」各種の抽選…",
+   "apply_url": "",
    "source_url": "https://x.com/pokecayoyaku/status/2125824116800545055",
    "first_seen": "2026/11/28(土) 12:17",
    "status": "受付中・予定",
@@ -174,15 +174,15 @@
    "title": "ポケモンカード抽選予約速報 on X: \"ローソン Loppi「プレミアムデッキセット エーフィ・ブラッキー」抽選受付開始です⚡ ✅当選した場合の受取期間 2026年12月18日(金)以降 受け取り開始より7日間 過ぎると受取が出来なくな…",
    "store": "ローソン（Loppi）",
    "area": "全国・通販",
-   "start": "2026/11/29(日) 23:30",
+   "start": "",
    "end": "",
    "end_ts": null,
-   "period_text": "11月29日(日) 23時30分",
-   "result": "12月4日(金) 18時 ·",
+   "period_text": "",
+   "result": "",
    "purchase": "",
    "method": "",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: ポケモンカード抽選予約速報 ... エーフィ・ブラッキー」の抽選応募受付が開始⚡ 📅応募期間 11月29日(日) 23時30分まで ※Loppi抽選申込は、2026年11月25日(水)10:00までにローソンWEB会... ローソン Loppi「プレミアムデッキセット エーフィ・ブラッキー」抽選受付開始です⚡ ✅当選…",
+   "conditions": "検索結果の抜粋: ローソン Loppi「プレミアムデッキセット エーフィ・ブラッキー」抽選受付開始です⚡ ✅当選した場合の受取期間 2026年12月18日(金)以降 受け取り開始より7日間 過ぎると受取が出来なくなります。 既に記載しています... ポケモンカード抽選予約速報 · @pokecayoyaku · Fan account…",
    "apply_url": "",
    "source_url": "https://x.com/pokecayoyaku/status/2125468508662403124",
    "first_seen": "2026/11/28(土) 12:17",
@@ -245,7 +245,7 @@
    "purchase": "",
    "method": "",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: ガンギHOBBYSHOPで「ONE PIECEカードゲーム 500年後の未来」抽選受付が開始✨ 📅期間 12月2日(水) 23時59分まで 🔽応募ページ https://t.co/JWw60URryS ワンピースカードゲーム速報 - 抽選 再販予約通知 · @onepiecenyuka · Fan account ·…",
+   "conditions": "検索結果の抜粋: ガンギHOBBYSHOPで「ONE PIECEカードゲーム 500年後の未来」抽選受付が開始✨ 📅期間 12月2日(水) 23時59分まで 🔽応募ページ https://t.co/JWw60URryS 世界最強の戦士、決戦の刻、ワンピースマガジン、受け継がれる意志などの再販・抽選・予約販売情報 新カード イベント情報…",
    "apply_url": "",
    "source_url": "https://x.com/onepiecenyuka/status/2125833905060323524",
    "first_seen": "2026/11/28(土) 12:17",
@@ -287,7 +287,7 @@
    "purchase": "",
    "method": "Web申込（イオンスタイルオンライン会員）",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: ワンピースカードゲーム速報 ...選受付が予告されています✨ 📅期間 11月25日(水) 11時〜11月26日(木) 23時59分 🎯当選発表 12月2日(水) 12時頃 🛒購入期間 12月2日(水) 12時〜12月3日(木) ... ワンピースカードゲーム速報 - 抽選 再販予約通知 · @onepiecenyuk…",
+   "conditions": "検索結果の抜粋: イオンスタイルオンライ... バロックワークス」抽選受付が予告されています✨ 📅期間 11月25日(水) 11時〜11月26日(木) ...... イオンスタイルオンラインでイオンカード限定「ONE PIECEカードゲーム スタートデッキ 砂漠の王女と海賊たち/スタートデッキ バロックワークス」抽選受付が予告されてい…",
    "apply_url": "",
    "source_url": "https://x.com/onepiecenyuka/status/2125022483007078649",
    "first_seen": "2026/11/28(土) 12:17",
@@ -308,7 +308,7 @@
    "purchase": "",
    "method": "Web申込（イオンスタイルオンライン会員）",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: イオンスタイルオンラインでイオンカード限定「ONE PIECEカードゲーム スタートデッキ 砂漠の王女と海賊たち/スタートデッキ バロックワークス」抽選受付開始しました✨ · ワンピースカードゲーム速報 - 抽選 再販予約通知 イオンスタイルオンラインでイオンカード限定「ONE PIECEカードゲーム スタートデッキ…",
+   "conditions": "検索結果の抜粋: イオンスタイルオンラインでイオンカード限定「ONE PIECEカードゲーム スタートデッキ 砂漠の王女と海賊たち/スタートデッキ バロックワークス」抽選受付開始しました✨ 世界最強の戦士、決戦の刻、ワンピースマガジン、受け継がれる意志などの再販・抽選・予約販売情報 新カード イベント情報等を速報でお知らせします!! …",
    "apply_url": "",
    "source_url": "https://x.com/onepiecenyuka/status/2125409428883349695",
    "first_seen": "2026/11/28(土) 12:17",
@@ -329,7 +329,7 @@
    "purchase": "",
    "method": "Web申込（イオンスタイルオンライン会員）",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: 【ポケカ抽選情報】 ...売の事前エントリーに追加されました。 📅応募期間 11月26日(木) 11時〜11月29日(日) 23時59分まで 🔗応募ページ aeonretail.com/Page/k-entry_0...... 【ポケカ抽選情報】 イオンスタイルオンラインにてポケモンカード「スターターセットex 3種…",
+   "conditions": "検索結果の抜粋: 【ポケカ抽選情報】 イオンスタイルオンラインにてポケモンカード「スターターセットex 3種」の抽選応募受付が予告されています⚡ 「トレーディングカードゲーム」抽選販売の事前エントリーに追加されました。 ... ポケモンカード抽選予約速報 · @pokecayoyaku · Fan account · Show tra…",
    "apply_url": "",
    "source_url": "https://x.com/pokecayoyaku/status/2125743132105175539",
    "first_seen": "2026/11/28(土) 12:17",
@@ -371,7 +371,7 @@
    "purchase": "",
    "method": "Web申込（会員ランク＋メルマガ購読者に届く案内メールから応募）。受付中かどうかはリンク先で確認",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: Joshin webショップにて拡張パック「ハドウシーカー」を含むポケカ各種BOXの抽選が開始📣 https://t.co/pDwa9zpbWO 📅応募期間 11/17(火)13時以降順次メールにて案内 🎯当選発表 ✅ハドウシ... ポケモンカード最新情報|定価入荷速報|抽選情報|先着予約|相場などをお知らせします。…",
+   "conditions": "検索結果の抜粋: Joshin webショップにて拡張パック「ハドウシーカー」を含むポケカ各種BOXの抽選が開始📣 https://t.co/pDwa9zpbWO 📅応募期間 11/17(火)13時以降順次メールにて案内 🎯当選発表 ✅ハドウシ... Joshin webショップにて拡張パック「ハドウシーカー」を含むポケカ各種BOXの…",
    "apply_url": "",
    "source_url": "https://x.com/pokeca_new_card/status/2122544270548799733",
    "first_seen": "2026/11/28(土) 12:45",
@@ -413,7 +413,7 @@
    "purchase": "",
    "method": "Web申込（会員ランク＋メルマガ購読者に届く案内メールから応募）。受付中かどうかはリンク先で確認",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: 【ポケカ抽選販売】 Joshin ...3時頃から抽選販売への案内メールが届きます 📅受付期間 11月17日(火)13時00分~ 🎯当選発表 &lt;ハドウシーカー&gt; ・11月17日(金)午後以降 ... 【ポケカ抽選販売】 Joshin Webショップにて「ハドウシーカー/MEGAドリームex/スタートデッキ…",
+   "conditions": "検索結果の抜粋: 【ポケカ抽選販売】 Joshin ...日13時頃から抽選販売への案内メールが届きます 📅受付期間 11月17日(火)13時00分~ 🎯当選発表 ・11月17日(金)午後以降 ・12月4日(金)午後以降 ... 【ポケカ抽選販売】 Joshin Webショップにて「ハドウシーカー/MEGAドリームex/スタートデッキ…",
    "apply_url": "",
    "source_url": "https://x.com/PokeGetInfoMain/status/2122541462520991813",
    "first_seen": "2026/11/28(土) 12:45",
@@ -565,7 +565,9 @@
     "新規 0 件",
     "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 1 件",
+    "Web検索の候補 3 件",
+    "https://livepocket.jp/e/x1x8-: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/d275s: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
    ]
   },
@@ -600,16 +602,6 @@
    ]
   },
   {
-   "id": "x_onchainoutlaw_search",
-   "name": "@OnchainOutlaw（ライポケ通知）の投稿（Brave検索経由・停止中）",
-   "status": "disabled",
-   "count": 0,
-   "reason": "sources.yaml で無効化",
-   "notes": [
-    "新規 0 件"
-   ]
-  },
-  {
    "id": "x_pokecachan",
    "name": "X: ポケカ予約速報（@pokecachan）",
    "status": "ok",
@@ -617,29 +609,29 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ポケカ予約速報 抽選 受付開始」: 20 件"
+    "検索「ポケカ予約速報 抽選 応募期間」: 20 件"
    ]
   },
   {
    "id": "x_pokecayoyaku",
    "name": "X: ポケモンカード抽選予約速報（@pokecayoyaku）",
    "status": "ok",
-   "count": 6,
+   "count": 4,
    "reason": "",
    "notes": [
-    "新規 3 件",
-    "検索「ポケモンカード抽選予約速報 ポケカ抽選情報 受付期間」: 20 件"
+    "新規 1 件",
+    "検索「ポケモンカード抽選予約速報 抽選 受付開始」: 20 件"
    ]
   },
   {
    "id": "x_onepiecenyuka",
    "name": "X: ワンピースカードゲーム速報（@onepiecenyuka）",
    "status": "ok",
-   "count": 3,
+   "count": 5,
    "reason": "",
    "notes": [
-    "新規 0 件",
-    "検索「ワンピースカードゲーム速報 抽選受付 告知」: 20 件"
+    "新規 1 件",
+    "検索「ワンピースカードゲーム速報 抽選 受付期間」: 20 件"
    ]
   },
   {
@@ -650,7 +642,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「Joshin webショップ 抽選販売 ポケモンカード 受付期間」: 20 件"
+    "検索「joshinweb.jp 抽選販売 ポケモンカードゲーム」: 20 件"
    ]
   },
   {
@@ -661,7 +653,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ジョーシン ワンピースカード 抽選」: 20 件"
+    "検索「ジョーシンアプリ ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -672,18 +664,18 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ヨドバシ ワンピースカード 抽選販売」: 19 件"
+    "検索「ヨドバシ・ドット・コム ポケモンカード 抽選販売」: 20 件"
    ]
   },
   {
    "id": "aeon",
    "name": "イオンスタイルオンライン（Web抽選）",
    "status": "ok",
-   "count": 4,
+   "count": 5,
    "reason": "",
    "notes": [
     "新規 2 件",
-    "検索「イオンスタイルオンライン ワンピースカード 抽選」: 20 件"
+    "検索「イオンスタイルオンライン ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -783,6 +775,16 @@
    "notes": [
     "新規 0 件",
     "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "x_onchainoutlaw_search",
+   "name": "@OnchainOutlaw（ライポケ通知）の投稿（Brave検索経由・停止中）",
+   "status": "disabled",
+   "count": 0,
+   "reason": "sources.yaml で無効化",
+   "notes": [
+    "新規 0 件"
    ]
   }
  ]
