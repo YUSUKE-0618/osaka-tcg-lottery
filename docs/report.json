@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T16:58:25.319003+09:00",
+ "generated_at": "2026-11-30T22:44:21.753791+09:00",
  "sources": [
   {
    "id": "x_accounts",
@@ -24,12 +24,11 @@
   {
    "id": "pokemoncenter_online",
    "name": "ポケモンセンターオンライン（お知らせ）",
-   "status": "ok",
-   "count": 4,
-   "reason": "",
+   "status": "blocked",
+   "count": 0,
+   "reason": "転送先が robots.txt で禁止されているパス",
    "notes": [
-    "新規 0 件",
-    "「抽選」を含むリンク 4 件"
+    "新規 0 件"
    ]
   },
   {
@@ -73,9 +72,8 @@
     "新規 0 件",
     "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 2 件",
-    "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/2no10jo_inperson: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
+    "Web検索の候補 1 件",
+    "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
    ]
   },
   {
@@ -109,18 +107,6 @@
    ]
   },
   {
-   "id": "x_livepocket",
-   "name": "Xの抽選告知（大阪・LivePocket URL）",
-   "status": "ok",
-   "count": 1,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「site:x.com ワンピースカード 抽選 大阪 livepocket」: 20 件",
-    "検索「site:x.com ポケカ 抽選 梅田 OR なんば OR 日本橋 OR 天王寺 OR 東住吉」: 3 件"
-   ]
-  },
-  {
    "id": "x_onchainoutlaw_search",
    "name": "@OnchainOutlaw（ライポケ通知）の投稿（Brave検索経由・停止中）",
    "status": "disabled",
@@ -138,40 +124,40 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ポケカ予約速報 抽選 応募期間」: 20 件"
+    "検索「ポケカ予約速報 抽選 受付開始」: 20 件"
    ]
   },
   {
    "id": "x_pokecayoyaku",
    "name": "X: ポケモンカード抽選予約速報（@pokecayoyaku）",
    "status": "ok",
-   "count": 5,
+   "count": 6,
    "reason": "",
    "notes": [
-    "新規 2 件",
-    "検索「ポケモンカード抽選予約速報 抽選 受付開始」: 20 件"
+    "新規 3 件",
+    "検索「ポケモンカード抽選予約速報 ポケカ抽選情報 受付期間」: 20 件"
    ]
   },
   {
    "id": "x_onepiecenyuka",
    "name": "X: ワンピースカードゲーム速報（@onepiecenyuka）",
    "status": "ok",
-   "count": 5,
+   "count": 3,
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ワンピースカードゲーム速報 抽選 受付期間」: 20 件"
+    "検索「ワンピースカードゲーム速報 抽選受付 告知」: 20 件"
    ]
   },
   {
    "id": "joshin_web_search",
    "name": "Joshin webショップ 抽選の告知（検索結果経由：抽選ページ・Xの告知投稿）",
    "status": "ok",
-   "count": 1,
+   "count": 3,
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「Joshin webショップ ONE PIECEカードゲーム 抽選」: 20 件"
+    "検索「Joshin webショップ 抽選販売 ポケモンカード 受付期間」: 20 件"
    ]
   },
   {
@@ -182,7 +168,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ジョーシンアプリ ポケモンカード 抽選」: 20 件"
+    "検索「ジョーシン ワンピースカード 抽選」: 20 件"
    ]
   },
   {
@@ -193,18 +179,18 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "検索「ヨドバシ ワンピースカード 抽選販売」: 19 件"
    ]
   },
   {
    "id": "aeon",
    "name": "イオンスタイルオンライン（Web抽選）",
    "status": "ok",
-   "count": 0,
+   "count": 4,
    "reason": "",
    "notes": [
-    "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "新規 2 件",
+    "検索「イオンスタイルオンライン ワンピースカード 抽選」: 20 件"
    ]
   },
   {
@@ -287,6 +273,17 @@
   {
    "id": "hareruya2",
    "name": "晴れる屋2（通販抽選・LivePocket）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "x_livepocket",
+   "name": "Xの抽選告知（大阪・LivePocket URL）",
    "status": "ok",
    "count": 0,
    "reason": "",
