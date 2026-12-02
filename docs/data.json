@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/02(水) 11:37",
+ "generated_at": "2026/12/02(水) 17:51",
  "rows": [
   {
    "category": "ポケカ",
@@ -17,7 +17,7 @@
    "conditions": "検索結果の抜粋: 【ポケカ抽選予告】 ...(9種セット)」の抽選応募受付が明日開始⚡ 📅応募期間 11月30日(月) 11時〜12月3日(木) 17時59分 ※店舗レンタル会員機能付きPontaカードとゲオア... 【ポケカ抽選予告】 GEO(ゲオ)にて「拡張パック ハドウシーカー」「30th CELEBRATION カードセット(…",
    "apply_url": "https://geo-online.co.jp/news/792",
    "source_url": "https://x.com/pokecayoyaku/status/2126968062369050765",
-   "first_seen": "2026/11/30(月) 22:44",
+   "first_seen": "2026/12/02(水) 11:37",
    "status": "受付中・予定",
    "is_new": true,
    "closing": false
@@ -77,7 +77,7 @@
    "purchase": "",
    "method": "Web申込（イオンスタイルオンライン会員）",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: ポケカ30周年BOX(30th ...予約・抽選・ポケセンオンライン再販情報をお知らせ💡 | PSA鑑定 | 高騰情報📈 | 宣伝などはDMより相談可能です | Amazonアソシエイト・プログラムに参加 | eBay Partnerに参加しています ... 【イオンスタイルオンライン】エント... ポケカ30周年B…",
+   "conditions": "検索結果の抜粋: ポケカ30周年BOX(30th CELEBRATION)予約情報を速報します🔔 フォロー&amp;通知ONで予約・抽選・ポケセンオンライン再販情報をお知らせ💡 | PSA鑑定 | 高騰情報📈 | 宣伝などはDMより相談可能です | Amazonアソシエイト・プログラムに参加 | eBay Partnerに参加していま…",
    "apply_url": "",
    "source_url": "https://x.com/pokecachan/status/2127189915284947133",
    "first_seen": "2026/11/30(月) 22:44",
@@ -329,7 +329,7 @@
    "purchase": "",
    "method": "Web申込（イオンスタイルオンライン会員）",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: イオンスタイルオンラインでイオンカード限定「ONE PIECEカードゲーム スタートデッキ 砂漠の王女と海賊たち/スタートデッキ バロックワークス」抽選受付開始しました✨ · ワンピースカードゲーム速報 - 抽選 再販予約通知 イオンスタイルオンラインでイオンカード限定「ONE PIECEカードゲーム スタートデッキ…",
+   "conditions": "検索結果の抜粋: イオンスタイルオンラインでイオンカード限定「ONE PIECEカードゲーム スタートデッキ 砂漠の王女と海賊たち/スタートデッキ バロックワークス」抽選受付開始しました✨ 世界最強の戦士、決戦の刻、ワンピースマガジン、受け継がれる意志などの再販・抽選・予約販売情報 新カード イベント情報等を速報でお知らせします!! …",
    "apply_url": "",
    "source_url": "https://x.com/onepiecenyuka/status/2125409428883349695",
    "first_seen": "2026/12/01(火) 17:50",
@@ -350,7 +350,7 @@
    "purchase": "",
    "method": "Web申込（イオンスタイルオンライン会員）",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: 【ポケカ抽選情報】 ...売の事前エントリーに追加されました。 📅応募期間 11月26日(木) 11時〜11月29日(日) 23時59分まで 🔗応募ページ aeonretail.com/Page/k-entry_0...... 【ポケカ抽選情報】 イオンスタイルオンラインにてポケモンカード「スターターセットex 3種…",
+   "conditions": "検索結果の抜粋: 【ポケカ抽選情報】 イオンスタイルオンラインにてポケモンカード「スターターセットex 3種」の抽選応募受付が予告されています⚡ 「トレーディングカードゲーム」抽選販売の事前エントリーに追加されました。 ... ポケモンカード抽選予約速報 · @pokecayoyaku · Fan account · Show tra…",
    "apply_url": "",
    "source_url": "https://x.com/pokecayoyaku/status/2125743132105175539",
    "first_seen": "2026/11/28(土) 12:17",
@@ -559,12 +559,11 @@
   {
    "id": "pokemoncenter_online",
    "name": "ポケモンセンターオンライン（お知らせ）",
-   "status": "ok",
-   "count": 4,
-   "reason": "",
+   "status": "blocked",
+   "count": 0,
+   "reason": "転送先が robots.txt で禁止されているパス",
    "notes": [
-    "新規 0 件",
-    "「抽選」を含むリンク 4 件"
+    "新規 0 件"
    ]
   },
   {
@@ -608,24 +607,11 @@
     "新規 0 件",
     "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 17 件",
+    "Web検索の候補 4 件",
     "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/vent_20261229: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/drpcq: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/vent_20270109: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/vent_2026: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/j3rau: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/1v2_4: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/neaxq: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/jnd_k: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/is37_1: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/is37_2: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/is37_5: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/s5cnl: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/pd632: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/banter0104_i: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/x3j6-: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/1wcrf: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
+    "https://livepocket.jp/e/haob5: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/ch7oa: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/i7gz3: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
    ]
   },
   {
@@ -659,25 +645,14 @@
    ]
   },
   {
-   "id": "yodobashi",
-   "name": "ヨドバシ・ドット・コム（Web抽選）",
-   "status": "ok",
-   "count": 0,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「ヨドバシ ワンピースカード 抽選販売」: 20 件"
-   ]
-  },
-  {
    "id": "aeon",
    "name": "イオンスタイルオンライン（Web抽選）",
    "status": "ok",
-   "count": 4,
+   "count": 5,
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「イオンスタイルオンライン ワンピースカード 抽選」: 20 件"
+    "検索「イオンスタイルオンライン ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -688,7 +663,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「イトーヨーカドー あべの 抽選 livepocket」: 20 件"
+    "検索「イトーヨーカドー あべの ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -699,7 +674,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「アリオ八尾 抽選 livepocket」: 19 件"
+    "検索「アリオ八尾 ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -710,7 +685,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「アリオ鳳 抽選 livepocket」: 19 件"
+    "検索「アリオ鳳 ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -721,7 +696,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ビックカメラ なんば店 ワンピースカード 抽選」: 20 件"
+    "検索「ビックカメラ なんば店 ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -731,8 +706,8 @@
    "count": 1,
    "reason": "",
    "notes": [
-    "新規 1 件",
-    "検索「ゲオ ワンピースカード 抽選販売」: 20 件"
+    "新規 0 件",
+    "検索「ゲオ ポケモンカード 抽選販売」: 20 件"
    ]
   },
   {
@@ -743,7 +718,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "検索「ヤマダデンキ ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -836,6 +811,17 @@
   {
    "id": "joshin_app",
    "name": "ジョーシン（アプリ抽選・店舗受取）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "yodobashi",
+   "name": "ヨドバシ・ドット・コム（Web抽選）",
    "status": "ok",
    "count": 0,
    "reason": "",
