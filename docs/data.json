@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/02(水) 23:36",
+ "generated_at": "2026/12/03(木) 05:20",
  "rows": [
   {
    "category": "ポケカ",
@@ -14,7 +14,7 @@
    "purchase": "",
    "method": "Web申込（GEO ID・Ponta連携などの条件あり）",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: 【ポケカ抽選予告】 ...(9種セット)」の抽選応募受付が明日開始⚡ 📅応募期間 11月30日(月) 11時〜12月3日(木) 17時59分 ※店舗レンタル会員機能付きPontaカードとゲオア... 【ポケカ抽選予告】 GEO(ゲオ)にて「拡張パック ハドウシーカー」「30th CELEBRATION カードセット(…",
+   "conditions": "検索結果の抜粋: @pokecayoyaku ポケモンカード抽選予約速報 @pokecayoyaku Fan account 【ポケカ抽選予告】 GEO(ゲオ)にて「拡張パック ハドウシーカー」「30th CELEBRATION カードセット(9種セット)」の抽選応募受付が明日開始⚡ 📅応募期間 11月30日(月)... 【ポケカ抽選…",
    "apply_url": "https://geo-online.co.jp/news/792",
    "source_url": "https://x.com/pokecayoyaku/status/2126968062369050765",
    "first_seen": "2026/12/02(水) 11:37",
@@ -61,7 +61,7 @@
    "source_url": "https://x.com/AkiPokemonLife/status/2125943587301204263",
    "first_seen": "2026/12/01(火) 04:27",
    "status": "受付中・予定",
-   "is_new": true,
+   "is_new": false,
    "closing": false
   },
   {
@@ -607,13 +607,15 @@
     "新規 0 件",
     "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 6 件",
+    "Web検索の候補 8 件",
     "https://livepocket.jp/e/jhsec: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/haob5: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/ch7oa: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/2riwc: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/i7gz3: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/i7gz3: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
+    "https://livepocket.jp/e/gfm20270223: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/im_5q: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/270530d: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/tqc-n: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
    ]
   },
   {
@@ -647,17 +649,6 @@
    ]
   },
   {
-   "id": "itoyokado_abeno",
-   "name": "イトーヨーカドー あべの店",
-   "status": "ok",
-   "count": 0,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「イトーヨーカドー あべの 抽選 livepocket」: 20 件"
-   ]
-  },
-  {
    "id": "ario_yao",
    "name": "アリオ八尾（イトーヨーカドー）",
    "status": "ok",
@@ -665,7 +656,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「アリオ八尾 抽選 livepocket」: 20 件"
+    "検索「アリオ八尾 ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -676,7 +667,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「アリオ鳳 抽選 livepocket」: 20 件"
+    "検索「アリオ鳳 ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -687,7 +678,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ビックカメラ なんば店 ワンピースカード 抽選」: 20 件"
+    "検索「ビックカメラ なんば店 ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -698,7 +689,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ゲオ ワンピースカード 抽選販売」: 20 件"
+    "検索「ゲオ ポケモンカード 抽選販売」: 20 件"
    ]
   },
   {
@@ -709,7 +700,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ヤマダデンキ ワンピースカード 抽選」: 20 件"
+    "検索「ヤマダデンキ ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -720,7 +711,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ドラゴンスター 日本橋 ワンピースカード 抽選」: 20 件"
+    "検索「ドラゴンスター 日本橋 ポケモンカード 抽選」: 19 件"
    ]
   },
   {
@@ -731,7 +722,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "検索「晴れる屋2 ポケモンカード 抽選販売」: 20 件"
    ]
   },
   {
@@ -824,6 +815,17 @@
   {
    "id": "aeon",
    "name": "イオンスタイルオンライン（Web抽選）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "itoyokado_abeno",
+   "name": "イトーヨーカドー あべの店",
    "status": "ok",
    "count": 0,
    "reason": "",
