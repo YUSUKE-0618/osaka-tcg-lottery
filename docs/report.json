@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T05:20:46.254821+09:00",
+ "generated_at": "2026-12-03T11:51:02.551531+09:00",
  "sources": [
   {
    "id": "x_accounts",
@@ -72,11 +72,21 @@
     "新規 0 件",
     "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 8 件",
+    "Web検索の候補 18 件",
     "https://livepocket.jp/e/jhsec: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/haob5: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/i7gz3: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/i7gz3: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/drpcq: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/vent_20270109: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/vent_2026: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/vent_20261229: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/j3rau: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/1v2_4: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/jnd_k: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/is37_1: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/is37_2: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/is37_5: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/gfm20270223: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/im_5q: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/270530d: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
@@ -114,17 +124,6 @@
    ]
   },
   {
-   "id": "ario_yao",
-   "name": "アリオ八尾（イトーヨーカドー）",
-   "status": "ok",
-   "count": 0,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「アリオ八尾 ポケモンカード 抽選」: 20 件"
-   ]
-  },
-  {
    "id": "ario_otori",
    "name": "アリオ鳳（イトーヨーカドー）",
    "status": "ok",
@@ -132,7 +131,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「アリオ鳳 ポケモンカード 抽選」: 20 件"
+    "検索「アリオ鳳 抽選 livepocket」: 20 件"
    ]
   },
   {
@@ -143,7 +142,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ビックカメラ なんば店 ポケモンカード 抽選」: 20 件"
+    "検索「ビックカメラ なんば店 ワンピースカード 抽選」: 20 件"
    ]
   },
   {
@@ -154,7 +153,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ゲオ ポケモンカード 抽選販売」: 20 件"
+    "検索「ゲオ ワンピースカード 抽選販売」: 20 件"
    ]
   },
   {
@@ -165,7 +164,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ヤマダデンキ ポケモンカード 抽選」: 20 件"
+    "検索「ヤマダデンキ ワンピースカード 抽選」: 20 件"
    ]
   },
   {
@@ -176,7 +175,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ドラゴンスター 日本橋 ポケモンカード 抽選」: 19 件"
+    "検索「ドラゴンスター 日本橋 ワンピースカード 抽選」: 20 件"
    ]
   },
   {
@@ -187,7 +186,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「晴れる屋2 ポケモンカード 抽選販売」: 20 件"
+    "検索「晴れる屋2 大阪 抽選」: 18 件"
    ]
   },
   {
@@ -198,6 +197,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
+    "検索「site:x.com ポケカ 抽選 梅田 OR なんば OR 日本橋 OR 天王寺 OR 東住吉」: 6 件",
     "今回の検索回数の上限に達したため残りは次回"
    ]
   },
@@ -291,6 +291,17 @@
   {
    "id": "itoyokado_abeno",
    "name": "イトーヨーカドー あべの店",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "ario_yao",
+   "name": "アリオ八尾（イトーヨーカドー）",
    "status": "ok",
    "count": 0,
    "reason": "",
