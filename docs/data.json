@@ -1,6 +1,27 @@
 {
- "generated_at": "2026/12/03(木) 17:59",
+ "generated_at": "2026/12/03(木) 23:42",
  "rows": [
+  {
+   "category": "ポケカ",
+   "title": "ポケカ予約速報@ポケモンカード情報 on X: \"これまで当選している人は、30th BOXのみ当選する可能性ありです! 🎯過去に購入済みの方「当選」パターン ・30th BOX(認証枠) ✅過去に購入済みの場合「落選」パターン ・30t…",
+   "store": "ポケモンセンターオンライン",
+   "area": "全国・通販",
+   "start": "2026/12/01(火) 14:00",
+   "end": "2026/12/07(月) 16:59",
+   "end_ts": 1796630340.0,
+   "period_text": "12月1日(火)14:00~12月7日(月)16:59",
+   "result": "",
+   "purchase": "",
+   "method": "",
+   "kind": "Web申込",
+   "conditions": "検索結果の抜粋: 【ポケカ30th】本日、ポケセンオンライン第4回『30th CELEBRATION』の追加抽選が開始します!!️ 発送時期からして最後の抽選かな? これまで当選している人は、30th BOXのみ当選する可能性ありです! 🎯過去に購入済みの方「当選」パターン ・30th BOX(認証枠) ✅過去に購入済みの場合「落選」…",
+   "apply_url": "",
+   "source_url": "https://x.com/pokecachan/status/2127631798968684620",
+   "first_seen": "2026/12/03(木) 23:42",
+   "status": "受付中・予定",
+   "is_new": true,
+   "closing": false
+  },
   {
    "category": "ポケカ",
    "title": "12月1日(火)~12月7日(月)ポケモンカードゲーム30周年記念商品の抽選販売について",
@@ -35,12 +56,12 @@
    "purchase": "",
    "method": "LivePocket（Web抽選）",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: #ポケモンカード 抽選🔗 ・大阪府 ハドウシーカー livepocket.jp/e/gufw7 ・イオンスタイルオンライン ポケモンカード スターターセット ドラゴンボールカード BRIGHTNESS OF HOPE aeonretail.com/Page/k-entry_0... 忘れないように... #ポケモンカ…",
+   "conditions": "検索結果の抜粋: @AkiPokemonLife あき【トレカLIFE】 @AkiPokemonLife #ポケモンカード 抽選🔗 ・大阪府 ハドウシーカー livepocket.jp/e/gufw7 ・イオンスタイルオンライン ポケモンカード スターターセット ドラゴンボールカード BRIGHTNESS OF HOPE... #ポケ…",
    "apply_url": "https://livepocket.jp/e/gufw7",
    "source_url": "https://x.com/AkiPokemonLife/status/2125943587301204263",
-   "first_seen": "2026/12/01(火) 04:27",
+   "first_seen": "2026/12/03(木) 17:59",
    "status": "受付中・予定",
-   "is_new": false,
+   "is_new": true,
    "closing": false
   },
   {
@@ -610,10 +631,10 @@
     "LivePocket内検索の候補 0 件",
     "Web検索の候補 13 件",
     "https://livepocket.jp/e/jhsec: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/6wxio: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/fmuuy: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/haob5: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/i7gz3: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/neaxq: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/jnd_k: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/is37_1: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/is37_2: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
@@ -652,17 +673,6 @@
    "reason": "店舗独自の抽選ページは未確認。駿河屋の店舗抽選は LivePocket の例があるため livepocket 検索（キーワード「駿河屋 日本橋」）で拾います。",
    "notes": [
     "新規 0 件"
-   ]
-  },
-  {
-   "id": "biccamera_namba",
-   "name": "ビックカメラ なんば店（店頭レジ受付）",
-   "status": "ok",
-   "count": 0,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「ビックカメラ なんば店 ワンピースカード 抽選」: 20 件"
    ]
   },
   {
@@ -716,7 +726,7 @@
    "count": 1,
    "reason": "",
    "notes": [
-    "新規 1 件",
+    "新規 0 件",
     "検索「site:x.com ポケモンカード 抽選 大阪 livepocket」: 20 件",
     "検索「site:x.com ワンピースカード 抽選 大阪 livepocket」: 20 件"
    ]
@@ -735,11 +745,11 @@
    "id": "x_pokecachan",
    "name": "X: ポケカ予約速報（@pokecachan）",
    "status": "ok",
-   "count": 0,
+   "count": 1,
    "reason": "",
    "notes": [
-    "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "新規 1 件",
+    "検索「ポケカ予約速報 抽選 受付開始」: 20 件"
    ]
   },
   {
@@ -833,6 +843,17 @@
   {
    "id": "ario_otori",
    "name": "アリオ鳳（イトーヨーカドー）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "biccamera_namba",
+   "name": "ビックカメラ なんば店（店頭レジ受付）",
    "status": "ok",
    "count": 0,
    "reason": "",
