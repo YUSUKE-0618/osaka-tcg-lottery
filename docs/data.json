@@ -1,27 +1,6 @@
 {
- "generated_at": "2026/12/03(木) 11:51",
+ "generated_at": "2026/12/03(木) 17:59",
  "rows": [
-  {
-   "category": "ポケカ",
-   "title": "ポケモンカード抽選予約速報 on X: \"【ポケカ抽選予告】 GEO(ゲオ)にて「拡張パック ハドウシーカー」「30th CELEBRATION カードセット(9種セット)」の抽選応募受付が明日開始⚡ 📅応募期間 11月30日(月) 11…",
-   "store": "ゲオ",
-   "area": "オンライン",
-   "start": "2026/11/30(月) 11:00",
-   "end": "2026/12/03(木) 17:59",
-   "end_ts": 1796288340.0,
-   "period_text": "11月30日(月) 11時〜12月3日(木) 17時59分 ※店舗レンタル会員機能付きPontaカードとゲオアプリの連携が",
-   "result": "12月17日(木)",
-   "purchase": "",
-   "method": "Web申込（GEO ID・Ponta連携などの条件あり）",
-   "kind": "Web申込",
-   "conditions": "検索結果の抜粋: @pokecayoyaku ポケモンカード抽選予約速報 @pokecayoyaku Fan account 【ポケカ抽選予告】 GEO(ゲオ)にて「拡張パック ハドウシーカー」「30th CELEBRATION カードセット(9種セット)」の抽選応募受付が明日開始⚡ 📅応募期間 11月30日(月) 11時〜12月3.…",
-   "apply_url": "https://geo-online.co.jp/news/792",
-   "source_url": "https://x.com/pokecayoyaku/status/2126968062369050765",
-   "first_seen": "2026/12/02(水) 11:37",
-   "status": "受付中・予定",
-   "is_new": true,
-   "closing": true
-  },
   {
    "category": "ポケカ",
    "title": "12月1日(火)~12月7日(月)ポケモンカードゲーム30周年記念商品の抽選販売について",
@@ -47,17 +26,17 @@
    "category": "ポケカ",
    "title": "あき【トレカLIFE】 on X: \"#ポケモンカード 抽選🔗 ・大阪府 ハドウシーカー https://t.co/iks6fZdCnM ・イオンスタイルオンライン ポケモンカード スターターセット ドラゴンボールカード BRIGHTNE…",
    "store": "イオンスタイルオンライン",
-   "area": "オンライン",
+   "area": "",
    "start": "",
    "end": "",
    "end_ts": null,
    "period_text": "",
    "result": "",
    "purchase": "",
-   "method": "Web申込（イオンスタイルオンライン会員）",
+   "method": "LivePocket（Web抽選）",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: #ポケモンカード 抽選🔗 ・大阪府 ハドウシーカー https://t.co/iks6fZdCnM ・イオンスタイルオンライン ポケモンカード スターターセット ドラゴンボールカード BRIGHTNESS OF HOPE https://t.co/2TSgJBaTPk 忘れないように いいね/保存&フォローも是非👍 …",
-   "apply_url": "",
+   "conditions": "検索結果の抜粋: #ポケモンカード 抽選🔗 ・大阪府 ハドウシーカー livepocket.jp/e/gufw7 ・イオンスタイルオンライン ポケモンカード スターターセット ドラゴンボールカード BRIGHTNESS OF HOPE aeonretail.com/Page/k-entry_0... 忘れないように... #ポケモンカ…",
+   "apply_url": "https://livepocket.jp/e/gufw7",
    "source_url": "https://x.com/AkiPokemonLife/status/2125943587301204263",
    "first_seen": "2026/12/01(火) 04:27",
    "status": "受付中・予定",
@@ -124,7 +103,7 @@
    "source_url": "https://x.com/pokecayoyaku/status/2127189213355679958",
    "first_seen": "2026/12/01(火) 17:50",
    "status": "受付中・予定",
-   "is_new": true,
+   "is_new": false,
    "closing": false
   },
   {
@@ -292,7 +271,7 @@
    "source_url": "https://x.com/gamegetnavi/status/2127235710336073768",
    "first_seen": "2026/12/01(火) 17:50",
    "status": "受付中・予定",
-   "is_new": true,
+   "is_new": false,
    "closing": false
   },
   {
@@ -334,7 +313,7 @@
    "source_url": "https://x.com/onepiecenyuka/status/2125409428883349695",
    "first_seen": "2026/12/01(火) 17:50",
    "status": "終了",
-   "is_new": true,
+   "is_new": false,
    "closing": false
   },
   {
@@ -377,6 +356,27 @@
    "first_seen": "2026/11/28(土) 11:49",
    "status": "終了",
    "is_new": false,
+   "closing": false
+  },
+  {
+   "category": "ポケカ",
+   "title": "ポケモンカード抽選予約速報 on X: \"【ポケカ抽選予告】 GEO(ゲオ)にて「拡張パック ハドウシーカー」「30th CELEBRATION カードセット(9種セット)」の抽選応募受付が明日開始⚡ 📅応募期間 11月30日(月) 11…",
+   "store": "ゲオ",
+   "area": "オンライン",
+   "start": "2026/11/30(月) 11:00",
+   "end": "2026/12/03(木) 17:59",
+   "end_ts": 1796288340.0,
+   "period_text": "11月30日(月) 11時〜12月3日(木) 17時59分 ※店舗レンタル会員機能付きPontaカードとゲオアプリの連携が",
+   "result": "12月17日(木)",
+   "purchase": "",
+   "method": "Web申込（GEO ID・Ponta連携などの条件あり）",
+   "kind": "Web申込",
+   "conditions": "検索結果の抜粋: @pokecayoyaku ポケモンカード抽選予約速報 @pokecayoyaku Fan account 【ポケカ抽選予告】 GEO(ゲオ)にて「拡張パック ハドウシーカー」「30th CELEBRATION カードセット(9種セット)」の抽選応募受付が明日開始⚡ 📅応募期間 11月30日(月) 11時〜12月3.…",
+   "apply_url": "https://geo-online.co.jp/news/792",
+   "source_url": "https://x.com/pokecayoyaku/status/2126968062369050765",
+   "first_seen": "2026/12/02(水) 11:37",
+   "status": "終了",
+   "is_new": true,
    "closing": false
   },
   {
@@ -559,11 +559,12 @@
   {
    "id": "pokemoncenter_online",
    "name": "ポケモンセンターオンライン（お知らせ）",
-   "status": "blocked",
-   "count": 0,
-   "reason": "転送先が robots.txt で禁止されているパス",
+   "status": "ok",
+   "count": 4,
+   "reason": "",
    "notes": [
-    "新規 0 件"
+    "新規 0 件",
+    "「抽選」を含むリンク 4 件"
    ]
   },
   {
@@ -607,25 +608,20 @@
     "新規 0 件",
     "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 18 件",
+    "Web検索の候補 13 件",
     "https://livepocket.jp/e/jhsec: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/haob5: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/6wxio: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/fmuuy: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/i7gz3: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/drpcq: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/vent_20270109: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/vent_2026: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/vent_20261229: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/j3rau: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/1v2_4: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/jnd_k: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/is37_1: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/is37_2: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/is37_5: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/gfm20270223: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/im_5q: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/270530d: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/tqc-n: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
+    "https://livepocket.jp/e/3v9f5: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/sdpt37: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/fushimi1203: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/e8cov: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
    ]
   },
   {
@@ -656,17 +652,6 @@
    "reason": "店舗独自の抽選ページは未確認。駿河屋の店舗抽選は LivePocket の例があるため livepocket 検索（キーワード「駿河屋 日本橋」）で拾います。",
    "notes": [
     "新規 0 件"
-   ]
-  },
-  {
-   "id": "ario_otori",
-   "name": "アリオ鳳（イトーヨーカドー）",
-   "status": "ok",
-   "count": 0,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「アリオ鳳 抽選 livepocket」: 20 件"
    ]
   },
   {
@@ -721,19 +706,19 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「晴れる屋2 大阪 抽選」: 18 件"
+    "検索「晴れる屋2 大阪 抽選」: 19 件"
    ]
   },
   {
    "id": "x_livepocket",
    "name": "Xの抽選告知（大阪・LivePocket URL）",
    "status": "ok",
-   "count": 0,
+   "count": 1,
    "reason": "",
    "notes": [
-    "新規 0 件",
-    "検索「site:x.com ポケカ 抽選 梅田 OR なんば OR 日本橋 OR 天王寺 OR 東住吉」: 6 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "新規 1 件",
+    "検索「site:x.com ポケモンカード 抽選 大阪 livepocket」: 20 件",
+    "検索「site:x.com ワンピースカード 抽選 大阪 livepocket」: 20 件"
    ]
   },
   {
@@ -837,6 +822,17 @@
   {
    "id": "ario_yao",
    "name": "アリオ八尾（イトーヨーカドー）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "ario_otori",
+   "name": "アリオ鳳（イトーヨーカドー）",
    "status": "ok",
    "count": 0,
    "reason": "",
