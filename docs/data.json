@@ -1,6 +1,27 @@
 {
- "generated_at": "2026/12/04(金) 05:19",
+ "generated_at": "2026/12/04(金) 11:42",
  "rows": [
+  {
+   "category": "ワンピース",
+   "title": "ワンピースカードゲーム速報 - 抽選 再販予約通知 on X: \"🏴‍☠️ワンピカ抽選予告 ビックカメラで「ONE PIECEカードゲーム スタートデッキ 砂漠の王女と海賊たち【ST-37】/スタートデッキ バロックワークス【ST-38】…",
+   "store": "ビックカメラ",
+   "area": "全国・通販",
+   "start": "2026/12/05(土) 00:00",
+   "end": "2026/12/06(日) 23:59",
+   "end_ts": 1796569140.0,
+   "period_text": "12/5(土)〜12/6(日)",
+   "result": "12/18(金)",
+   "purchase": "",
+   "method": "",
+   "kind": "Web申込",
+   "conditions": "検索結果の抜粋: @onepiecenyuka ワンピースカードゲーム速報 - 抽選 再販予約通知 @onepiecenyuka Fan account 🏴‍☠️ワンピカ抽選予告 ビックカメラで「ONE PIECEカードゲーム スタートデッキ 砂漠の王女と海賊たち【ST-37】/スタートデッキ バロックワークス【ST-38】」の抽選.…",
+   "apply_url": "",
+   "source_url": "https://x.com/onepiecenyuka/status/2128004577446555810",
+   "first_seen": "2026/12/04(金) 11:42",
+   "status": "受付中・予定",
+   "is_new": true,
+   "closing": false
+  },
   {
    "category": "ポケカ",
    "title": "ポケカ予約速報@ポケモンカード情報 on X: \"これまで当選している人は、30th BOXのみ当選する可能性ありです! 🎯過去に購入済みの方「当選」パターン ・30th BOX(認証枠) ✅過去に購入済みの場合「落選」パターン ・30t…",
@@ -14,7 +35,7 @@
    "purchase": "",
    "method": "",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: 開始後お知らせします 📅抽選応募期間 12月1日(火)14:00~12月7日(月)16:59 🎯抽選結果発表日 ・「30th CELEBRATION」BOX:12月16日(水)15:00~ Image Image 5:12 AM · Dec 1, 2026· 367.8K Views 15 これまで当選している人は、…",
+   "conditions": "検索結果の抜粋: 【ポケカ30th】本日、ポケセンオンライン第4回『30th CELEBRATION』の追加抽選が開始します!!️ 発送時期からして最後の抽選かな? これまで当選している人は、30th BOXのみ当選する可能性ありです! 🎯過去に購入済みの方「当選」パターン ・30th BOX(認証枠) ✅過去に購入済みの場合「落選」…",
    "apply_url": "",
    "source_url": "https://x.com/pokecachan/status/2127631798968684620",
    "first_seen": "2026/12/03(木) 23:42",
@@ -203,7 +224,7 @@
    "purchase": "",
    "method": "",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: 世界最強の戦士、決戦の刻、ワンピースマガジン、受け継がれる意志などの再販・抽選・予約販売情報 新カード イベント情報等を速報でお知らせします!! 個人的に気になるワンピース関連グッズもたまに掲載✨ ポストにはアフィリエイト広告を利用しています。【広告】【PR】 #ad 等で明示 ファンアカウントです。 · Show …",
+   "conditions": "検索結果の抜粋: ワンピースカードゲーム速報 - 抽選 再販予約通知 on X: &quot;Amazonにて「バンダイ ONE PIECEカードゲーム スタートデッキ 砂漠の王女と海賊たち【ST-37】」が販売開始しました✨ https://t.co/T6AdmFkaUa #PR (14:43:49)&quot;",
    "apply_url": "",
    "source_url": "https://x.com/onepiecenyuka/status/2126190239396123134",
    "first_seen": "2026/11/28(土) 12:17",
@@ -374,7 +395,7 @@
    "conditions": "検索結果の抜粋: ...account 【ポケカ抽選予告】 GEO(ゲオ)にて「拡張パック ハドウシーカー」「30th CELEBRATION カードセット(9種セット)」の抽選応募受付が明日開始⚡ 📅応募期間 11月30日(月) 11時〜12月3日(木) 17時59分 ※店舗レンタル会員機能付きPontaカードとゲオアプリの連携が必…",
    "apply_url": "",
    "source_url": "https://x.com/pokecayoyaku/status/2126968062369050765",
-   "first_seen": "2026/12/02(水) 11:37",
+   "first_seen": "2026/12/04(金) 05:19",
    "status": "終了",
    "is_new": true,
    "closing": false
@@ -580,12 +601,11 @@
   {
    "id": "pokemoncenter_online",
    "name": "ポケモンセンターオンライン（お知らせ）",
-   "status": "ok",
-   "count": 4,
-   "reason": "",
+   "status": "blocked",
+   "count": 0,
+   "reason": "転送先が robots.txt で禁止されているパス",
    "notes": [
-    "新規 0 件",
-    "「抽選」を含むリンク 4 件"
+    "新規 0 件"
    ]
   },
   {
@@ -629,20 +649,28 @@
     "新規 0 件",
     "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 13 件",
+    "Web検索の候補 21 件",
     "https://livepocket.jp/e/jhsec: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/haob5: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/i7gz3: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/p74z3: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/jnd_k: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/is37_1: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/is37_2: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/is37_5: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/drpcq: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/vent_20270109: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/vent_2026: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/vent_20261229: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/j3rau: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/1v2_4: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/gfm20270223: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/im_5q: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/270530d: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/tqc-n: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/3v9f5: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/sdpt37: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/fushimi1203: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/e8cov: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
+    "https://livepocket.jp/e/e8cov: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/1wcrf: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/vpmhy: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/2ym2l: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
    ]
   },
   {
@@ -676,17 +704,6 @@
    ]
   },
   {
-   "id": "yamada",
-   "name": "ヤマダデンキ（アプリ抽選）",
-   "status": "ok",
-   "count": 0,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「ヤマダデンキ ポケモンカード 抽選」: 18 件"
-   ]
-  },
-  {
    "id": "dragonstar_nipponbashi",
    "name": "ドラゴンスター 日本橋本店",
    "status": "ok",
@@ -694,7 +711,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ドラゴンスター 日本橋 ポケモンカード 抽選」: 19 件"
+    "検索「ドラゴンスター 日本橋 ワンピースカード 抽選」: 20 件"
    ]
   },
   {
@@ -705,19 +722,19 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「晴れる屋2 ポケモンカード 抽選販売」: 20 件"
+    "検索「晴れる屋2 大阪 抽選」: 19 件"
    ]
   },
   {
    "id": "x_livepocket",
    "name": "Xの抽選告知（大阪・LivePocket URL）",
    "status": "ok",
-   "count": 1,
+   "count": 0,
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「site:x.com ポケカ 抽選 梅田 OR なんば OR 日本橋 OR 天王寺 OR 東住吉」: 5 件",
-    "検索「site:x.com ポケモンカード 抽選 大阪 livepocket」: 20 件"
+    "検索「site:x.com ワンピースカード 抽選 大阪 livepocket」: 20 件",
+    "検索「site:x.com ポケカ 抽選 梅田 OR なんば OR 日本橋 OR 天王寺 OR 東住吉」: 5 件"
    ]
   },
   {
@@ -738,7 +755,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ポケカ予約速報 抽選 応募期間」: 18 件"
+    "検索「ポケカ予約速報 抽選 受付開始」: 20 件"
    ]
   },
   {
@@ -748,19 +765,19 @@
    "count": 1,
    "reason": "",
    "notes": [
-    "新規 1 件",
-    "検索「ポケモンカード抽選予約速報 抽選 受付開始」: 20 件"
+    "新規 0 件",
+    "検索「ポケモンカード抽選予約速報 ポケカ抽選情報 受付期間」: 20 件"
    ]
   },
   {
    "id": "x_onepiecenyuka",
    "name": "X: ワンピースカードゲーム速報（@onepiecenyuka）",
    "status": "ok",
-   "count": 0,
+   "count": 2,
    "reason": "",
    "notes": [
-    "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "新規 1 件",
+    "検索「ワンピースカードゲーム速報 抽選受付 告知」: 20 件"
    ]
   },
   {
@@ -854,6 +871,17 @@
   {
    "id": "geo",
    "name": "ゲオ（Web抽選・店舗受取）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "yamada",
+   "name": "ヤマダデンキ（アプリ抽選）",
    "status": "ok",
    "count": 0,
    "reason": "",
