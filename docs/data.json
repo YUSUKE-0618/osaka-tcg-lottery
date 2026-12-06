@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/06(日) 10:35",
+ "generated_at": "2026/12/06(日) 16:36",
  "rows": [
   {
    "category": "ワンピース",
@@ -19,7 +19,7 @@
    "source_url": "https://x.com/onepiecenyuka/status/2128004577446555810",
    "first_seen": "2026/12/04(金) 11:42",
    "status": "受付中・予定",
-   "is_new": true,
+   "is_new": false,
    "closing": true
   },
   {
@@ -98,7 +98,7 @@
    "purchase": "",
    "method": "Web申込（イオンスタイルオンライン会員）",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: 『30th CELEBRATION』など今後、先着販売となりましたら速報でお知らせします💡 Image Image 11:56 PM · Nov 29... ポケカ30周年BOX(30th CELEBRATION)予約情報を速報します🔔 フォロー&通知ONで予約・抽選・ポケセンオンライン再販情報をお知らせ💡 | PS…",
+   "conditions": "検索結果の抜粋: ...translation · 【イオンスタイルオンライン】エントリー販売終了(抽選)と発表! ポケカ30周年BOX(30th CELEBRATION)予約情報を速報します🔔 フォロー&通知ONで予約・抽選・ポケセンオンライン再販情報をお知らせ💡 | PSA鑑定 | 高騰情報📈 | 宣伝などはDMより相談可能です …",
    "apply_url": "",
    "source_url": "https://x.com/pokecachan/status/2127189915284947133",
    "first_seen": "2026/11/30(月) 22:44",
@@ -140,7 +140,7 @@
    "purchase": "",
    "method": "Web申込（イオンスタイルオンライン会員）",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: 【ポケカ エントリー販売終了】 イオンスタイルオンライン限定のエントリー販売が、今回で受付終了となりました ✅対象だったポケモンカード ・拡張パック... 【ポケカ エントリー販売終了】 イオンスタイルオンライン限定のエントリー販売が、今回で受付終了となりました ✅対象だったポケモンカード ・拡張パック ストームエメ…",
+   "conditions": "検索結果の抜粋: ...· 【ポケカ エントリー販売終了】 イオンスタイルオンライン限定のエントリー販売が、今回で受付終了となりました ✅対象だったポケモンカード ・拡張パック... 【ポケカ エントリー販売終了】 イオンスタイルオンライン限定のエントリー販売が、今回で受付終了となりました ✅対象だったポケモンカード ・拡張パック ス…",
    "apply_url": "",
    "source_url": "https://x.com/pokecayoyaku/status/2127189213355679958",
    "first_seen": "2026/12/01(火) 17:50",
@@ -383,17 +383,17 @@
    "category": "ポケカ",
    "title": "ポケモンカード抽選予約速報 on X: \"【ポケカ抽選予告】 GEO(ゲオ)にて「拡張パック ハドウシーカー」「30th CELEBRATION カードセット(9種セット)」の抽選応募受付が明日開始⚡ 📅応募期間 11月30日(月) 11…",
    "store": "ゲオ",
-   "area": "全国・通販",
+   "area": "オンライン",
    "start": "2026/11/30(月) 11:00",
    "end": "2026/12/03(木) 17:59",
    "end_ts": 1796288340.0,
    "period_text": "11月30日(月) 11時〜12月3日(木) 17時59分 ※店舗レンタル会員機能付きPontaカードとゲオアプリの連携が",
    "result": "12月17日(木)",
    "purchase": "",
-   "method": "",
+   "method": "Web申込（GEO ID・Ponta連携などの条件あり）",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: ...CELEBRATION カードセット(9種セット)」の抽選応募受付が明日開始⚡ 📅応募期間 11月30日(月) 11時〜12月3日(木)... 【ポケカ抽選予告】 GEO(ゲオ)にて「拡張パック ハドウシーカー」「30th CELEBRATION カードセット(9種セット)」の抽選応募受付が明日開始⚡ 📅応募期…",
-   "apply_url": "",
+   "conditions": "検索結果の抜粋: ...account 【ポケカ抽選予告】 GEO(ゲオ)にて「拡張パック ハドウシーカー」「30th CELEBRATION... 【ポケカ抽選予告】 GEO(ゲオ)にて「拡張パック ハドウシーカー」「30th CELEBRATION カードセット(9種セット)」の抽選応募受付が明日開始⚡ 📅応募期間 11月30日(…",
+   "apply_url": "https://geo-online.co.jp/news/792",
    "source_url": "https://x.com/pokecayoyaku/status/2126968062369050765",
    "first_seen": "2026/12/04(金) 05:19",
    "status": "終了",
@@ -737,32 +737,11 @@
   {
    "id": "livepocket",
    "name": "LivePocket（キーワード検索）",
-   "status": "ok",
+   "status": "blocked",
    "count": 0,
-   "reason": "",
+   "reason": "LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
    "notes": [
-    "新規 0 件",
-    "検索「ポケモンカード」: HTTP 200 / 106037文字 / title=ポケモンカードのイベント一覧|LivePocket(ライブポケット) / イベント 35 件",
-    "検索「ポケカ」: HTTP 200 / 86468文字 / title=ポケカのイベント一覧|LivePocket(ライブポケット) / イベント 16 件",
-    "検索「ワンピースカード」: HTTP 200 / 89175文字 / title=ワンピースカードのイベント一覧|LivePocket(ライブポケット) / イベント 18 件",
-    "検索「ワンピース」: HTTP 200 / 92404文字 / title=ワンピースのイベント一覧|LivePocket(ライブポケット) / イベント 20 件",
-    "検索「ONE PIECE」: HTTP 200 / 112856文字 / title=ONE PIECEのイベント一覧|LivePocket(ライブポケット) / イベント 36 件",
-    "検索「キデイランド 大阪梅田」: HTTP 200 / 105715文字 / title=キデイランド 大阪梅田のイベント一覧|LivePocket(ライブポケット) / イベント 34 件",
-    "検索「駿河屋 日本橋」: HTTP 200 / 97265文字 / title=駿河屋 日本橋のイベント一覧|LivePocket(ライブポケット) / イベント 25 件",
-    "検索「ドラゴンスター 日本橋」: HTTP 200 / 97469文字 / title=ドラゴンスター 日本橋のイベント一覧|LivePocket(ライブポケット) / イベント 25 件",
-    "検索「晴れる屋2」: HTTP 200 / 86530文字 / title=晴れる屋2のイベント一覧|LivePocket(ライブポケット) / イベント 16 件",
-    "検索ヒット 133 件（うち大阪府 19 件）",
-    "ポケカ／ワンピースと判定できず除外: 101JOURNEY 27.01.10 1部",
-    "ポケカ／ワンピースと判定できず除外: Kalmian Joker 8th Anniversary Event 『Kalmian's Night』",
-    "大阪市外または住所不明のため除外: 中津周辺 (大阪府)",
-    "ポケカ／ワンピースと判定できず除外: Melltaku × My Lonely Vacation 2man Live「Mell Lonely Vacation」大阪編",
-    "ポケカ／ワンピースと判定できず除外: 2nd Anniversary Free Oneman Live「Snow Muse」",
-    "ポケカ／ワンピースと判定できず除外: サンタコスMini Oneman Live「Xmas Vacation」",
-    "ポケカ／ワンピースと判定できず除外: Naki生誕記念 イビツ マル × My Lonely Vacation 2man Live「イビツな明日を生かしてしまう」",
-    "ポケカ／ワンピースと判定できず除外: CROW MUSIC PRESENTS 2026 LAST SUMMIT vol.18 「午から未」",
-    "ポケカ／ワンピースと判定できず除外: THREE THREAT TOUR",
-    "大阪市外または住所不明のため除外: ROCKTOWN (大阪府)",
-    "ポケカ／ワンピースと判定できず除外: 心療内科 first one man live @大阪日本橋STARBOX"
+    "新規 0 件"
    ]
   },
   {
@@ -773,32 +752,20 @@
    "reason": "申込URL未検出。要来店（店頭QR）として表示",
    "notes": [
     "新規 0 件",
-    "検索「古本市場 東住吉」: HTTP 200 / 86682文字 / title=古本市場 東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 16 件",
-    "検索「古本市場東住吉」: HTTP 200 / 86668文字 / title=古本市場東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 16 件",
+    "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 22 件",
-    "別店舗のため不採用: https://livepocket.jp/e/jhsec（会場: KIDDY LAND POP UP SHOP 東京駅店 (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/sygdn（会場: 新文芸坐 (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/ei7k5（会場: LINE CUBE SHIBUYA (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/01ynm（会場: Yogibo HOLY MOUNTAIN (大阪府)）",
-    "別店舗のため不採用: https://livepocket.jp/e/urupan_obake_1on1（会場: ZOOM(オンライン) (その他)）",
-    "別店舗のため不採用: https://livepocket.jp/e/haob5（会場: キャメロット (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/p74z3（会場: 池袋mono (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/gd7dn（会場: ブックファースト新宿店 B2F・Fゾーンイベントスペース (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/tokaiphoenix12（会場: 赤羽ReNY alpha (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/zlaty（会場: 阿佐ヶ谷ロフトA (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/manma9（会場: SOUNDNOTE AKIHABARA (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/zrpbz（会場: キャメロット (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/emori12-2（会場: あるあるCity 7Fホール (福岡県)）",
-    "別店舗のため不採用: https://livepocket.jp/e/nrqzz（会場: 横須賀芸術劇場 大劇場 (神奈川県)）",
-    "別店舗のため不採用: https://livepocket.jp/e/f82c3（会場: 新宿club SCIENCE (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/dking31（会場: 新宿ANTIKNOCK (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/13ind（会場: 汐留シオサイト 地下歩道 (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/247h5（会場: 新宿ANTIKNOCK (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/ukatama_1209（会場: GOTANDA G4 (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/komfm（会場: 池袋SOUND PEACE (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/roma112（会場: aube shibuya (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/fghkg（会場: 上野AL-TEMA (東京都)）"
+    "Web検索の候補 11 件",
+    "https://livepocket.jp/e/jhsec: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/ymfanmeetingvol1: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/251261229: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/2fir1: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/re06_: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/55next20261205: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/p74z3: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/urupan_obake_1on1: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/haob5: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/gd7dn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
    ]
   },
   {
@@ -832,25 +799,14 @@
    ]
   },
   {
-   "id": "joshin_app",
-   "name": "ジョーシン（アプリ抽選・店舗受取）",
+   "id": "yodobashi",
+   "name": "ヨドバシ・ドット・コム（Web抽選）",
    "status": "ok",
    "count": 1,
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ジョーシン ワンピースカード 抽選」: 20 件"
-   ]
-  },
-  {
-   "id": "yodobashi",
-   "name": "ヨドバシ・ドット・コム（Web抽選）",
-   "status": "ok",
-   "count": 0,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「ヨドバシ ワンピースカード 抽選販売」: 20 件"
+    "検索「ヨドバシ・ドット・コム ポケモンカード 抽選販売」: 19 件"
    ]
   },
   {
@@ -861,7 +817,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「イオンスタイルオンライン ワンピースカード 抽選」: 20 件"
+    "検索「イオンスタイルオンライン ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -872,7 +828,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「イトーヨーカドー あべの 抽選 livepocket」: 20 件"
+    "検索「イトーヨーカドー あべの ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -883,7 +839,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「アリオ八尾 抽選 livepocket」: 20 件"
+    "検索「アリオ八尾 ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -894,7 +850,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「アリオ鳳 抽選 livepocket」: 20 件"
+    "検索「アリオ鳳 ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -905,18 +861,18 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ビックカメラ なんば店 ワンピースカード 抽選」: 20 件"
+    "検索「ビックカメラ なんば店 ポケモンカード 抽選」: 20 件"
    ]
   },
   {
    "id": "geo",
    "name": "ゲオ（Web抽選・店舗受取）",
    "status": "ok",
-   "count": 0,
+   "count": 1,
    "reason": "",
    "notes": [
-    "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "新規 1 件",
+    "検索「ゲオ ポケモンカード 抽選販売」: 19 件"
    ]
   },
   {
@@ -1009,6 +965,17 @@
   {
    "id": "joshin_web_search",
    "name": "Joshin webショップ 抽選の告知（検索結果経由：抽選ページ・Xの告知投稿）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "joshin_app",
+   "name": "ジョーシン（アプリ抽選・店舗受取）",
    "status": "ok",
    "count": 0,
    "reason": "",
