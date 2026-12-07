@@ -1,27 +1,6 @@
 {
- "generated_at": "2026/12/07(月) 22:44",
+ "generated_at": "2026/12/08(火) 04:48",
  "rows": [
-  {
-   "category": "ポケカ",
-   "title": "12月1日(火)~12月7日(月)ポケモンカードゲーム30周年記念商品の抽選販売について",
-   "store": "ポケモンセンターオンライン",
-   "area": "オンライン",
-   "start": "2026/12/01(火) 00:00",
-   "end": "2026/12/07(月) 23:59",
-   "end_ts": 1796655540.0,
-   "period_text": "12月1日(火)~12月7日(月)",
-   "result": "",
-   "purchase": "",
-   "method": "Web申込（ポケモンセンターオンライン・要ログイン）",
-   "kind": "Web申込",
-   "conditions": "",
-   "apply_url": "",
-   "source_url": "https://www.pokemoncenter-online.com/news/?id=20261127",
-   "first_seen": "2026/11/28(土) 11:28",
-   "status": "受付中・予定",
-   "is_new": false,
-   "closing": true
-  },
   {
    "category": "ポケカ",
    "title": "あき【トレカLIFE】 on X: \"#ポケモンカード 抽選🔗 ・大阪府 ハドウシーカー https://t.co/iks6fZdCnM ・イオンスタイルオンライン ポケモンカード スターターセット ドラゴンボールカード BRIGHTNE…",
@@ -81,27 +60,6 @@
    "apply_url": "",
    "source_url": "https://x.com/pokecayoyaku/status/2127189213355679958",
    "first_seen": "2026/12/01(火) 17:50",
-   "status": "受付中・予定",
-   "is_new": false,
-   "closing": false
-  },
-  {
-   "category": "ポケカ",
-   "title": "ポケモンカード抽選予約速報 on X: \"【ポケカ抽選情報】 ホビーサーチで「ポケモンカードゲーム」各種の抽選販売が告知されています⚡ 👉応募忘れ注意「いいね&ブックマーク」で忘れずチェック! 📅受付期間 11月27日 17時 ~ 🔗拡張…",
-   "store": "ホビーサーチ",
-   "area": "全国・通販",
-   "start": "",
-   "end": "",
-   "end_ts": null,
-   "period_text": "11月27日 17時 ~",
-   "result": "",
-   "purchase": "",
-   "method": "",
-   "kind": "Web申込",
-   "conditions": "検索結果の抜粋: 【ポケカ抽選情報】 ...意「いいね&ブックマーク」で忘れずチェック! 📅受付期間 11月27日 17時 ~ 🔗拡張パック 30th CELEBRATION https://t.co/tG5km6xyCV 🔗30th CELEBRATION ... 【ポケカ抽選情報】 ホビーサーチで「ポケモンカードゲーム」各種の抽選…",
-   "apply_url": "",
-   "source_url": "https://x.com/pokecayoyaku/status/2125824116800545055",
-   "first_seen": "2026/11/28(土) 12:17",
    "status": "受付中・予定",
    "is_new": false,
    "closing": false
@@ -360,6 +318,27 @@
   },
   {
    "category": "ポケカ",
+   "title": "12月1日(火)~12月7日(月)ポケモンカードゲーム30周年記念商品の抽選販売について",
+   "store": "ポケモンセンターオンライン",
+   "area": "オンライン",
+   "start": "2026/12/01(火) 00:00",
+   "end": "2026/12/07(月) 23:59",
+   "end_ts": 1796655540.0,
+   "period_text": "12月1日(火)~12月7日(月)",
+   "result": "",
+   "purchase": "",
+   "method": "Web申込（ポケモンセンターオンライン・要ログイン）",
+   "kind": "Web申込",
+   "conditions": "",
+   "apply_url": "",
+   "source_url": "https://www.pokemoncenter-online.com/news/?id=20261127",
+   "first_seen": "2026/11/28(土) 11:28",
+   "status": "終了",
+   "is_new": false,
+   "closing": false
+  },
+  {
+   "category": "ポケカ",
    "title": "★ポケモンカード新作・再販速報 on X: \"Joshin webショップにて拡張パック「ハドウシーカー」を含むポケカ各種BOXの抽選が開始📣 https://t.co/pDwa9zpbWO 📅応募期間 11/17(火)13時以降順次メー…",
    "store": "Joshin webショップ",
    "area": "オンライン",
@@ -522,6 +501,27 @@
    "apply_url": "https://edion-cp.com/edionnet01031",
    "source_url": "https://x.com/pokecayoyaku/status/2125418833410511289",
    "first_seen": "2026/11/30(月) 22:44",
+   "status": "終了",
+   "is_new": false,
+   "closing": false
+  },
+  {
+   "category": "ポケカ",
+   "title": "ポケモンカード抽選予約速報 on X: \"【ポケカ抽選情報】 ホビーサーチで「ポケモンカードゲーム」各種の抽選販売が告知されています⚡ 👉応募忘れ注意「いいね&ブックマーク」で忘れずチェック! 📅受付期間 11月27日 17時 ~ 🔗拡張…",
+   "store": "ホビーサーチ",
+   "area": "全国・通販",
+   "start": "",
+   "end": "",
+   "end_ts": null,
+   "period_text": "11月27日 17時 ~",
+   "result": "",
+   "purchase": "",
+   "method": "",
+   "kind": "Web申込",
+   "conditions": "検索結果の抜粋: 【ポケカ抽選情報】 ...意「いいね&ブックマーク」で忘れずチェック! 📅受付期間 11月27日 17時 ~ 🔗拡張パック 30th CELEBRATION https://t.co/tG5km6xyCV 🔗30th CELEBRATION ... 【ポケカ抽選情報】 ホビーサーチで「ポケモンカードゲーム」各種の抽選…",
+   "apply_url": "",
+   "source_url": "https://x.com/pokecayoyaku/status/2125824116800545055",
+   "first_seen": "2026/11/28(土) 12:17",
    "status": "終了",
    "is_new": false,
    "closing": false
@@ -757,10 +757,10 @@
     "LivePocket内検索の候補 0 件",
     "Web検索の候補 5 件",
     "https://livepocket.jp/e/4c9ll: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/jhsec: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/rhgkf: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/c--3w: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
+    "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/oyssl: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/rhgkf: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
    ]
   },
   {
@@ -794,17 +794,6 @@
    ]
   },
   {
-   "id": "biccamera_namba",
-   "name": "ビックカメラ なんば店（店頭レジ受付）",
-   "status": "ok",
-   "count": 0,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「ビックカメラ なんば店 ワンピースカード 抽選」: 20 件"
-   ]
-  },
-  {
    "id": "geo",
    "name": "ゲオ（Web抽選・店舗受取）",
    "status": "ok",
@@ -812,7 +801,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ゲオ ワンピースカード 抽選販売」: 20 件"
+    "検索「ゲオ ポケモンカード 抽選販売」: 20 件"
    ]
   },
   {
@@ -823,7 +812,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ヤマダデンキ ワンピースカード 抽選」: 20 件"
+    "検索「ヤマダデンキ ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -834,7 +823,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ドラゴンスター 日本橋 ワンピースカード 抽選」: 20 件"
+    "検索「ドラゴンスター 日本橋 ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -845,7 +834,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「晴れる屋2 大阪 抽選」: 17 件"
+    "検索「晴れる屋2 ポケモンカード 抽選販売」: 20 件"
    ]
   },
   {
@@ -856,8 +845,8 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「site:x.com ポケカ 抽選 梅田 OR なんば OR 日本橋 OR 天王寺 OR 東住吉」: 3 件",
-    "検索「site:x.com ポケモンカード 抽選 大阪 livepocket」: 20 件"
+    "検索「site:x.com ワンピースカード 抽選 大阪 livepocket」: 20 件",
+    "検索「site:x.com ポケカ 抽選 梅田 OR なんば OR 日本橋 OR 天王寺 OR 東住吉」: 3 件"
    ]
   },
   {
@@ -874,11 +863,11 @@
    "id": "x_pokecachan",
    "name": "X: ポケカ予約速報（@pokecachan）",
    "status": "ok",
-   "count": 0,
+   "count": 1,
    "reason": "",
    "notes": [
     "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "検索「ポケカ予約速報 抽選 応募期間」: 19 件"
    ]
   },
   {
@@ -972,6 +961,17 @@
   {
    "id": "ario_otori",
    "name": "アリオ鳳（イトーヨーカドー）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "biccamera_namba",
+   "name": "ビックカメラ なんば店（店頭レジ受付）",
    "status": "ok",
    "count": 0,
    "reason": "",
