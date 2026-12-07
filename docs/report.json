@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T16:58:47.678958+09:00",
+ "generated_at": "2026-12-07T22:44:46.204658+09:00",
  "sources": [
   {
    "id": "x_accounts",
@@ -24,11 +24,12 @@
   {
    "id": "pokemoncenter_online",
    "name": "ポケモンセンターオンライン（お知らせ）",
-   "status": "blocked",
-   "count": 0,
-   "reason": "転送先が robots.txt で禁止されているパス",
+   "status": "ok",
+   "count": 4,
+   "reason": "",
    "notes": [
-    "新規 0 件"
+    "新規 0 件",
+    "「抽選」を含むリンク 4 件"
    ]
   },
   {
@@ -72,26 +73,11 @@
     "新規 0 件",
     "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 20 件",
+    "Web検索の候補 5 件",
+    "https://livepocket.jp/e/4c9ll: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/jhsec: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/4c9ll: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/2027-01-11_2: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/pu0zw: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/ni2ee: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/q9pwm: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/p74z3: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/pnki8: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/3kocf: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/20261210_pass: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/yurakucho261227_nippon-sangoku: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/yurakucho261226_nippon-sangoku: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/yurakucho261225_nippon-sangoku: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/ukatama_1209: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/komfm: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/roma112: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/fghkg: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/urupan_obake_1on1: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/rhgkf: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/c--3w: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
    ]
   },
@@ -126,17 +112,6 @@
    ]
   },
   {
-   "id": "ario_otori",
-   "name": "アリオ鳳（イトーヨーカドー）",
-   "status": "ok",
-   "count": 0,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「アリオ鳳 ポケモンカード 抽選」: 20 件"
-   ]
-  },
-  {
    "id": "biccamera_namba",
    "name": "ビックカメラ なんば店（店頭レジ受付）",
    "status": "ok",
@@ -144,7 +119,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ビックカメラ なんば店 ポケモンカード 抽選」: 20 件"
+    "検索「ビックカメラ なんば店 ワンピースカード 抽選」: 20 件"
    ]
   },
   {
@@ -155,7 +130,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ゲオ ポケモンカード 抽選販売」: 19 件"
+    "検索「ゲオ ワンピースカード 抽選販売」: 20 件"
    ]
   },
   {
@@ -166,7 +141,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ヤマダデンキ ポケモンカード 抽選」: 19 件"
+    "検索「ヤマダデンキ ワンピースカード 抽選」: 20 件"
    ]
   },
   {
@@ -177,7 +152,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ドラゴンスター 日本橋 ポケモンカード 抽選」: 20 件"
+    "検索「ドラゴンスター 日本橋 ワンピースカード 抽選」: 20 件"
    ]
   },
   {
@@ -188,7 +163,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「晴れる屋2 ポケモンカード 抽選販売」: 20 件"
+    "検索「晴れる屋2 大阪 抽選」: 17 件"
    ]
   },
   {
@@ -199,8 +174,8 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「site:x.com ポケモンカード 抽選 大阪 livepocket」: 20 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "検索「site:x.com ポケカ 抽選 梅田 OR なんば OR 日本橋 OR 天王寺 OR 東住吉」: 3 件",
+    "検索「site:x.com ポケモンカード 抽選 大阪 livepocket」: 20 件"
    ]
   },
   {
@@ -304,6 +279,17 @@
   {
    "id": "ario_yao",
    "name": "アリオ八尾（イトーヨーカドー）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "ario_otori",
+   "name": "アリオ鳳（イトーヨーカドー）",
    "status": "ok",
    "count": 0,
    "reason": "",
