@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T04:48:40.320222+09:00",
+ "generated_at": "2026-12-08T10:41:38.379175+09:00",
  "sources": [
   {
    "id": "x_accounts",
@@ -73,12 +73,14 @@
     "新規 0 件",
     "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 5 件",
-    "https://livepocket.jp/e/4c9ll: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "Web検索の候補 7 件",
     "https://livepocket.jp/e/jhsec: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/4c9ll: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/oyssl: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/rhgkf: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
+    "https://livepocket.jp/e/4-ovw: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/c--3w: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/gd7dn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
    ]
   },
   {
@@ -112,17 +114,6 @@
    ]
   },
   {
-   "id": "geo",
-   "name": "ゲオ（Web抽選・店舗受取）",
-   "status": "ok",
-   "count": 0,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「ゲオ ポケモンカード 抽選販売」: 20 件"
-   ]
-  },
-  {
    "id": "yamada",
    "name": "ヤマダデンキ（アプリ抽選）",
    "status": "ok",
@@ -130,7 +121,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ヤマダデンキ ポケモンカード 抽選」: 20 件"
+    "検索「ヤマダデンキ ワンピースカード 抽選」: 20 件"
    ]
   },
   {
@@ -141,7 +132,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ドラゴンスター 日本橋 ポケモンカード 抽選」: 20 件"
+    "検索「ドラゴンスター 日本橋 ワンピースカード 抽選」: 20 件"
    ]
   },
   {
@@ -152,7 +143,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「晴れる屋2 ポケモンカード 抽選販売」: 20 件"
+    "検索「晴れる屋2 大阪 抽選」: 17 件"
    ]
   },
   {
@@ -163,8 +154,8 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「site:x.com ワンピースカード 抽選 大阪 livepocket」: 20 件",
-    "検索「site:x.com ポケカ 抽選 梅田 OR なんば OR 日本橋 OR 天王寺 OR 東住吉」: 3 件"
+    "検索「site:x.com ポケモンカード 抽選 大阪 livepocket」: 20 件",
+    "検索「site:x.com ワンピースカード 抽選 大阪 livepocket」: 20 件"
    ]
   },
   {
@@ -181,11 +172,11 @@
    "id": "x_pokecachan",
    "name": "X: ポケカ予約速報（@pokecachan）",
    "status": "ok",
-   "count": 1,
+   "count": 2,
    "reason": "",
    "notes": [
-    "新規 0 件",
-    "検索「ポケカ予約速報 抽選 応募期間」: 19 件"
+    "新規 1 件",
+    "検索「ポケカ予約速報 抽選 受付開始」: 20 件"
    ]
   },
   {
@@ -196,7 +187,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "検索「ポケモンカード抽選予約速報 ポケカ抽選情報 受付期間」: 20 件"
    ]
   },
   {
@@ -290,6 +281,17 @@
   {
    "id": "biccamera_namba",
    "name": "ビックカメラ なんば店（店頭レジ受付）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "geo",
+   "name": "ゲオ（Web抽選・店舗受取）",
    "status": "ok",
    "count": 0,
    "reason": "",
