@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:15:59.862436+09:00",
+ "generated_at": "2026-12-09T23:06:06.230059+09:00",
  "sources": [
   {
    "id": "x_accounts",
@@ -72,21 +72,15 @@
     "新規 0 件",
     "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 14 件",
-    "https://livepocket.jp/e/jhsec: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "Web検索の候補 8 件",
     "https://livepocket.jp/e/4c9ll: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/jhsec: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/4-ovw: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/y9o_f: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/oe41b: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/oyssl: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/6wxio: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/gd7dn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/sh8w5: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/enagy2027: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/kk7p4: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/vy5ul: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/fuggi: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/ngh0z: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
+    "https://livepocket.jp/e/gd7dn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
    ]
   },
   {
@@ -120,25 +114,14 @@
    ]
   },
   {
-   "id": "x_pokecachan",
-   "name": "X: ポケカ予約速報（@pokecachan）",
+   "id": "x_pokecayoyaku",
+   "name": "X: ポケモンカード抽選予約速報（@pokecayoyaku）",
    "status": "ok",
    "count": 0,
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ポケカ予約速報 抽選 応募期間」: 20 件"
-   ]
-  },
-  {
-   "id": "x_pokecayoyaku",
-   "name": "X: ポケモンカード抽選予約速報（@pokecayoyaku）",
-   "status": "ok",
-   "count": 1,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「ポケモンカード抽選予約速報 抽選 受付開始」: 19 件"
+    "検索「ポケモンカード抽選予約速報 ポケカ抽選情報 受付期間」: 20 件"
    ]
   },
   {
@@ -149,18 +132,18 @@
    "reason": "",
    "notes": [
     "新規 2 件",
-    "検索「ワンピースカードゲーム速報 抽選 受付期間」: 19 件"
+    "検索「ワンピースカードゲーム速報 抽選受付 告知」: 19 件"
    ]
   },
   {
    "id": "joshin_web_search",
    "name": "Joshin webショップ 抽選の告知（検索結果経由：抽選ページ・Xの告知投稿）",
    "status": "ok",
-   "count": 2,
+   "count": 4,
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「Joshin webショップ ONE PIECEカードゲーム 抽選」: 20 件"
+    "検索「Joshin webショップ 抽選販売 ポケモンカード 受付期間」: 20 件"
    ]
   },
   {
@@ -171,7 +154,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ジョーシンアプリ ポケモンカード 抽選」: 20 件"
+    "検索「ジョーシン ワンピースカード 抽選」: 20 件"
    ]
   },
   {
@@ -182,7 +165,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ヨドバシ・ドット・コム ポケモンカード 抽選販売」: 20 件"
+    "検索「ヨドバシ ワンピースカード 抽選販売」: 20 件"
    ]
   },
   {
@@ -193,7 +176,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「イオンスタイルオンライン ポケモンカード 抽選」: 20 件"
+    "検索「イオンスタイルオンライン ワンピースカード 抽選」: 20 件"
    ]
   },
   {
@@ -204,7 +187,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "検索「イトーヨーカドー あべの 抽選 livepocket」: 20 件"
    ]
   },
   {
@@ -303,6 +286,17 @@
    "reason": "sources.yaml で無効化",
    "notes": [
     "新規 0 件"
+   ]
+  },
+  {
+   "id": "x_pokecachan",
+   "name": "X: ポケカ予約速報（@pokecachan）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
    ]
   }
  ],
