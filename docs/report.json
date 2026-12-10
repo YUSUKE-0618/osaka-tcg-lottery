@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:28:46.881937+09:00",
+ "generated_at": "2026-12-10T23:12:50.245365+09:00",
  "sources": [
   {
    "id": "x_accounts",
@@ -56,11 +56,37 @@
   {
    "id": "livepocket",
    "name": "LivePocket（キーワード検索）",
-   "status": "blocked",
+   "status": "ok",
    "count": 0,
-   "reason": "LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+   "reason": "",
    "notes": [
-    "新規 0 件"
+    "新規 0 件",
+    "検索「ポケモンカード」: HTTP 200 / 106115文字 / title=ポケモンカードのイベント一覧|LivePocket(ライブポケット) / イベント 36 件",
+    "検索「ポケモンカード」p3: HTTP 404",
+    "検索「ポケカ」: HTTP 200 / 85003文字 / title=ポケカのイベント一覧|LivePocket(ライブポケット) / イベント 16 件",
+    "検索「ワンピースカード」: HTTP 200 / 88708文字 / title=ワンピースカードのイベント一覧|LivePocket(ライブポケット) / イベント 19 件",
+    "検索「ワンピース」: HTTP 200 / 91962文字 / title=ワンピースのイベント一覧|LivePocket(ライブポケット) / イベント 21 件",
+    "検索「ONE PIECE」: HTTP 200 / 111938文字 / title=ONE PIECEのイベント一覧|LivePocket(ライブポケット) / イベント 36 件",
+    "検索「キデイランド 大阪梅田」: HTTP 200 / 107500文字 / title=キデイランド 大阪梅田のイベント一覧|LivePocket(ライブポケット) / イベント 36 件",
+    "検索「キデイランド 大阪梅田」p3: HTTP 404",
+    "検索「駿河屋 日本橋」: HTTP 200 / 94554文字 / title=駿河屋 日本橋のイベント一覧|LivePocket(ライブポケット) / イベント 24 件",
+    "検索「ドラゴンスター 日本橋」: HTTP 200 / 94758文字 / title=ドラゴンスター 日本橋のイベント一覧|LivePocket(ライブポケット) / イベント 24 件",
+    "検索「晴れる屋2」: HTTP 200 / 85065文字 / title=晴れる屋2のイベント一覧|LivePocket(ライブポケット) / イベント 16 件",
+    "検索ヒット 146 件（うち大阪府 21 件）",
+    "ポケカ／ワンピースと判定できず除外: 101JOURNEY 27.01.10 1部",
+    "大阪市外または住所不明のため除外: 専門学校ESPエンタテインメント大阪周辺 (大阪府)",
+    "大阪市外または住所不明のため除外: 箕面市立メイプルホール (大阪府)",
+    "ポケカ／ワンピースと判定できず除外: Melltaku × My Lonely Vacation 2man Live「Mell Lonely Vacation」大阪編",
+    "ポケカ／ワンピースと判定できず除外: 2nd Anniversary Free Oneman Live「Snow Muse」",
+    "ポケカ／ワンピースと判定できず除外: サンタコスMini Oneman Live「Xmas Vacation」",
+    "ポケカ／ワンピースと判定できず除外: Naki生誕記念 イビツ マル × My Lonely Vacation 2man Live「イビツな明日を生かしてしまう」",
+    "ポケカ／ワンピースと判定できず除外: CROW MUSIC PRESENTS 2026 LAST SUMMIT vol.18 「午から未」",
+    "ポケカ／ワンピースと判定できず除外: THREE THREAT TOUR",
+    "大阪市外または住所不明のため除外: ROCKTOWN (大阪府)",
+    "大阪市外または住所不明のため除外: キデイランド大阪梅田店 (大阪府)",
+    "大阪市外または住所不明のため除外: キデイランド大阪梅田店 (大阪府)",
+    "ポケカ／ワンピースと判定できず除外: ジャンプフェスタ2027JUMP SHOPブース先行商品コーナー【事前入店申込・抽選】12月21日(月) JUMP SHOP大阪梅田店",
+    "ポケカ／ワンピースと判定できず除外: 心療内科 first one man live @大阪日本橋STARBOX"
    ]
   },
   {
@@ -71,23 +97,19 @@
    "reason": "申込URL未検出。要来店（店頭QR）として表示",
    "notes": [
     "新規 0 件",
-    "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "検索「古本市場 東住吉」: HTTP 200 / 86674文字 / title=古本市場 東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 17 件",
+    "検索「古本市場東住吉」: HTTP 200 / 85203文字 / title=古本市場東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 16 件",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 14 件",
-    "https://livepocket.jp/e/cwez1: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/4c9ll: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/mrubm: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/4-ovw: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/oyssl: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/okgtv: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/gd7dn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/e-5s-: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/enagy2027: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/kk7p4: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/vy5ul: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/fuggi: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/ngh0z: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
+    "Web検索の候補 9 件",
+    "別店舗のため不採用: https://livepocket.jp/e/cwez1（会場: #C-pla ポップタウン住道オペラパーク店 2F (大阪府)）",
+    "別店舗のため不採用: https://livepocket.jp/e/4c9ll（会場: ガチャガチャの森 愛知・三重・静岡 (その他)）",
+    "別店舗のため不採用: https://livepocket.jp/e/mrubm（会場: ガチャガチャの森ジョイナステラス二俣川店 (神奈川県)）",
+    "別店舗のため不採用: https://livepocket.jp/e/4-ovw（会場: 各店舗(福岡県福岡市、太宰府市、糟屋郡、大牟田市) (福岡県)）",
+    "別店舗のため不採用: https://livepocket.jp/e/6wxio（会場: ガチャガチャの森 アコス草加店 (埼玉県)）",
+    "別店舗のため不採用: https://livepocket.jp/e/oyssl（会場: ガチャガチャの森/Pon! 京都府・奈良県・和歌山県 (その他)）",
+    "別店舗のため不採用: https://livepocket.jp/e/sygdn（会場: 新文芸坐 (東京都)）",
+    "別店舗のため不採用: https://livepocket.jp/e/kimipale_vol46（会場: 心斎橋KuRaGe (大阪府)）",
+    "https://livepocket.jp/e/okgtv: HTTP 404"
    ]
   },
   {
@@ -121,25 +143,14 @@
    ]
   },
   {
-   "id": "joshin_app",
-   "name": "ジョーシン（アプリ抽選・店舗受取）",
+   "id": "yodobashi",
+   "name": "ヨドバシ・ドット・コム（Web抽選）",
    "status": "ok",
    "count": 0,
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ジョーシンアプリ ポケモンカード 抽選」: 20 件"
-   ]
-  },
-  {
-   "id": "yodobashi",
-   "name": "ヨドバシ・ドット・コム（Web抽選）",
-   "status": "ok",
-   "count": 1,
-   "reason": "",
-   "notes": [
-    "新規 1 件",
-    "検索「ヨドバシ・ドット・コム ポケモンカード 抽選販売」: 20 件"
+    "検索「ヨドバシ ワンピースカード 抽選販売」: 20 件"
    ]
   },
   {
@@ -150,7 +161,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「イオンスタイルオンライン ポケモンカード 抽選」: 20 件"
+    "検索「イオンスタイルオンライン ワンピースカード 抽選」: 20 件"
    ]
   },
   {
@@ -161,7 +172,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「イトーヨーカドー あべの ポケモンカード 抽選」: 20 件"
+    "検索「イトーヨーカドー あべの 抽選 livepocket」: 20 件"
    ]
   },
   {
@@ -172,7 +183,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「アリオ八尾 ポケモンカード 抽選」: 20 件"
+    "検索「アリオ八尾 抽選 livepocket」: 20 件"
    ]
   },
   {
@@ -183,7 +194,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「アリオ鳳 ポケモンカード 抽選」: 20 件"
+    "検索「アリオ鳳 抽選 livepocket」: 20 件"
    ]
   },
   {
@@ -194,18 +205,18 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ビックカメラ なんば店 ポケモンカード 抽選」: 20 件"
+    "検索「ビックカメラ なんば店 ワンピースカード 抽選」: 20 件"
    ]
   },
   {
    "id": "geo",
    "name": "ゲオ（Web抽選・店舗受取）",
    "status": "ok",
-   "count": 0,
+   "count": 1,
    "reason": "",
    "notes": [
     "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "検索「ゲオ ワンピースカード 抽選販売」: 20 件"
    ]
   },
   {
@@ -298,6 +309,17 @@
   {
    "id": "joshin_web_search",
    "name": "Joshin webショップ 抽選の告知（検索結果経由：抽選ページ・Xの告知投稿）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "joshin_app",
+   "name": "ジョーシン（アプリ抽選・店舗受取）",
    "status": "ok",
    "count": 0,
    "reason": "",
