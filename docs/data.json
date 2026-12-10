@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/10(木) 04:28",
+ "generated_at": "2026/12/10(木) 11:07",
  "rows": [
   {
    "category": "ワンピース",
@@ -103,7 +103,7 @@
    "source_url": "https://x.com/pokecachan/status/2128717662528430559",
    "first_seen": "2026/12/08(火) 10:41",
    "status": "受付中・予定",
-   "is_new": true,
+   "is_new": false,
    "closing": false
   },
   {
@@ -203,7 +203,7 @@
    "purchase": "",
    "method": "Web申込（会員ランク＋メルマガ購読者に届く案内メールから応募）。受付中かどうかはリンク先で確認",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: ...【ポケカ抽選販売】 本日よりJoshin(ジョーシン)にて「スペシャルデッキセットMEGA」の抽選販売受付開始 受付期間... 【ポケカ抽選販売】 本日よりJoshin(ジョーシン)にて「スペシャルデッキセットMEGA」の抽選販売受付開始 📅受付期間 11月10日(火)~11月12日(木) 🎯当選発表 11月1…",
+   "conditions": "検索結果の抜粋: @PokeGetInfoMain ポケゲトちゃんねる@ポケモンカードまとめ @PokeGetInfoMain 【ポケカ抽選販売】... 【ポケカ抽選販売】 本日よりJoshin(ジョーシン)にて「スペシャルデッキセットMEGA」の抽選販売受付開始 📅受付期間 11月10日(火)~11月12日(木) 🎯当選発表 11月…",
    "apply_url": "",
    "source_url": "https://x.com/PokeGetInfoMain/status/2119909142622294376",
    "first_seen": "2026/12/04(金) 16:48",
@@ -392,7 +392,7 @@
    "purchase": "",
    "method": "Web申込（イオンスタイルオンライン会員）",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: 【ポケカ抽選予告】 イオンスタイルオンラインにて再販ポケモンカードの抽選応募受付が予告されています⚡ ✓対象商品 ・拡張パック ムニキスゼロ... ポケモンカード抽選予約速報 · @pokecayoyaku · Fan account · Show translation · 明日から受付開始です⚡ 注意点です。 👉…",
+   "conditions": "検索結果の抜粋: 明日から受付開始です⚡ 注意点です。 イオンスタイルオンラインの会員で、本人名義のイオンカードで支払える人だけ 1商品につき1人(1世帯・同じ住所)1回まで... 明日から受付開始です⚡ 注意点です。 👉イオンスタイルオンラインの会員で、本人名義のイオンカードで支払える人だけ 👉1商品につき1人(1世帯・同じ住所)1…",
    "apply_url": "",
    "source_url": "https://x.com/pokecayoyaku/status/2129763661065670945",
    "first_seen": "2026/12/09(水) 10:43",
@@ -476,7 +476,7 @@
    "purchase": "",
    "method": "Web申込（会員ランク＋メルマガ購読者に届く案内メールから応募）。受付中かどうかはリンク先で確認",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: 【ポケカ抽選販売】 Joshin Webショップにて「ハドウシーカー/MEGAドリームex/スタートデッキ100」など各商品の抽選販売受付開始... 【ポケカ抽選販売】 Joshin Webショップにて「ハドウシーカー/MEGAドリームex/スタートデッキ100」など各商品の抽選販売受付開始 対象者には本日13時頃か…",
+   "conditions": "検索結果の抜粋: @PokeGetInfoMain ポケゲトちゃんねる@ポケモンカードまとめ @PokeGetInfoMain 【ポケカ抽選販売】 Joshin... 【ポケカ抽選販売】 Joshin Webショップにて「ハドウシーカー/MEGAドリームex/スタートデッキ100」など各商品の抽選販売受付開始 対象者には本日13時頃か…",
    "apply_url": "",
    "source_url": "https://x.com/PokeGetInfoMain/status/2122541462520991813",
    "first_seen": "2026/11/28(土) 12:45",
@@ -859,16 +859,19 @@
     "新規 0 件",
     "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 9 件",
-    "https://livepocket.jp/e/cqtyh: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "Web検索の候補 12 件",
+    "https://livepocket.jp/e/cwez1: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/4c9ll: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/jhsec: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/4-ovw: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/oe41b: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/oyssl: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/6wxio: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/gd7dn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
+    "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/gd7dn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/enagy2027: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/kk7p4: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/vy5ul: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/fuggi: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/ngh0z: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/ei7k5: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
    ]
   },
   {
@@ -902,25 +905,14 @@
    ]
   },
   {
-   "id": "x_onepiecenyuka",
-   "name": "X: ワンピースカードゲーム速報（@onepiecenyuka）",
-   "status": "ok",
-   "count": 6,
-   "reason": "",
-   "notes": [
-    "新規 2 件",
-    "検索「ワンピースカードゲーム速報 抽選 受付期間」: 19 件"
-   ]
-  },
-  {
    "id": "joshin_web_search",
    "name": "Joshin webショップ 抽選の告知（検索結果経由：抽選ページ・Xの告知投稿）",
    "status": "ok",
-   "count": 4,
+   "count": 2,
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「joshinweb.jp 抽選販売 ポケモンカードゲーム」: 20 件"
+    "検索「Joshin webショップ ONE PIECEカードゲーム 抽選」: 20 件"
    ]
   },
   {
@@ -931,7 +923,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ジョーシンアプリ ポケモンカード 抽選」: 20 件"
+    "検索「ジョーシン ワンピースカード 抽選」: 20 件"
    ]
   },
   {
@@ -942,7 +934,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ヨドバシ・ドット・コム ポケモンカード 抽選販売」: 20 件"
+    "検索「ヨドバシ ワンピースカード 抽選販売」: 20 件"
    ]
   },
   {
@@ -953,7 +945,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「イオンスタイルオンライン ポケモンカード 抽選」: 20 件"
+    "検索「イオンスタイルオンライン ワンピースカード 抽選」: 20 件"
    ]
   },
   {
@@ -964,7 +956,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「イトーヨーカドー あべの ポケモンカード 抽選」: 20 件"
+    "検索「イトーヨーカドー あべの 抽選 livepocket」: 20 件"
    ]
   },
   {
@@ -975,7 +967,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「アリオ八尾 ポケモンカード 抽選」: 20 件"
+    "検索「アリオ八尾 抽選 livepocket」: 20 件"
    ]
   },
   {
@@ -986,7 +978,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "検索「アリオ鳳 抽選 livepocket」: 20 件"
    ]
   },
   {
@@ -1079,6 +1071,17 @@
   {
    "id": "x_pokecayoyaku",
    "name": "X: ポケモンカード抽選予約速報（@pokecayoyaku）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "x_onepiecenyuka",
+   "name": "X: ワンピースカードゲーム速報（@onepiecenyuka）",
    "status": "ok",
    "count": 0,
    "reason": "",
