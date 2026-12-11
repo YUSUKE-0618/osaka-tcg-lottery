@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/11(金) 11:02",
+ "generated_at": "2026/12/11(金) 17:13",
  "rows": [
   {
    "category": "ワンピース",
@@ -123,27 +123,6 @@
    "apply_url": "",
    "source_url": "https://x.com/onepiecenyuka/status/2128008812141707695",
    "first_seen": "2026/12/05(土) 22:28",
-   "status": "受付中・予定",
-   "is_new": false,
-   "closing": false
-  },
-  {
-   "category": "ワンピース",
-   "title": "ワンピースカードゲーム速報 - 抽選 再販予約通知 on X: \"🏴‍☠️ワンピカ抽選情報 ファミマオンラインで「ONE PIECEカードゲーム エクストラブースター EAST BLUE」の抽選受付が始まりました! ⛵受付期間:12月10…",
-   "store": "店舗未確認（リンク先で確認）",
-   "area": "全国・通販",
-   "start": "2026/12/10(木) 23:59",
-   "end": "",
-   "end_ts": null,
-   "period_text": "12月10日(木) 23時59分",
-   "result": "12月14日(月)",
-   "purchase": "",
-   "method": "",
-   "kind": "Web申込",
-   "conditions": "検索結果の抜粋: ⛵受付期間:12月10日(木) 23時59分まで 当選発表:12月14日(月) 購入期間:2月6日(土)〜2月19日(金) 応募・購入の条件... ワンピースカードゲーム速報 - 抽選 再販予約通知 · @onepiecenyuka · Fan account · Show translation · 🏴‍☠️ワンピ…",
-   "apply_url": "",
-   "source_url": "https://x.com/onepiecenyuka/status/2128656220747944272",
-   "first_seen": "2026/12/04(金) 16:48",
    "status": "受付中・予定",
    "is_new": false,
    "closing": false
@@ -758,6 +737,27 @@
    "closing": false
   },
   {
+   "category": "ワンピース",
+   "title": "ワンピースカードゲーム速報 - 抽選 再販予約通知 on X: \"🏴‍☠️ワンピカ抽選情報 ファミマオンラインで「ONE PIECEカードゲーム エクストラブースター EAST BLUE」の抽選受付が始まりました! ⛵受付期間:12月10…",
+   "store": "店舗未確認（リンク先で確認）",
+   "area": "全国・通販",
+   "start": "2026/12/10(木) 23:59",
+   "end": "",
+   "end_ts": null,
+   "period_text": "12月10日(木) 23時59分",
+   "result": "12月14日(月)",
+   "purchase": "",
+   "method": "",
+   "kind": "Web申込",
+   "conditions": "検索結果の抜粋: ⛵受付期間:12月10日(木) 23時59分まで 当選発表:12月14日(月) 購入期間:2月6日(土)〜2月19日(金) 応募・購入の条件... ワンピースカードゲーム速報 - 抽選 再販予約通知 · @onepiecenyuka · Fan account · Show translation · 🏴‍☠️ワンピ…",
+   "apply_url": "",
+   "source_url": "https://x.com/onepiecenyuka/status/2128656220747944272",
+   "first_seen": "2026/12/04(金) 16:48",
+   "status": "終了",
+   "is_new": false,
+   "closing": false
+  },
+  {
    "category": "ポケカ／ワンピース",
    "title": "人気トレカゲットナビ 定価購入支援速報 on X: \"ヨドバシカメラ各店舗 ✅ポケモンカード30th celebration ✅ハドウシーカー クリスマスセールで販売中✨ #ヨドバシ #ポケカ\" / X",
    "store": "ヨドバシ・ドット・コム",
@@ -860,17 +860,12 @@
     "新規 0 件",
     "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 10 件",
+    "Web検索の候補 5 件",
     "https://livepocket.jp/e/cwez1: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/3yr2q: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/4c9ll: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/gd7dn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/pirika_project: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/9zlqs: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/yua_project: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/ndhj3: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/h097l: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
+    "https://livepocket.jp/e/4c9ll: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/meute_live_in_tokyo: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/3eqp0: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
    ]
   },
   {
@@ -904,17 +899,6 @@
    ]
   },
   {
-   "id": "itoyokado_abeno",
-   "name": "イトーヨーカドー あべの店",
-   "status": "ok",
-   "count": 0,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「イトーヨーカドー あべの 抽選 livepocket」: 20 件"
-   ]
-  },
-  {
    "id": "ario_yao",
    "name": "アリオ八尾（イトーヨーカドー）",
    "status": "ok",
@@ -922,7 +906,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「アリオ八尾 抽選 livepocket」: 20 件"
+    "検索「アリオ八尾 ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -933,7 +917,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「アリオ鳳 抽選 livepocket」: 20 件"
+    "検索「アリオ鳳 ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -944,18 +928,18 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ビックカメラ なんば店 ワンピースカード 抽選」: 20 件"
+    "検索「ビックカメラ なんば店 ポケモンカード 抽選」: 19 件"
    ]
   },
   {
    "id": "geo",
    "name": "ゲオ（Web抽選・店舗受取）",
    "status": "ok",
-   "count": 1,
+   "count": 0,
    "reason": "",
    "notes": [
-    "新規 1 件",
-    "検索「ゲオ ワンピースカード 抽選販売」: 20 件"
+    "新規 0 件",
+    "検索「ゲオ ポケモンカード 抽選販売」: 19 件"
    ]
   },
   {
@@ -966,7 +950,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ヤマダデンキ ワンピースカード 抽選」: 19 件"
+    "検索「ヤマダデンキ ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -977,7 +961,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ドラゴンスター 日本橋 ワンピースカード 抽選」: 20 件"
+    "検索「ドラゴンスター 日本橋 ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -988,7 +972,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "検索「晴れる屋2 ポケモンカード 抽選販売」: 20 件"
    ]
   },
   {
@@ -1081,6 +1065,17 @@
   {
    "id": "aeon",
    "name": "イオンスタイルオンライン（Web抽選）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "itoyokado_abeno",
+   "name": "イトーヨーカドー あべの店",
    "status": "ok",
    "count": 0,
    "reason": "",
