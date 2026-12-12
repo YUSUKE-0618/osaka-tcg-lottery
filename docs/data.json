@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/12(土) 04:47",
+ "generated_at": "2026/12/12(土) 10:59",
  "rows": [
   {
    "category": "ワンピース",
@@ -39,6 +39,27 @@
    "apply_url": "https://livepocket.jp/e/yyf08",
    "source_url": "https://livepocket.jp/e/yyf08",
    "first_seen": "2026/12/12(土) 04:47",
+   "status": "受付中・予定",
+   "is_new": true,
+   "closing": false
+  },
+  {
+   "category": "ポケカ",
+   "title": "ポケカ予約速報@ポケモンカード情報 on X: \"【ポケカ30周年など大量抽選】 楽天ブックス「30th CELEBRATION」「ハドウシーカー」など7商品の抽選販売が開始!!どれにする? 📅抽選期間:12/14(月)9:59まで ⭐️…",
+   "store": "楽天ブックス",
+   "area": "全国・通販",
+   "start": "2026/12/14(月) 09:59",
+   "end": "",
+   "end_ts": null,
+   "period_text": "12/14(月)9:59",
+   "result": "",
+   "purchase": "",
+   "method": "",
+   "kind": "Web申込",
+   "conditions": "検索結果の抜粋: 【ポケカ30周年など大量抽選】 楽天ブックス「30th CELEBRATION」「ハドウシーカー」など7商品の抽選販売が開始!!どれにする? ポケカ予約速報@ポケモンカード情報@pokecachanFollow · ポケカ30周年BOX(30th CELEBRATION)予約情報を速報します🔔 フォロー&通知ONで予…",
+   "apply_url": "",
+   "source_url": "https://x.com/pokecachan/status/2131192493480001622",
+   "first_seen": "2026/12/12(土) 10:59",
    "status": "受付中・予定",
    "is_new": true,
    "closing": false
@@ -864,37 +885,11 @@
   {
    "id": "livepocket",
    "name": "LivePocket（キーワード検索）",
-   "status": "ok",
-   "count": 1,
-   "reason": "",
+   "status": "blocked",
+   "count": 0,
+   "reason": "LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
    "notes": [
-    "新規 1 件",
-    "検索「ポケモンカード」: HTTP 200 / 105560文字 / title=ポケモンカードのイベント一覧|LivePocket(ライブポケット) / イベント 36 件",
-    "検索「ポケモンカード」p3: HTTP 404",
-    "検索「ポケカ」: HTTP 200 / 84467文字 / title=ポケカのイベント一覧|LivePocket(ライブポケット) / イベント 16 件",
-    "検索「ワンピースカード」: HTTP 200 / 89818文字 / title=ワンピースカードのイベント一覧|LivePocket(ライブポケット) / イベント 21 件",
-    "検索「ワンピース」: HTTP 200 / 94264文字 / title=ワンピースのイベント一覧|LivePocket(ライブポケット) / イベント 24 件",
-    "検索「ONE PIECE」: HTTP 200 / 111402文字 / title=ONE PIECEのイベント一覧|LivePocket(ライブポケット) / イベント 36 件",
-    "検索「キデイランド 大阪梅田」: HTTP 200 / 106889文字 / title=キデイランド 大阪梅田のイベント一覧|LivePocket(ライブポケット) / イベント 36 件",
-    "検索「キデイランド 大阪梅田」p3: HTTP 404",
-    "検索「駿河屋 日本橋」: HTTP 200 / 92814文字 / title=駿河屋 日本橋のイベント一覧|LivePocket(ライブポケット) / イベント 23 件",
-    "検索「ドラゴンスター 日本橋」: HTTP 200 / 93018文字 / title=ドラゴンスター 日本橋のイベント一覧|LivePocket(ライブポケット) / イベント 23 件",
-    "検索「晴れる屋2」: HTTP 200 / 84529文字 / title=晴れる屋2のイベント一覧|LivePocket(ライブポケット) / イベント 16 件",
-    "検索ヒット 155 件（うち大阪府 21 件）",
-    "ポケカ／ワンピースと判定できず除外: 101JOURNEY 27.01.10 1部",
-    "大阪市外または住所不明のため除外: 専門学校ESPエンタテインメント大阪周辺 (大阪府)",
-    "大阪市外または住所不明のため除外: 麦わらストア 梅田店 (大阪府)",
-    "大阪市外または住所不明のため除外: 麦わらストア あべの店 (大阪府)",
-    "大阪市外または住所不明のため除外: 箕面市立メイプルホール (大阪府)",
-    "ポケカ／ワンピースと判定できず除外: Melltaku × My Lonely Vacation 2man Live「Mell Lonely Vacation」大阪編",
-    "ポケカ／ワンピースと判定できず除外: 2nd Anniversary Free Oneman Live「Snow Muse」",
-    "ポケカ／ワンピースと判定できず除外: サンタコスMini Oneman Live「Xmas Vacation」",
-    "ポケカ／ワンピースと判定できず除外: Naki生誕記念 イビツ マル × My Lonely Vacation 2man Live「イビツな明日を生かしてしまう」",
-    "ポケカ／ワンピースと判定できず除外: CROW MUSIC PRESENTS 2026 LAST SUMMIT vol.18 「午から未」",
-    "ポケカ／ワンピースと判定できず除外: THREE THREAT TOUR",
-    "大阪市外または住所不明のため除外: ROCKTOWN (大阪府)",
-    "大阪市外または住所不明のため除外: キデイランド大阪梅田店 (大阪府)",
-    "大阪市外または住所不明のため除外: キデイランド大阪梅田店 (大阪府)"
+    "新規 0 件"
    ]
   },
   {
@@ -905,23 +900,13 @@
    "reason": "申込URL未検出。要来店（店頭QR）として表示",
    "notes": [
     "新規 0 件",
-    "検索「古本市場 東住吉」: HTTP 200 / 86138文字 / title=古本市場 東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 17 件",
-    "検索「古本市場東住吉」: HTTP 200 / 84667文字 / title=古本市場東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 16 件",
+    "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 13 件",
-    "別店舗のため不採用: https://livepocket.jp/e/cwez1（会場: #C-pla ポップタウン住道オペラパーク店 2F (大阪府)）",
-    "別店舗のため不採用: https://livepocket.jp/e/4c9ll（会場: ガチャガチャの森 愛知・三重・静岡 (その他)）",
-    "別店舗のため不採用: https://livepocket.jp/e/301l9（会場: ガチャガチャの森/Pon!大阪内各店舗 (大阪府)）",
-    "別店舗のため不採用: https://livepocket.jp/e/sygdn（会場: 新文芸坐 (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/3eqp0（会場: 大垣書店京都ヨドバシ店 (京都府)）",
-    "別店舗のため不採用: https://livepocket.jp/e/5y90p（会場: 横浜市緑区民文化センター みどりアートパーク (神奈川県)）",
-    "別店舗のため不採用: https://livepocket.jp/e/gd7dn（会場: ブックファースト新宿店 B2F・Fゾーンイベントスペース (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/j7pql（会場: J-SQUARE SHINAGAWA (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/akesq（会場: 浅草フランス座演芸場 東洋館 (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/my25_（会場: 下北沢SHELTER (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/35c1d（会場: ロフトプラスワン (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/01hg0（会場: 澁谷近未来会館 (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/sh8w5（会場: LOFT9 Shibuya (東京都)）"
+    "Web検索の候補 4 件",
+    "https://livepocket.jp/e/4c9ll: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/cwez1: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/5y90p: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/oe41b: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
    ]
   },
   {
@@ -955,25 +940,14 @@
    ]
   },
   {
-   "id": "biccamera_namba",
-   "name": "ビックカメラ なんば店（店頭レジ受付）",
-   "status": "ok",
-   "count": 0,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「ビックカメラ なんば店 ポケモンカード 抽選」: 20 件"
-   ]
-  },
-  {
    "id": "geo",
    "name": "ゲオ（Web抽選・店舗受取）",
    "status": "ok",
-   "count": 0,
+   "count": 1,
    "reason": "",
    "notes": [
-    "新規 0 件",
-    "検索「ゲオ ポケモンカード 抽選販売」: 20 件"
+    "新規 1 件",
+    "検索「ゲオ ワンピースカード 抽選販売」: 20 件"
    ]
   },
   {
@@ -984,7 +958,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ヤマダデンキ ポケモンカード 抽選」: 20 件"
+    "検索「ヤマダデンキ ワンピースカード 抽選」: 20 件"
    ]
   },
   {
@@ -995,7 +969,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ドラゴンスター 日本橋 ポケモンカード 抽選」: 20 件"
+    "検索「ドラゴンスター 日本橋 ワンピースカード 抽選」: 20 件"
    ]
   },
   {
@@ -1006,7 +980,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「晴れる屋2 ポケモンカード 抽選販売」: 20 件"
+    "検索「晴れる屋2 大阪 抽選」: 19 件"
    ]
   },
   {
@@ -1017,8 +991,8 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「site:x.com ポケモンカード 抽選 大阪 livepocket」: 20 件",
-    "検索「site:x.com ワンピースカード 抽選 大阪 livepocket」: 20 件"
+    "検索「site:x.com ポケカ 抽選 梅田 OR なんば OR 日本橋 OR 天王寺 OR 東住吉」: 2 件",
+    "検索「site:x.com ポケモンカード 抽選 大阪 livepocket」: 20 件"
    ]
   },
   {
@@ -1035,11 +1009,11 @@
    "id": "x_pokecachan",
    "name": "X: ポケカ予約速報（@pokecachan）",
    "status": "ok",
-   "count": 0,
+   "count": 1,
    "reason": "",
    "notes": [
-    "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "新規 1 件",
+    "検索「ポケカ予約速報 抽選 受付開始」: 20 件"
    ]
   },
   {
@@ -1133,6 +1107,17 @@
   {
    "id": "ario_otori",
    "name": "アリオ鳳（イトーヨーカドー）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "biccamera_namba",
+   "name": "ビックカメラ なんば店（店頭レジ受付）",
    "status": "ok",
    "count": 0,
    "reason": "",
