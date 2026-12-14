@@ -1,27 +1,6 @@
 {
- "generated_at": "2026/12/14(月) 04:34",
+ "generated_at": "2026/12/14(月) 11:06",
  "rows": [
-  {
-   "category": "ワンピース",
-   "title": "ワンピースカードゲーム速報 - 抽選 再販予約通知 on X: \"🏴‍☠ワンピカ抽選予告 楽天ブックスで抽選受付が開始しました! ⛵受付期間:12月11日(金) 10時〜12月14日(月) 9時59分 🛍購入期間:12月25日(金) 10…",
-   "store": "楽天ブックス",
-   "area": "全国・通販",
-   "start": "2026/12/11(金) 10:00",
-   "end": "2026/12/14(月) 09:59",
-   "end_ts": 1797209940.0,
-   "period_text": "12月11日(金) 10時〜12月14日(月) 9時59分",
-   "result": "",
-   "purchase": "",
-   "method": "",
-   "kind": "Web申込",
-   "conditions": "検索結果の抜粋: ...@onepiecenyuka · Fan account · Show translation · ワンピカ抽選予告 楽天ブックスで抽選受付が開始しました! ワンピースカードゲーム速報 - 抽選 再販予約通知 · @onepiecenyuka · Fan account · Show translation ·…",
-   "apply_url": "https://books.rakuten.co.jp/rb/18812865/",
-   "source_url": "https://x.com/onepiecenyuka/status/2131192362340933691",
-   "first_seen": "2026/12/13(日) 04:35",
-   "status": "受付中・予定",
-   "is_new": true,
-   "closing": true
-  },
   {
    "category": "ポケカ",
    "title": "ポケカ予約速報@ポケモンカード情報 on X: \"【ポケカ30周年など大量抽選】 楽天ブックス「30th CELEBRATION」「ハドウシーカー」など7商品の抽選販売が開始!!どれにする? 📅抽選期間:12/14(月)9:59まで ⭐️…",
@@ -40,7 +19,7 @@
    "source_url": "https://x.com/pokecachan/status/2131192493480001622",
    "first_seen": "2026/12/12(土) 10:59",
    "status": "受付中・予定",
-   "is_new": true,
+   "is_new": false,
    "closing": false
   },
   {
@@ -188,6 +167,27 @@
    "first_seen": "2026/12/13(日) 11:04",
    "status": "受付中・予定",
    "is_new": true,
+   "closing": false
+  },
+  {
+   "category": "ワンピース",
+   "title": "ワンピースカードゲーム速報 - 抽選 再販予約通知 on X: \"ONE PIECEカードゲーム 公式ショップ・デクスタで「ONE PIECEカードゲーム エクストラブースター ONE PIECE Heroines Edition vol…",
+   "store": "店舗未確認（リンク先で確認）",
+   "area": "全国・通販",
+   "start": "",
+   "end": "",
+   "end_ts": null,
+   "period_text": "",
+   "result": "",
+   "purchase": "",
+   "method": "",
+   "kind": "Web申込",
+   "conditions": "検索結果の抜粋: ...公式ショップ・デクスタで「ONE PIECEカードゲーム エクストラブースター ONE PIECE Heroines Edition... ONE PIECEカードゲーム 公式ショップ・デクスタで「ONE PIECEカードゲーム エクストラブースター ONE PIECE Heroines Edition vol…",
+   "apply_url": "",
+   "source_url": "https://x.com/onepiecenyuka/status/2130468469758099565",
+   "first_seen": "2026/12/09(水) 17:15",
+   "status": "受付中・予定",
+   "is_new": false,
    "closing": false
   },
   {
@@ -392,7 +392,7 @@
    "purchase": "",
    "method": "Web申込（イオンスタイルオンライン会員）",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: 【ポケカ抽選予告】 イオンスタイルオンラインにて再販ポケモンカードの抽選応募受付が予告されています⚡ ✓対象商品 ・拡張パック ムニキスゼロ... ポケモンカード抽選予約速報 · @pokecayoyaku · Fan account · Show translation · 明日から受付開始です⚡ 注意点です。 👉…",
+   "conditions": "検索結果の抜粋: 明日から受付開始です⚡ 注意点です。 イオンスタイルオンラインの会員で、本人名義のイオンカードで支払える人だけ 1商品につき1人(1世帯・同じ住所)1回まで... 明日から受付開始です⚡ 注意点です。 👉イオンスタイルオンラインの会員で、本人名義のイオンカードで支払える人だけ 👉1商品につき1人(1世帯・同じ住所)1…",
    "apply_url": "",
    "source_url": "https://x.com/pokecayoyaku/status/2129763661065670945",
    "first_seen": "2026/12/09(水) 10:43",
@@ -423,27 +423,6 @@
   },
   {
    "category": "ワンピース",
-   "title": "ワンピースカードゲーム速報 - 抽選 再販予約通知 on X: \"ONE PIECEカードゲーム 公式ショップ・デクスタで「ONE PIECEカードゲーム エクストラブースター ONE PIECE Heroines Edition vol…",
-   "store": "店舗未確認（リンク先で確認）",
-   "area": "全国・通販",
-   "start": "2026/12/09(水) 10:00",
-   "end": "2026/12/13(日) 23:59",
-   "end_ts": 1797173940.0,
-   "period_text": "12月9日(水) 10時〜12月13日(日) 23時59分",
-   "result": "12月8日(火) 17時〜 ワンピースカードゲーム速報 - 抽選 再販予約通知 .",
-   "purchase": "",
-   "method": "",
-   "kind": "Web申込",
-   "conditions": "検索結果の抜粋: ...⛵受付期間:12月9日(水) 10時〜12月13日(日) 23時59分 当選発表:12月8日(火) 17時〜 ワンピースカードゲーム速報 - 抽選 再販予約通知 ... 🏴‍☠️ワンピカ抽選予告 ONE PIECEカードゲーム 公式ショップ・デクスタで「ONE PIECEカードゲーム エクストラブースター ON…",
-   "apply_url": "",
-   "source_url": "https://x.com/onepiecenyuka/status/2130468469758099565",
-   "first_seen": "2026/12/09(水) 17:15",
-   "status": "終了",
-   "is_new": false,
-   "closing": false
-  },
-  {
-   "category": "ワンピース",
    "title": "ワンピースカードゲーム速報 - 抽選 再販予約通知 on X: \"🏴‍☠️ワンピカ抽選予告 ONE PIECEカードゲーム 公式ショップ・デクスタで「ONE PIECEカードゲーム エクストラブースター ONE PIECE Heroine…",
    "store": "ゲオ",
    "area": "全国・通販",
@@ -455,10 +434,31 @@
    "purchase": "",
    "method": "",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: ⛵受付期間:12月9日(水) 10時〜12月13日(日) 23時59分 当選発表:12月8日(火) 17時〜 購入期間:12月19日(土)〜12月20日(日)... ワンピースカードゲーム速報 - 抽選 再販予約通知 · @onepiecenyuka · Fan account · Show translation …",
+   "conditions": "検索結果の抜粋: ...公式ショップ・デクスタで「ONE PIECEカードゲーム エクストラブースター ONE PIECE Heroines Edition... 🏴‍☠️ワンピカ抽選予告 ONE PIECEカードゲーム 公式ショップ・デクスタで「ONE PIECEカードゲーム エクストラブースター ONE PIECE Heroine…",
    "apply_url": "",
    "source_url": "https://x.com/onepiecenyuka/status/2130211286281867740",
    "first_seen": "2026/12/12(土) 22:43",
+   "status": "終了",
+   "is_new": true,
+   "closing": false
+  },
+  {
+   "category": "ワンピース",
+   "title": "ワンピースカードゲーム速報 - 抽選 再販予約通知 on X: \"🏴‍☠ワンピカ抽選予告 楽天ブックスで抽選受付が開始しました! ⛵受付期間:12月11日(金) 10時〜12月14日(月) 9時59分 🛍購入期間:12月25日(金) 10…",
+   "store": "楽天ブックス",
+   "area": "全国・通販",
+   "start": "2026/12/11(金) 10:00",
+   "end": "2026/12/14(月) 09:59",
+   "end_ts": 1797209940.0,
+   "period_text": "12月11日(金) 10時〜12月14日(月) 9時59分",
+   "result": "",
+   "purchase": "",
+   "method": "",
+   "kind": "Web申込",
+   "conditions": "検索結果の抜粋: ...@onepiecenyuka · Fan account · Show translation · ワンピカ抽選予告 楽天ブックスで抽選受付が開始しました! ワンピースカードゲーム速報 - 抽選 再販予約通知 · @onepiecenyuka · Fan account · Show translation ·…",
+   "apply_url": "https://books.rakuten.co.jp/rb/18812865/",
+   "source_url": "https://x.com/onepiecenyuka/status/2131192362340933691",
+   "first_seen": "2026/12/13(日) 04:35",
    "status": "終了",
    "is_new": true,
    "closing": false
@@ -523,7 +523,7 @@
    "source_url": "https://livepocket.jp/e/yyf08",
    "first_seen": "2026/12/12(土) 04:47",
    "status": "終了",
-   "is_new": true,
+   "is_new": false,
    "closing": false
   },
   {
@@ -560,7 +560,7 @@
    "purchase": "",
    "method": "Web申込（会員ランク＋メルマガ購読者に届く案内メールから応募）。受付中かどうかはリンク先で確認",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: 【ポケモンカード抽選販売】 Joshin webショップで拡張パック「ハドウシーカー/ストームエメラルダ/MEGAドリームex」などの抽選販売受付開始... 【ポケモンカード抽選販売】 Joshin webショップで拡張パック「ハドウシーカー/ストームエメラルダ/MEGAドリームex」などの抽選販売受付開始 📅受付期…",
+   "conditions": "検索結果の抜粋: ...受付期間 11月17日(火)13時以降順次 当選発表 ・ハドウシーカー... 【ポケモンカード抽選販売】 Joshin webショップで拡張パック「ハドウシーカー/ストームエメラルダ/MEGAドリームex」などの抽選販売受付開始 📅受付期間 11月17日(火)13時以降順次 🎯当選発表 ・ハドウシーカー 11月…",
    "apply_url": "",
    "source_url": "https://x.com/pokecamatomeru/status/2122541963790692713",
    "first_seen": "2026/11/28(土) 12:45",
@@ -581,7 +581,7 @@
    "purchase": "",
    "method": "Web申込（会員ランク＋メルマガ購読者に届く案内メールから応募）。受付中かどうかはリンク先で確認",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: @PokeGetInfoMain ポケゲトちゃんねる@ポケモンカードまとめ @PokeGetInfoMain 【ポケカ抽選販売】 Joshin... 【ポケカ抽選販売】 Joshin Webショップにて「ハドウシーカー/MEGAドリームex/スタートデッキ100」など各商品の抽選販売受付開始 対象者には本日13時頃か…",
+   "conditions": "検索結果の抜粋: ...受付期間 11月17日(火)13時00分~ 当選発表 ・11月17日(金)午後以降 ・12月4日(金)午後以降... 【ポケカ抽選販売】 Joshin Webショップにて「ハドウシーカー/MEGAドリームex/スタートデッキ100」など各商品の抽選販売受付開始 対象者には本日13時頃から抽選販売への案内メールが…",
    "apply_url": "",
    "source_url": "https://x.com/PokeGetInfoMain/status/2122541462520991813",
    "first_seen": "2026/11/28(土) 12:45",
@@ -1011,34 +1011,11 @@
   {
    "id": "livepocket",
    "name": "LivePocket（キーワード検索）",
-   "status": "ok",
+   "status": "blocked",
    "count": 0,
-   "reason": "",
+   "reason": "LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
    "notes": [
-    "新規 0 件",
-    "検索「ポケモンカード」: HTTP 200 / 100346文字 / title=ポケモンカードのイベント一覧|LivePocket(ライブポケット) / イベント 32 件",
-    "検索「ポケカ」: HTTP 200 / 84185文字 / title=ポケカのイベント一覧|LivePocket(ライブポケット) / イベント 16 件",
-    "検索「ワンピースカード」: HTTP 200 / 89556文字 / title=ワンピースカードのイベント一覧|LivePocket(ライブポケット) / イベント 21 件",
-    "検索「ワンピース」: HTTP 200 / 94002文字 / title=ワンピースのイベント一覧|LivePocket(ライブポケット) / イベント 24 件",
-    "検索「ONE PIECE」: HTTP 200 / 110825文字 / title=ONE PIECEのイベント一覧|LivePocket(ライブポケット) / イベント 36 件",
-    "検索「キデイランド 大阪梅田」: HTTP 200 / 105870文字 / title=キデイランド 大阪梅田のイベント一覧|LivePocket(ライブポケット) / イベント 36 件",
-    "検索「キデイランド 大阪梅田」p3: HTTP 404",
-    "検索「駿河屋 日本橋」: HTTP 200 / 92532文字 / title=駿河屋 日本橋のイベント一覧|LivePocket(ライブポケット) / イベント 23 件",
-    "検索「ドラゴンスター 日本橋」: HTTP 200 / 92736文字 / title=ドラゴンスター 日本橋のイベント一覧|LivePocket(ライブポケット) / イベント 23 件",
-    "検索「晴れる屋2」: HTTP 200 / 84247文字 / title=晴れる屋2のイベント一覧|LivePocket(ライブポケット) / イベント 16 件",
-    "検索ヒット 141 件（うち大阪府 17 件）",
-    "ポケカ／ワンピースと判定できず除外: 101JOURNEY 27.01.10 1部",
-    "大阪市外または住所不明のため除外: 専門学校ESPエンタテインメント大阪周辺 (大阪府)",
-    "大阪市外または住所不明のため除外: 箕面市立メイプルホール (大阪府)",
-    "ポケカ／ワンピースと判定できず除外: Melltaku × My Lonely Vacation 2man Live「Mell Lonely Vacation」大阪編",
-    "ポケカ／ワンピースと判定できず除外: 2nd Anniversary Free Oneman Live「Snow Muse」",
-    "ポケカ／ワンピースと判定できず除外: サンタコスMini Oneman Live「Xmas Vacation」",
-    "ポケカ／ワンピースと判定できず除外: Naki生誕記念 イビツ マル × My Lonely Vacation 2man Live「イビツな明日を生かしてしまう」",
-    "ポケカ／ワンピースと判定できず除外: CROW MUSIC PRESENTS 2026 LAST SUMMIT vol.18 「午から未」",
-    "ポケカ／ワンピースと判定できず除外: THREE THREAT TOUR",
-    "大阪市外または住所不明のため除外: ROCKTOWN (大阪府)",
-    "大阪市外または住所不明のため除外: キデイランド大阪梅田店 (大阪府)",
-    "大阪市外または住所不明のため除外: キデイランド大阪梅田店 (大阪府)"
+    "新規 0 件"
    ]
   },
   {
@@ -1049,15 +1026,19 @@
    "reason": "申込URL未検出。要来店（店頭QR）として表示",
    "notes": [
     "新規 0 件",
-    "検索「古本市場 東住吉」: HTTP 200 / 85856文字 / title=古本市場 東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 17 件",
-    "検索「古本市場東住吉」: HTTP 200 / 84385文字 / title=古本市場東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 16 件",
+    "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 5 件",
-    "別店舗のため不採用: https://livepocket.jp/e/cwez1（会場: #C-pla ポップタウン住道オペラパーク店 2F (大阪府)）",
-    "別店舗のため不採用: https://livepocket.jp/e/oe41b（会場: ソフマップAKIBA アミューズメント館 8階 (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/urupan_obake_1on1（会場: ZOOM(オンライン) (その他)）",
-    "別店舗のため不採用: https://livepocket.jp/e/5y90p（会場: 横浜市緑区民文化センター みどりアートパーク (神奈川県)）",
-    "別店舗のため不採用: https://livepocket.jp/e/sh8w5（会場: LOFT9 Shibuya (東京都)）"
+    "Web検索の候補 10 件",
+    "https://livepocket.jp/e/cwez1: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/ww2026: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/oe41b: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/5y90p: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/urupan_obake_1on1: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/k4zc1: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/jyxkt: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/hso_h: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/ltbuu: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/sh8w5: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
    ]
   },
   {
@@ -1091,36 +1072,25 @@
    ]
   },
   {
-   "id": "x_pokecayoyaku",
-   "name": "X: ポケモンカード抽選予約速報（@pokecayoyaku）",
-   "status": "ok",
-   "count": 1,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「ポケモンカード抽選予約速報 抽選 受付開始」: 20 件"
-   ]
-  },
-  {
    "id": "x_onepiecenyuka",
    "name": "X: ワンピースカードゲーム速報（@onepiecenyuka）",
    "status": "ok",
-   "count": 3,
+   "count": 5,
    "reason": "",
    "notes": [
     "新規 1 件",
-    "検索「ワンピースカードゲーム速報 抽選 受付期間」: 19 件"
+    "検索「ワンピースカードゲーム速報 抽選受付 告知」: 19 件"
    ]
   },
   {
    "id": "joshin_web_search",
    "name": "Joshin webショップ 抽選の告知（検索結果経由：抽選ページ・Xの告知投稿）",
    "status": "ok",
-   "count": 1,
+   "count": 3,
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「Joshin webショップ ONE PIECEカードゲーム 抽選」: 20 件"
+    "検索「Joshin webショップ 抽選販売 ポケモンカード 受付期間」: 20 件"
    ]
   },
   {
@@ -1131,18 +1101,18 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ジョーシンアプリ ポケモンカード 抽選」: 20 件"
+    "検索「ジョーシン ワンピースカード 抽選」: 20 件"
    ]
   },
   {
    "id": "yodobashi",
    "name": "ヨドバシ・ドット・コム（Web抽選）",
    "status": "ok",
-   "count": 1,
+   "count": 0,
    "reason": "",
    "notes": [
-    "新規 1 件",
-    "検索「ヨドバシ・ドット・コム ポケモンカード 抽選販売」: 20 件"
+    "新規 0 件",
+    "検索「ヨドバシ ワンピースカード 抽選販売」: 20 件"
    ]
   },
   {
@@ -1153,7 +1123,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「イオンスタイルオンライン ポケモンカード 抽選」: 20 件"
+    "検索「イオンスタイルオンライン ワンピースカード 抽選」: 20 件"
    ]
   },
   {
@@ -1164,7 +1134,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「イトーヨーカドー あべの ポケモンカード 抽選」: 20 件"
+    "検索「イトーヨーカドー あべの 抽選 livepocket」: 20 件"
    ]
   },
   {
@@ -1175,7 +1145,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "検索「アリオ八尾 抽選 livepocket」: 20 件"
    ]
   },
   {
@@ -1268,6 +1238,17 @@
   {
    "id": "x_pokecachan",
    "name": "X: ポケカ予約速報（@pokecachan）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "x_pokecayoyaku",
+   "name": "X: ポケモンカード抽選予約速報（@pokecayoyaku）",
    "status": "ok",
    "count": 0,
    "reason": "",
