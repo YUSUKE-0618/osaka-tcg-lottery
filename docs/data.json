@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/15(火) 23:03",
+ "generated_at": "2026/12/16(水) 04:48",
  "rows": [
   {
    "category": "ポケカ",
@@ -40,7 +40,7 @@
    "source_url": "https://entertainer.news/?c=c1o6t1i6d0a3l274021",
    "first_seen": "2026/12/14(月) 04:34",
    "status": "受付中・予定",
-   "is_new": true,
+   "is_new": false,
    "closing": false
   },
   {
@@ -60,27 +60,6 @@
    "apply_url": "",
    "source_url": "https://entertainer.news/?c=c1o5n1d8u8c9i7b4l0e126",
    "first_seen": "2026/12/10(木) 17:28",
-   "status": "受付中・予定",
-   "is_new": false,
-   "closing": false
-  },
-  {
-   "category": "ポケカ",
-   "title": "ポケモンカード抽選予約速報 on X: \"✅スペシャルデッキセットMEGA メガオーダイル・メガカイリュー・メガゲンガー https://t.co/FTGTopibe1\" / X",
-   "store": "楽天ブックス",
-   "area": "全国・通販",
-   "start": "",
-   "end": "",
-   "end_ts": null,
-   "period_text": "",
-   "result": "",
-   "purchase": "",
-   "method": "",
-   "kind": "Web申込",
-   "conditions": "検索結果の抜粋: ...account 【ポケカ抽選予告】 楽天ブックスにて再販ポケモンカードの抽選応募受付が予告されています⚡ ✓対象商品 130th CELEBRATION...",
-   "apply_url": "",
-   "source_url": "https://x.com/pokecayoyaku/status/2130170426303390101",
-   "first_seen": "2026/12/09(水) 04:24",
    "status": "受付中・予定",
    "is_new": false,
    "closing": false
@@ -696,6 +675,27 @@
   },
   {
    "category": "ポケカ",
+   "title": "ポケモンカード抽選予約速報 on X: \"✅スペシャルデッキセットMEGA メガオーダイル・メガカイリュー・メガゲンガー https://t.co/FTGTopibe1\" / X",
+   "store": "楽天ブックス",
+   "area": "全国・通販",
+   "start": "",
+   "end": "",
+   "end_ts": null,
+   "period_text": "",
+   "result": "",
+   "purchase": "",
+   "method": "",
+   "kind": "Web申込",
+   "conditions": "検索結果の抜粋: ...account 【ポケカ抽選予告】 楽天ブックスにて再販ポケモンカードの抽選応募受付が予告されています⚡ ✓対象商品 130th CELEBRATION...",
+   "apply_url": "",
+   "source_url": "https://x.com/pokecayoyaku/status/2130170426303390101",
+   "first_seen": "2026/12/09(水) 04:24",
+   "status": "終了",
+   "is_new": false,
+   "closing": false
+  },
+  {
+   "category": "ポケカ",
    "title": "ポケモンカード抽選予約速報 on X: \"【ポケカ エントリー販売終了】 イオンスタイルオンライン限定のエントリー販売が、今回で受付終了となりました ✅対象だったポケモンカード ・拡張パック ストームエメラルダ ・拡張パック 30th C…",
    "store": "イオンスタイルオンライン",
    "area": "オンライン",
@@ -1049,15 +1049,21 @@
     "新規 0 件",
     "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 9 件",
+    "Web検索の候補 15 件",
+    "https://livepocket.jp/e/90162: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/ybodj: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/0qpeh: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/tfspo: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/0_vcb: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/hjqip: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/t3_px: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/nhl1u: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/ah4gr: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/6rvl0: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/cwez1: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/b6sbm: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/5y90p: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/x1g3c: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/20261228_nicholive: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/static1218: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/seppi27: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/20261226lovecon2bu: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/3yr2q: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/w6i7h: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/pp5vu: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
    ]
   },
@@ -1092,17 +1098,6 @@
    ]
   },
   {
-   "id": "ario_yao",
-   "name": "アリオ八尾（イトーヨーカドー）",
-   "status": "ok",
-   "count": 0,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「アリオ八尾 抽選 livepocket」: 20 件"
-   ]
-  },
-  {
    "id": "ario_otori",
    "name": "アリオ鳳（イトーヨーカドー）",
    "status": "ok",
@@ -1110,7 +1105,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「アリオ鳳 抽選 livepocket」: 19 件"
+    "検索「アリオ鳳 ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -1121,18 +1116,18 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ビックカメラ なんば店 ワンピースカード 抽選」: 20 件"
+    "検索「ビックカメラ なんば店 ポケモンカード 抽選」: 20 件"
    ]
   },
   {
    "id": "geo",
    "name": "ゲオ（Web抽選・店舗受取）",
    "status": "ok",
-   "count": 1,
+   "count": 0,
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ゲオ ワンピースカード 抽選販売」: 20 件"
+    "検索「ゲオ ポケモンカード 抽選販売」: 20 件"
    ]
   },
   {
@@ -1143,7 +1138,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ヤマダデンキ ワンピースカード 抽選」: 20 件"
+    "検索「ヤマダデンキ ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -1154,7 +1149,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ドラゴンスター 日本橋 ワンピースカード 抽選」: 20 件"
+    "検索「ドラゴンスター 日本橋 ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -1165,7 +1160,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「晴れる屋2 大阪 抽選」: 20 件"
+    "検索「晴れる屋2 ポケモンカード 抽選販売」: 20 件"
    ]
   },
   {
@@ -1176,6 +1171,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
+    "検索「site:x.com ポケカ 抽選 梅田 OR なんば OR 日本橋 OR 天王寺 OR 東住吉」: 0 件",
     "今回の検索回数の上限に達したため残りは次回"
    ]
   },
@@ -1269,6 +1265,17 @@
   {
    "id": "itoyokado_abeno",
    "name": "イトーヨーカドー あべの店",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "ario_yao",
+   "name": "アリオ八尾（イトーヨーカドー）",
    "status": "ok",
    "count": 0,
    "reason": "",
