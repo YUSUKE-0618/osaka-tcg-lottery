@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/16(水) 10:29",
+ "generated_at": "2026/12/16(水) 16:22",
  "rows": [
   {
    "category": "ポケカ",
@@ -14,7 +14,7 @@
    "purchase": "",
    "method": "",
    "kind": "Web申込",
-   "conditions": "検索結果の抜粋: 【ポケカ30周年など大量抽選】 楽天ブックス「30th CELEBRATION」「ハドウシーカー」など7商品の抽選販売が開始!!どれにする? ポケカ予約速報@ポケモンカード情報@pokecachanFollow · ポケカ30周年BOX(30th CELEBRATION)予約情報を速報します🔔 フォロー&通知ONで予…",
+   "conditions": "検索結果の抜粋: 抽選期間:12/14(月)9:59まで ⭐️30周年記念BOX af.moshimo.com/af/c/click?a_i... ⭐️カードセット9種... ポケカ予約速報@ポケモンカード情報@pokecachanFollow · ポケカ30周年BOX(30th CELEBRATION)予約情報を速報します🔔 フォロ…",
    "apply_url": "",
    "source_url": "https://x.com/pokecachan/status/2131192493480001622",
    "first_seen": "2026/12/12(土) 10:59",
@@ -1000,12 +1000,11 @@
   {
    "id": "pokemoncenter_online",
    "name": "ポケモンセンターオンライン（お知らせ）",
-   "status": "ok",
-   "count": 3,
-   "reason": "",
+   "status": "blocked",
+   "count": 0,
+   "reason": "転送先が robots.txt で禁止されているパス",
    "notes": [
-    "新規 0 件",
-    "「抽選」を含むリンク 3 件"
+    "新規 0 件"
    ]
   },
   {
@@ -1032,11 +1031,40 @@
   {
    "id": "livepocket",
    "name": "LivePocket（キーワード検索）",
-   "status": "blocked",
+   "status": "ok",
    "count": 0,
-   "reason": "LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+   "reason": "",
    "notes": [
-    "新規 0 件"
+    "新規 0 件",
+    "検索「ポケモンカード」: HTTP 200 / 104789文字 / title=ポケモンカードのイベント一覧|LivePocket(ライブポケット) / イベント 36 件",
+    "検索「ポケモンカード」p3: HTTP 404",
+    "検索「ポケカ」: HTTP 200 / 85064文字 / title=ポケカのイベント一覧|LivePocket(ライブポケット) / イベント 17 件",
+    "検索「ワンピースカード」: HTTP 200 / 97061文字 / title=ワンピースカードのイベント一覧|LivePocket(ライブポケット) / イベント 29 件",
+    "検索「ワンピース」: HTTP 200 / 101506文字 / title=ワンピースのイベント一覧|LivePocket(ライブポケット) / イベント 32 件",
+    "検索「ONE PIECE」: HTTP 200 / 110574文字 / title=ONE PIECEのイベント一覧|LivePocket(ライブポケット) / イベント 36 件",
+    "検索「キデイランド 大阪梅田」: HTTP 200 / 104511文字 / title=キデイランド 大阪梅田のイベント一覧|LivePocket(ライブポケット) / イベント 36 件",
+    "検索「キデイランド 大阪梅田」p3: HTTP 404",
+    "検索「駿河屋 日本橋」: HTTP 200 / 94343文字 / title=駿河屋 日本橋のイベント一覧|LivePocket(ライブポケット) / イベント 25 件",
+    "検索「ドラゴンスター 日本橋」: HTTP 200 / 94547文字 / title=ドラゴンスター 日本橋のイベント一覧|LivePocket(ライブポケット) / イベント 25 件",
+    "検索「晴れる屋2」: HTTP 200 / 83685文字 / title=晴れる屋2のイベント一覧|LivePocket(ライブポケット) / イベント 16 件",
+    "検索ヒット 169 件（うち大阪府 27 件）",
+    "ポケカ／ワンピースと判定できず除外: 101JOURNEY 27.01.10 1部",
+    "ポケカ／ワンピースと判定できず除外: 1/11大阪<HOLIDAY HOUSE>HYBE MUSIC GROUP 2027 SEASON’S GREETINGS POP-UP IN JAPAN",
+    "ポケカ／ワンピースと判定できず除外: 1/10大阪<HOLIDAY HOUSE>HYBE MUSIC GROUP 2027 SEASON’S GREETINGS POP-UP IN JAPAN",
+    "大阪市外または住所不明のため除外: 専門学校ESPエンタテインメント大阪周辺 (大阪府)",
+    "大阪市外または住所不明のため除外: 箕面市立メイプルホール (大阪府)",
+    "ポケカ／ワンピースと判定できず除外: Melltaku × My Lonely Vacation 2man Live「Mell Lonely Vacation」大阪編",
+    "ポケカ／ワンピースと判定できず除外: 2nd Anniversary Free Oneman Live「Snow Muse」",
+    "ポケカ／ワンピースと判定できず除外: サンタコスMini Oneman Live「Xmas Vacation」",
+    "ポケカ／ワンピースと判定できず除外: Naki生誕記念 イビツ マル × My Lonely Vacation 2man Live「イビツな明日を生かしてしまう」",
+    "ポケカ／ワンピースと判定できず除外: CROW MUSIC PRESENTS 2026 LAST SUMMIT vol.18 「午から未」",
+    "ポケカ／ワンピースと判定できず除外: THREE THREAT TOUR",
+    "大阪市外または住所不明のため除外: ROCKTOWN (大阪府)",
+    "ポケカ／ワンピースと判定できず除外: 【大阪梅田店】12/26発売「NIJISANJI 7 Colors Card Game」各種購入券抽選",
+    "ポケカ／ワンピースと判定できず除外: 【大阪梅田店】ベイブレードX 12/26発売商品購入券抽選",
+    "大阪市外または住所不明のため除外: キデイランド大阪梅田店 (大阪府)",
+    "大阪市外または住所不明のため除外: キデイランド大阪梅田店 (大阪府)",
+    "ポケカ／ワンピースと判定できず除外: ジャンプフェスタ2027JUMP SHOPブース先行商品コーナー【当日入店申込・先着1】12月21日(月)JUMP SHOP大阪梅田店"
    ]
   },
   {
@@ -1047,23 +1075,26 @@
    "reason": "申込URL未検出。要来店（店頭QR）として表示",
    "notes": [
     "新規 0 件",
-    "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "検索「古本市場 東住吉」: HTTP 200 / 85294文字 / title=古本市場 東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 17 件",
+    "検索「古本市場東住吉」: HTTP 200 / 83823文字 / title=古本市場東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 16 件",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 14 件",
-    "https://livepocket.jp/e/90162: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/ybodj: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/0qpeh: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/tfspo: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/0_vcb: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/hjqip: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/t3_px: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/nhl1u: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/ah4gr: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/6rvl0: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/cwez1: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/3yr2q: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/pp5vu: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/w6i7h: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
+    "Web検索の候補 16 件",
+    "別店舗のため不採用: https://livepocket.jp/e/90162（会場: 麦わらストア 渋谷本店 (東京都)）",
+    "別店舗のため不採用: https://livepocket.jp/e/ybodj（会場: 麦わらストア 池袋店 (東京都)）",
+    "別店舗のため不採用: https://livepocket.jp/e/0qpeh（会場: 麦わらストア お台場店 (東京都)）",
+    "別店舗のため不採用: https://livepocket.jp/e/tfspo（会場: MUGIWARA STORE HARAJUKU (東京都)）",
+    "別店舗のため不採用: https://livepocket.jp/e/0_vcb（会場: 麦わらストア 東京駅店 (東京都)）",
+    "別店舗のため不採用: https://livepocket.jp/e/hjqip（会場: 麦わらストア 名古屋店 (愛知県)）",
+    "別店舗のため不採用: https://livepocket.jp/e/t3_px（会場: 麦わらストア あべの店 (大阪府)）",
+    "別店舗のため不採用: https://livepocket.jp/e/nhl1u（会場: 麦わらストア 梅田店 (大阪府)）",
+    "別店舗のため不採用: https://livepocket.jp/e/ah4gr（会場: 麦わらストア 福岡店 (福岡県)）",
+    "別店舗のため不採用: https://livepocket.jp/e/6rvl0（会場: 麦わらストア 熊本店 (熊本県)）",
+    "別店舗のため不採用: https://livepocket.jp/e/cwez1（会場: #C-pla ポップタウン住道オペラパーク店 2F (大阪府)）",
+    "別店舗のため不採用: https://livepocket.jp/e/ocba7（会場: Yogibo META VALLEY (大阪府)）",
+    "別店舗のため不採用: https://livepocket.jp/e/3yr2q（会場: 書泉ブックタワー (東京都)）",
+    "別店舗のため不採用: https://livepocket.jp/e/ww2026（会場: esports Style UENO (東京都)）",
+    "別店舗のため不採用: https://livepocket.jp/e/w6i7h（会場: 書泉グランデ 7階イベントスペース (東京都)）",
+    "別店舗のため不採用: https://livepocket.jp/e/0p960（会場: GOTANDA G7 (東京都)）"
    ]
   },
   {
@@ -1097,25 +1128,14 @@
    ]
   },
   {
-   "id": "biccamera_namba",
-   "name": "ビックカメラ なんば店（店頭レジ受付）",
+   "id": "geo",
+   "name": "ゲオ（Web抽選・店舗受取）",
    "status": "ok",
    "count": 0,
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ビックカメラ なんば店 ワンピースカード 抽選」: 20 件"
-   ]
-  },
-  {
-   "id": "geo",
-   "name": "ゲオ（Web抽選・店舗受取）",
-   "status": "ok",
-   "count": 1,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「ゲオ ワンピースカード 抽選販売」: 20 件"
+    "検索「ゲオ ポケモンカード 抽選販売」: 20 件"
    ]
   },
   {
@@ -1126,7 +1146,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ヤマダデンキ ワンピースカード 抽選」: 20 件"
+    "検索「ヤマダデンキ ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -1137,7 +1157,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ドラゴンスター 日本橋 ワンピースカード 抽選」: 20 件"
+    "検索「ドラゴンスター 日本橋 ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -1148,7 +1168,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「晴れる屋2 大阪 抽選」: 19 件"
+    "検索「晴れる屋2 ポケモンカード 抽選販売」: 20 件"
    ]
   },
   {
@@ -1159,8 +1179,8 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「site:x.com ワンピースカード 抽選 大阪 livepocket」: 20 件",
-    "検索「site:x.com ポケカ 抽選 梅田 OR なんば OR 日本橋 OR 天王寺 OR 東住吉」: 0 件"
+    "検索「site:x.com ポケモンカード 抽選 大阪 livepocket」: 20 件",
+    "検索「site:x.com ワンピースカード 抽選 大阪 livepocket」: 20 件"
    ]
   },
   {
@@ -1177,11 +1197,11 @@
    "id": "x_pokecachan",
    "name": "X: ポケカ予約速報（@pokecachan）",
    "status": "ok",
-   "count": 0,
+   "count": 1,
    "reason": "",
    "notes": [
     "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "検索「ポケカ予約速報 抽選 応募期間」: 20 件"
    ]
   },
   {
@@ -1275,6 +1295,17 @@
   {
    "id": "ario_otori",
    "name": "アリオ鳳（イトーヨーカドー）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "biccamera_namba",
+   "name": "ビックカメラ なんば店（店頭レジ受付）",
    "status": "ok",
    "count": 0,
    "reason": "",
