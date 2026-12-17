@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:19:16.843991+09:00",
+ "generated_at": "2026-12-18T04:03:33.859331+09:00",
  "sources": [
   {
    "id": "x_accounts",
@@ -56,10 +56,10 @@
    "id": "livepocket",
    "name": "LivePocket（キーワード検索）",
    "status": "ok",
-   "count": 1,
+   "count": 0,
    "reason": "",
    "notes": [
-    "新規 1 件",
+    "新規 0 件",
     "検索「ポケモンカード」: HTTP 200 / 104010文字 / title=ポケモンカードのイベント一覧|LivePocket(ライブポケット) / イベント 36 件",
     "検索「ポケモンカード」p3: HTTP 404",
     "検索「ポケカ」: HTTP 200 / 84246文字 / title=ポケカのイベント一覧|LivePocket(ライブポケット) / イベント 17 件",
@@ -87,6 +87,7 @@
     "大阪市外または住所不明のため除外: キデイランド大阪梅田店 (大阪府)",
     "大阪市外または住所不明のため除外: キデイランド大阪梅田店 (大阪府)",
     "ポケカ／ワンピースと判定できず除外: ジャンプフェスタ2027JUMP SHOPブース先行商品コーナー【当日入店申込・先着1】12月21日(月)JUMP SHOP大阪梅田店",
+    "ポケカ／ワンピースと判定できず除外: ジャンプフェスタ2027JUMP SHOPブース先行商品コーナー【当日入店申込・先着2】12月21日(月)JUMP SHOP大阪梅田店",
     "ポケカ／ワンピースと判定できず除外: GLANZ JOURNEY 2027 大阪/日本橋"
    ]
   },
@@ -101,7 +102,7 @@
     "検索「古本市場 東住吉」: HTTP 200 / 83009文字 / title=古本市場 東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 16 件",
     "検索「古本市場東住吉」: HTTP 200 / 82995文字 / title=古本市場東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 16 件",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 19 件",
+    "Web検索の候補 18 件",
     "別店舗のため不採用: https://livepocket.jp/e/90162（会場: 麦わらストア 渋谷本店 (東京都)）",
     "別店舗のため不採用: https://livepocket.jp/e/ybodj（会場: 麦わらストア 池袋店 (東京都)）",
     "別店舗のため不採用: https://livepocket.jp/e/0qpeh（会場: 麦わらストア お台場店 (東京都)）",
@@ -118,9 +119,8 @@
     "別店舗のため不採用: https://livepocket.jp/e/seppi27（会場: PLANT (北海道)）",
     "別店舗のため不採用: https://livepocket.jp/e/20261226lovecon2bu（会場: KANDA SQUARE HALL (東京都)）",
     "別店舗のため不採用: https://livepocket.jp/e/qaepp（会場: 高田馬場ゲーセンミカド (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/meute_live_in_tokyo（会場: 渋谷ストリーム ホール (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/ompd7（会場: A Talk Club WOOFER (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/pp5vu（会場: ANTHEM AKHABARA / IV AKIHABARA / リンハウス / ShishaBARまどい / JAM Akihabara (東京都)）"
+    "別店舗のため不採用: https://livepocket.jp/e/pp5vu（会場: ANTHEM AKHABARA / IV AKIHABARA / リンハウス / ShishaBARまどい / JAM Akihabara (東京都)）",
+    "別店舗のため不採用: https://livepocket.jp/e/meute_live_in_tokyo（会場: 渋谷ストリーム ホール (東京都)）"
    ]
   },
   {
@@ -154,16 +154,6 @@
    ]
   },
   {
-   "id": "x_onchainoutlaw_search",
-   "name": "@OnchainOutlaw（ライポケ通知）の投稿（Brave検索経由・停止中）",
-   "status": "disabled",
-   "count": 0,
-   "reason": "sources.yaml で無効化",
-   "notes": [
-    "新規 0 件"
-   ]
-  },
-  {
    "id": "x_pokecachan",
    "name": "X: ポケカ予約速報（@pokecachan）",
    "status": "ok",
@@ -171,7 +161,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ポケカ予約速報 抽選 受付開始」: 20 件"
+    "検索「ポケカ予約速報 抽選 応募期間」: 20 件"
    ]
   },
   {
@@ -182,29 +172,29 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ポケモンカード抽選予約速報 ポケカ抽選情報 受付期間」: 20 件"
+    "検索「ポケモンカード抽選予約速報 抽選 受付開始」: 20 件"
    ]
   },
   {
    "id": "x_onepiecenyuka",
    "name": "X: ワンピースカードゲーム速報（@onepiecenyuka）",
    "status": "ok",
-   "count": 4,
+   "count": 2,
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ワンピースカードゲーム速報 抽選受付 告知」: 20 件"
+    "検索「ワンピースカードゲーム速報 抽選 受付期間」: 19 件"
    ]
   },
   {
    "id": "joshin_web_search",
    "name": "Joshin webショップ 抽選の告知（検索結果経由：抽選ページ・Xの告知投稿）",
    "status": "ok",
-   "count": 0,
+   "count": 3,
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「Joshin webショップ ONE PIECEカードゲーム 抽選」: 20 件"
+    "検索「Joshin webショップ 抽選販売 ポケモンカード 受付期間」: 20 件"
    ]
   },
   {
@@ -215,18 +205,18 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ジョーシン ワンピースカード 抽選」: 20 件"
+    "検索「ジョーシンアプリ ポケモンカード 抽選」: 20 件"
    ]
   },
   {
    "id": "yodobashi",
    "name": "ヨドバシ・ドット・コム（Web抽選）",
    "status": "ok",
-   "count": 0,
+   "count": 1,
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ヨドバシ ワンピースカード 抽選販売」: 20 件"
+    "検索「ヨドバシ・ドット・コム ポケモンカード 抽選販売」: 20 件"
    ]
   },
   {
@@ -236,8 +226,8 @@
    "count": 4,
    "reason": "",
    "notes": [
-    "新規 2 件",
-    "検索「イオンスタイルオンライン ワンピースカード 抽選」: 20 件"
+    "新規 0 件",
+    "検索「イオンスタイルオンライン ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -337,6 +327,16 @@
    "notes": [
     "新規 0 件",
     "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "x_onchainoutlaw_search",
+   "name": "@OnchainOutlaw（ライポケ通知）の投稿（Brave検索経由・停止中）",
+   "status": "disabled",
+   "count": 0,
+   "reason": "sources.yaml で無効化",
+   "notes": [
+    "新規 0 件"
    ]
   }
  ],
