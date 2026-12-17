@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T04:01:01.055185+09:00",
+ "generated_at": "2026-12-17T10:22:35.125105+09:00",
  "sources": [
   {
    "id": "x_accounts",
@@ -72,8 +72,7 @@
     "新規 0 件",
     "LivePocket内検索は不可: LivePocket検索ページ: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 16 件",
-    "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "Web検索の候補 17 件",
     "https://livepocket.jp/e/90162: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/ybodj: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/0qpeh: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
@@ -84,11 +83,13 @@
     "https://livepocket.jp/e/nhl1u: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/ah4gr: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/6rvl0: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/cwez1: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/sygdn: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/3yr2q: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/z-mdv: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/be1zb: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
     "https://livepocket.jp/e/pp5vu: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
-    "https://livepocket.jp/e/w7ksc: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
+    "https://livepocket.jp/e/y2cfb: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/z-mdv: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）",
+    "https://livepocket.jp/e/sh8w5: ボット確認（WAFチャレンジ）が返されたため取得しない（CAPTCHA相当で対象外）"
    ]
   },
   {
@@ -122,17 +123,6 @@
    ]
   },
   {
-   "id": "dragonstar_nipponbashi",
-   "name": "ドラゴンスター 日本橋本店",
-   "status": "ok",
-   "count": 0,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「ドラゴンスター 日本橋 ポケモンカード 抽選」: 20 件"
-   ]
-  },
-  {
    "id": "hareruya2",
    "name": "晴れる屋2（通販抽選・LivePocket）",
    "status": "ok",
@@ -140,7 +130,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「晴れる屋2 ポケモンカード 抽選販売」: 20 件"
+    "検索「晴れる屋2 大阪 抽選」: 20 件"
    ]
   },
   {
@@ -151,8 +141,8 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「site:x.com ワンピースカード 抽選 大阪 livepocket」: 20 件",
-    "検索「site:x.com ポケカ 抽選 梅田 OR なんば OR 日本橋 OR 天王寺 OR 東住吉」: 3 件"
+    "検索「site:x.com ポケモンカード 抽選 大阪 livepocket」: 20 件",
+    "検索「site:x.com ワンピースカード 抽選 大阪 livepocket」: 20 件"
    ]
   },
   {
@@ -173,7 +163,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ポケカ予約速報 抽選 応募期間」: 20 件"
+    "検索「ポケカ予約速報 抽選 受付開始」: 20 件"
    ]
   },
   {
@@ -184,29 +174,29 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ポケモンカード抽選予約速報 抽選 受付開始」: 20 件"
+    "検索「ポケモンカード抽選予約速報 ポケカ抽選情報 受付期間」: 20 件"
    ]
   },
   {
    "id": "x_onepiecenyuka",
    "name": "X: ワンピースカードゲーム速報（@onepiecenyuka）",
    "status": "ok",
-   "count": 2,
+   "count": 4,
    "reason": "",
    "notes": [
     "新規 1 件",
-    "検索「ワンピースカードゲーム速報 抽選 受付期間」: 20 件"
+    "検索「ワンピースカードゲーム速報 抽選受付 告知」: 20 件"
    ]
   },
   {
    "id": "joshin_web_search",
    "name": "Joshin webショップ 抽選の告知（検索結果経由：抽選ページ・Xの告知投稿）",
    "status": "ok",
-   "count": 0,
+   "count": 3,
    "reason": "",
    "notes": [
     "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "検索「Joshin webショップ 抽選販売 ポケモンカード 受付期間」: 20 件"
    ]
   },
   {
@@ -300,6 +290,17 @@
   {
    "id": "yamada",
    "name": "ヤマダデンキ（アプリ抽選）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "dragonstar_nipponbashi",
+   "name": "ドラゴンスター 日本橋本店",
    "status": "ok",
    "count": 0,
    "reason": "",
