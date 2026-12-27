@@ -1,48 +1,6 @@
 {
- "generated_at": "2026/12/27(日) 04:00",
+ "generated_at": "2026/12/27(日) 14:57",
  "rows": [
-  {
-   "category": "ポケカ",
-   "title": "【GIRAFULLなんば店】【再入荷】ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」抽選受付",
-   "store": "GIRAFULLなんば店",
-   "area": "日本橋・なんば",
-   "start": "2026/12/22(火) 12:00",
-   "end": "",
-   "end_ts": null,
-   "period_text": "2026年12月22日(火) 12:00",
-   "result": "12/25(金)まで",
-   "purchase": "",
-   "method": "LivePocket（Web抽選・要会員登録）",
-   "kind": "Web申込",
-   "conditions": "以下に記載する注意事項を必ずご確認のうえ、お申し込みください。 お申し込みいただいた時点で、本注意事項にご同意いただいたものとみなします。 【応募について】 ・ご応募は無料です。 ・お申し込みには事前に「Livepocket会員登録」が必要となります。",
-   "apply_url": "https://livepocket.jp/e/7fvqa",
-   "source_url": "https://livepocket.jp/e/7fvqa",
-   "first_seen": "2026/12/22(火) 16:30",
-   "status": "受付中・予定",
-   "is_new": false,
-   "closing": false
-  },
-  {
-   "category": "ポケカ",
-   "title": "【GIRAFULLオタロード店】【再入荷】ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」抽選受付",
-   "store": "GIRAFULLオタロード店",
-   "area": "日本橋・なんば",
-   "start": "2026/12/22(火) 12:00",
-   "end": "",
-   "end_ts": null,
-   "period_text": "2026年12月22日(火) 12:00",
-   "result": "12/25(金)まで",
-   "purchase": "",
-   "method": "LivePocket（Web抽選・要会員登録）",
-   "kind": "Web申込",
-   "conditions": "以下に記載する注意事項を必ずご確認のうえ、お申し込みください。 お申し込みいただいた時点で、本注意事項にご同意いただいたものとみなします。 【応募について】 ・ご応募は無料です。 ・お申し込みには事前に「Livepocket会員登録」が必要となります。",
-   "apply_url": "https://livepocket.jp/e/g7d93",
-   "source_url": "https://livepocket.jp/e/g7d93",
-   "first_seen": "2026/12/22(火) 16:30",
-   "status": "受付中・予定",
-   "is_new": false,
-   "closing": false
-  },
   {
    "category": "ポケカ",
    "title": "ヨドバシカメラ福袋2027|店頭販売は1月1日8時から、店舗ごとの販売日と開始時刻、販売がない5店舗 - Yahoo! JAPAN",
@@ -60,6 +18,27 @@
    "apply_url": "",
    "source_url": "https://article.yahoo.co.jp/detail/3eb3237418835767f30e3c6360bfcb2c904838eb",
    "first_seen": "2026/12/26(土) 16:20",
+   "status": "受付中・予定",
+   "is_new": true,
+   "closing": false
+  },
+  {
+   "category": "ポケカ",
+   "title": "ヨドバシ産 ムニキスゼロ 2box 分 60パック ゲーム・おもちゃ・グッズ トレーディングカード 【公式通販】",
+   "store": "ヨドバシ・ドット・コム",
+   "area": "オンライン",
+   "start": "",
+   "end": "",
+   "end_ts": null,
+   "period_text": "",
+   "result": "",
+   "purchase": "",
+   "method": "Web申込（ヨドバシ・ドット・コム会員・購入履歴条件あり）",
+   "kind": "Web申込",
+   "conditions": "検索結果の抜粋: ヨドバシ(ヨドバシカメラ.com)『ムニキスゼロ』予約・抽選 ヨドバシ・ドット・コムにてポケカ「拡張パック ムニキスゼロ」の トレーディングカード ムニキスゼロ ヨドバシ(ヨドバシカメラ.com)『ムニキスゼロ』予約・抽選 ヨドバシ・ドット・コムにてポケカ「拡張パック ムニキスゼロ」の トレーディングカード ムニキス…",
+   "apply_url": "",
+   "source_url": "https://entertainer.news/?c=s0y0n1o6d0i5c6a1l2307",
+   "first_seen": "2026/12/27(日) 14:57",
    "status": "受付中・予定",
    "is_new": true,
    "closing": false
@@ -417,6 +396,48 @@
    "apply_url": "",
    "source_url": "https://x.com/pokeca_new_card/status/2122544270548799733",
    "first_seen": "2026/11/28(土) 12:45",
+   "status": "終了",
+   "is_new": false,
+   "closing": false
+  },
+  {
+   "category": "ポケカ",
+   "title": "【GIRAFULLなんば店】【再入荷】ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」抽選受付",
+   "store": "GIRAFULLなんば店",
+   "area": "日本橋・なんば",
+   "start": "2026/12/22(火) 12:00",
+   "end": "",
+   "end_ts": null,
+   "period_text": "2026年12月22日(火) 12:00",
+   "result": "12/25(金)まで",
+   "purchase": "",
+   "method": "LivePocket（Web抽選・要会員登録）",
+   "kind": "Web申込",
+   "conditions": "以下に記載する注意事項を必ずご確認のうえ、お申し込みください。 お申し込みいただいた時点で、本注意事項にご同意いただいたものとみなします。 【応募について】 ・ご応募は無料です。 ・お申し込みには事前に「Livepocket会員登録」が必要となります。",
+   "apply_url": "https://livepocket.jp/e/7fvqa",
+   "source_url": "https://livepocket.jp/e/7fvqa",
+   "first_seen": "2026/12/22(火) 16:30",
+   "status": "終了",
+   "is_new": false,
+   "closing": false
+  },
+  {
+   "category": "ポケカ",
+   "title": "【GIRAFULLオタロード店】【再入荷】ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」抽選受付",
+   "store": "GIRAFULLオタロード店",
+   "area": "日本橋・なんば",
+   "start": "2026/12/22(火) 12:00",
+   "end": "",
+   "end_ts": null,
+   "period_text": "2026年12月22日(火) 12:00",
+   "result": "12/25(金)まで",
+   "purchase": "",
+   "method": "LivePocket（Web抽選・要会員登録）",
+   "kind": "Web申込",
+   "conditions": "以下に記載する注意事項を必ずご確認のうえ、お申し込みください。 お申し込みいただいた時点で、本注意事項にご同意いただいたものとみなします。 【応募について】 ・ご応募は無料です。 ・お申し込みには事前に「Livepocket会員登録」が必要となります。",
+   "apply_url": "https://livepocket.jp/e/g7d93",
+   "source_url": "https://livepocket.jp/e/g7d93",
+   "first_seen": "2026/12/22(火) 16:30",
    "status": "終了",
    "is_new": false,
    "closing": false
@@ -1252,12 +1273,11 @@
   {
    "id": "pokemoncenter_online",
    "name": "ポケモンセンターオンライン（お知らせ）",
-   "status": "ok",
-   "count": 2,
-   "reason": "",
+   "status": "blocked",
+   "count": 0,
+   "reason": "転送先が robots.txt で禁止されているパス",
    "notes": [
-    "新規 0 件",
-    "「抽選」を含むリンク 2 件"
+    "新規 0 件"
    ]
   },
   {
@@ -1289,17 +1309,17 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ポケモンカード」: HTTP 200 / 105925文字 / title=ポケモンカードのイベント一覧|LivePocket(ライブポケット) / イベント 34 件",
+    "検索「ポケモンカード」: HTTP 200 / 105891文字 / title=ポケモンカードのイベント一覧|LivePocket(ライブポケット) / イベント 34 件",
     "検索「ポケモンカード」p3: HTTP 404",
-    "検索「ポケカ」: HTTP 200 / 86668文字 / title=ポケカのイベント一覧|LivePocket(ライブポケット) / イベント 16 件",
-    "検索「ワンピースカード」: HTTP 200 / 93259文字 / title=ワンピースカードのイベント一覧|LivePocket(ライブポケット) / イベント 22 件",
-    "検索「ワンピース」: HTTP 200 / 99680文字 / title=ワンピースのイベント一覧|LivePocket(ライブポケット) / イベント 27 件",
-    "検索「ONE PIECE」: HTTP 200 / 110833文字 / title=ONE PIECEのイベント一覧|LivePocket(ライブポケット) / イベント 34 件",
-    "検索「キデイランド 大阪梅田」: HTTP 200 / 104975文字 / title=キデイランド 大阪梅田のイベント一覧|LivePocket(ライブポケット) / イベント 34 件",
+    "検索「ポケカ」: HTTP 200 / 86634文字 / title=ポケカのイベント一覧|LivePocket(ライブポケット) / イベント 16 件",
+    "検索「ワンピースカード」: HTTP 200 / 93225文字 / title=ワンピースカードのイベント一覧|LivePocket(ライブポケット) / イベント 22 件",
+    "検索「ワンピース」: HTTP 200 / 99646文字 / title=ワンピースのイベント一覧|LivePocket(ライブポケット) / イベント 27 件",
+    "検索「ONE PIECE」: HTTP 200 / 110799文字 / title=ONE PIECEのイベント一覧|LivePocket(ライブポケット) / イベント 34 件",
+    "検索「キデイランド 大阪梅田」: HTTP 200 / 104941文字 / title=キデイランド 大阪梅田のイベント一覧|LivePocket(ライブポケット) / イベント 34 件",
     "検索「キデイランド 大阪梅田」p3: HTTP 404",
-    "検索「駿河屋 日本橋」: HTTP 200 / 95932文字 / title=駿河屋 日本橋のイベント一覧|LivePocket(ライブポケット) / イベント 24 件",
-    "検索「ドラゴンスター 日本橋」: HTTP 200 / 96136文字 / title=ドラゴンスター 日本橋のイベント一覧|LivePocket(ライブポケット) / イベント 24 件",
-    "検索「晴れる屋2」: HTTP 200 / 84291文字 / title=晴れる屋2のイベント一覧|LivePocket(ライブポケット) / イベント 14 件",
+    "検索「駿河屋 日本橋」: HTTP 200 / 95898文字 / title=駿河屋 日本橋のイベント一覧|LivePocket(ライブポケット) / イベント 24 件",
+    "検索「ドラゴンスター 日本橋」: HTTP 200 / 96102文字 / title=ドラゴンスター 日本橋のイベント一覧|LivePocket(ライブポケット) / イベント 24 件",
+    "検索「晴れる屋2」: HTTP 200 / 84257文字 / title=晴れる屋2のイベント一覧|LivePocket(ライブポケット) / イベント 14 件",
     "検索ヒット 157 件（うち大阪府 35 件）",
     "ポケカ／ワンピースと判定できず除外: ANIMISM#20270203",
     "大阪市外または住所不明のため除外: 専門学校ESPエンタテインメント大阪周辺 (大阪府)",
@@ -1328,8 +1348,8 @@
    "reason": "申込URL未検出。要来店（店頭QR）として表示",
    "notes": [
     "新規 0 件",
-    "検索「古本市場 東住吉」: HTTP 200 / 84443文字 / title=古本市場 東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 14 件",
-    "検索「古本市場東住吉」: HTTP 200 / 84429文字 / title=古本市場東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 14 件",
+    "検索「古本市場 東住吉」: HTTP 200 / 84409文字 / title=古本市場 東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 14 件",
+    "検索「古本市場東住吉」: HTTP 200 / 84395文字 / title=古本市場東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 14 件",
     "LivePocket内検索の候補 0 件",
     "Web検索の候補 0 件"
    ]
@@ -1365,28 +1385,6 @@
    ]
   },
   {
-   "id": "x_onepiecenyuka",
-   "name": "X: ワンピースカードゲーム速報（@onepiecenyuka）",
-   "status": "ok",
-   "count": 0,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「ワンピースカードゲーム速報 抽選 受付期間」: 19 件"
-   ]
-  },
-  {
-   "id": "joshin_web_search",
-   "name": "Joshin webショップ 抽選の告知（検索結果経由：抽選ページ・Xの告知投稿）",
-   "status": "ok",
-   "count": 0,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「Joshin webショップ 抽選販売 ポケモンカード 受付期間」: 20 件"
-   ]
-  },
-  {
    "id": "joshin_app",
    "name": "ジョーシン（アプリ抽選・店舗受取）",
    "status": "ok",
@@ -1401,10 +1399,10 @@
    "id": "yodobashi",
    "name": "ヨドバシ・ドット・コム（Web抽選）",
    "status": "ok",
-   "count": 1,
+   "count": 2,
    "reason": "",
    "notes": [
-    "新規 0 件",
+    "新規 1 件",
     "検索「ヨドバシ・ドット・コム ポケモンカード 抽選販売」: 20 件"
    ]
   },
@@ -1449,7 +1447,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "検索「アリオ鳳 ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -1460,7 +1458,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "検索「ビックカメラ なんば店 ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -1542,6 +1540,28 @@
   {
    "id": "x_pokecayoyaku",
    "name": "X: ポケモンカード抽選予約速報（@pokecayoyaku）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "x_onepiecenyuka",
+   "name": "X: ワンピースカードゲーム速報（@onepiecenyuka）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "joshin_web_search",
+   "name": "Joshin webショップ 抽選の告知（検索結果経由：抽選ページ・Xの告知投稿）",
    "status": "ok",
    "count": 0,
    "reason": "",
