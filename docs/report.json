@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T15:45:07.141963+09:00",
+ "generated_at": "2026-12-31T04:41:19.832296+09:00",
  "sources": [
   {
    "id": "x_accounts",
@@ -60,16 +60,17 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ポケモンカード」: HTTP 200 / 93678文字 / title=ポケモンカードのイベント一覧|LivePocket(ライブポケット) / イベント 23 件",
-    "検索「ポケカ」: HTTP 200 / 86225文字 / title=ポケカのイベント一覧|LivePocket(ライブポケット) / イベント 16 件",
-    "検索「ワンピースカード」: HTTP 200 / 88765文字 / title=ワンピースカードのイベント一覧|LivePocket(ライブポケット) / イベント 18 件",
-    "検索「ワンピース」: HTTP 200 / 94119文字 / title=ワンピースのイベント一覧|LivePocket(ライブポケット) / イベント 22 件",
-    "検索「ONE PIECE」: HTTP 200 / 110382文字 / title=ONE PIECEのイベント一覧|LivePocket(ライブポケット) / イベント 34 件",
-    "検索「キデイランド 大阪梅田」: HTTP 200 / 92927文字 / title=キデイランド 大阪梅田のイベント一覧|LivePocket(ライブポケット) / イベント 22 件",
-    "検索「駿河屋 日本橋」: HTTP 200 / 95499文字 / title=駿河屋 日本橋のイベント一覧|LivePocket(ライブポケット) / イベント 24 件",
-    "検索「ドラゴンスター 日本橋」: HTTP 200 / 95703文字 / title=ドラゴンスター 日本橋のイベント一覧|LivePocket(ライブポケット) / イベント 24 件",
-    "検索「晴れる屋2」: HTTP 200 / 83848文字 / title=晴れる屋2のイベント一覧|LivePocket(ライブポケット) / イベント 14 件",
-    "検索ヒット 124 件（うち大阪府 31 件）",
+    "検索「ポケモンカード」: HTTP 200 / 94255文字 / title=ポケモンカードのイベント一覧|LivePocket(ライブポケット) / イベント 23 件",
+    "検索「ポケカ」: HTTP 200 / 86792文字 / title=ポケカのイベント一覧|LivePocket(ライブポケット) / イベント 16 件",
+    "検索「ワンピースカード」: HTTP 200 / 89332文字 / title=ワンピースカードのイベント一覧|LivePocket(ライブポケット) / イベント 18 件",
+    "検索「ワンピース」: HTTP 200 / 94686文字 / title=ワンピースのイベント一覧|LivePocket(ライブポケット) / イベント 22 件",
+    "検索「ONE PIECE」: HTTP 200 / 110949文字 / title=ONE PIECEのイベント一覧|LivePocket(ライブポケット) / イベント 34 件",
+    "検索「キデイランド 大阪梅田」: HTTP 200 / 93504文字 / title=キデイランド 大阪梅田のイベント一覧|LivePocket(ライブポケット) / イベント 22 件",
+    "検索「駿河屋 日本橋」: HTTP 200 / 96066文字 / title=駿河屋 日本橋のイベント一覧|LivePocket(ライブポケット) / イベント 24 件",
+    "検索「ドラゴンスター 日本橋」: HTTP 200 / 96270文字 / title=ドラゴンスター 日本橋のイベント一覧|LivePocket(ライブポケット) / イベント 24 件",
+    "検索「晴れる屋2」: HTTP 200 / 84415文字 / title=晴れる屋2のイベント一覧|LivePocket(ライブポケット) / イベント 14 件",
+    "検索ヒット 124 件（うち大阪府 32 件）",
+    "ポケカ／ワンピースと判定できず除外: face to ace(HELLO 2027 歌い初め弾き初め新春大行進",
     "大阪市外または住所不明のため除外: 専門学校ESPエンタテインメント大阪周辺 (大阪府)",
     "大阪市外または住所不明のため除外: 箕面市立メイプルホール (大阪府)",
     "ポケカ／ワンピースと判定できず除外: 2nd Anniversary Free Oneman Live「Snow Muse」",
@@ -87,8 +88,7 @@
     "ポケカ／ワンピースと判定できず除外: DREAM OF ONE 1st LIVE IN OSAKA 2月5日(19時~)※体操服ミニ運動会DAY",
     "ポケカ／ワンピースと判定できず除外: ※無料公演※ DREAM OF ONE 1st LIVE IN OSAKA 2月6日(15時~)※オフィスDAY",
     "ポケカ／ワンピースと判定できず除外: DREAM OF ONE 1st LIVE IN OSAKA 2月7日(19時~)",
-    "ポケカ／ワンピースと判定できず除外: ※無料公演※ DREAM OF ONE 1st LIVE IN OSAKA 2月9日(15時~)",
-    "ポケカ／ワンピースと判定できず除外: DREAM OF ONE 1st LIVE IN OSAKA 2月10日(19時~)※制服DAY"
+    "ポケカ／ワンピースと判定できず除外: ※無料公演※ DREAM OF ONE 1st LIVE IN OSAKA 2月9日(15時~)"
    ]
   },
   {
@@ -99,8 +99,8 @@
    "reason": "申込URL未検出。要来店（店頭QR）として表示",
    "notes": [
     "新規 0 件",
-    "検索「古本市場 東住吉」: HTTP 200 / 84000文字 / title=古本市場 東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 14 件",
-    "検索「古本市場東住吉」: HTTP 200 / 83986文字 / title=古本市場東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 14 件",
+    "検索「古本市場 東住吉」: HTTP 200 / 84567文字 / title=古本市場 東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 14 件",
+    "検索「古本市場東住吉」: HTTP 200 / 84553文字 / title=古本市場東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 14 件",
     "LivePocket内検索の候補 0 件",
     "Web検索の候補 1 件",
     "別店舗のため不採用: https://livepocket.jp/e/xg0xb（会場: セーヴルカフェ表参道 (東京都)）"
@@ -137,27 +137,6 @@
    ]
   },
   {
-   "id": "x_onchainoutlaw_search",
-   "name": "@OnchainOutlaw（ライポケ通知）の投稿（Brave検索経由・停止中）",
-   "status": "disabled",
-   "count": 0,
-   "reason": "sources.yaml で無効化",
-   "notes": [
-    "新規 0 件"
-   ]
-  },
-  {
-   "id": "x_pokecachan",
-   "name": "X: ポケカ予約速報（@pokecachan）",
-   "status": "ok",
-   "count": 0,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「ポケカ予約速報 抽選 応募期間」: 20 件"
-   ]
-  },
-  {
    "id": "x_pokecayoyaku",
    "name": "X: ポケモンカード抽選予約速報（@pokecayoyaku）",
    "status": "ok",
@@ -187,7 +166,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「Joshin webショップ ONE PIECEカードゲーム 抽選」: 20 件"
+    "検索「joshinweb.jp 抽選販売 ポケモンカードゲーム」: 20 件"
    ]
   },
   {
@@ -219,7 +198,7 @@
    "count": 1,
    "reason": "",
    "notes": [
-    "新規 1 件",
+    "新規 0 件",
     "検索「イオンスタイルオンライン ポケモンカード 抽選」: 20 件"
    ]
   },
@@ -231,7 +210,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "検索「イトーヨーカドー あべの ポケモンカード 抽選」: 20 件"
    ]
   },
   {
@@ -314,6 +293,27 @@
   {
    "id": "x_livepocket",
    "name": "Xの抽選告知（大阪・LivePocket URL）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "x_onchainoutlaw_search",
+   "name": "@OnchainOutlaw（ライポケ通知）の投稿（Brave検索経由・停止中）",
+   "status": "disabled",
+   "count": 0,
+   "reason": "sources.yaml で無効化",
+   "notes": [
+    "新規 0 件"
+   ]
+  },
+  {
+   "id": "x_pokecachan",
+   "name": "X: ポケカ予約速報（@pokecachan）",
    "status": "ok",
    "count": 0,
    "reason": "",
