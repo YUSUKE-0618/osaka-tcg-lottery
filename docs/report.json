@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:09:45.710326+09:00",
+ "generated_at": "2027-01-02T04:58:41.378543+09:00",
  "sources": [
   {
    "id": "x_accounts",
@@ -60,17 +60,16 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ポケモンカード」: HTTP 200 / 94181文字 / title=ポケモンカードのイベント一覧|LivePocket(ライブポケット) / イベント 23 件",
-    "検索「ポケカ」: HTTP 200 / 86718文字 / title=ポケカのイベント一覧|LivePocket(ライブポケット) / イベント 16 件",
-    "検索「ワンピースカード」: HTTP 200 / 89258文字 / title=ワンピースカードのイベント一覧|LivePocket(ライブポケット) / イベント 18 件",
-    "検索「ワンピース」: HTTP 200 / 94612文字 / title=ワンピースのイベント一覧|LivePocket(ライブポケット) / イベント 22 件",
-    "検索「ONE PIECE」: HTTP 200 / 110875文字 / title=ONE PIECEのイベント一覧|LivePocket(ライブポケット) / イベント 34 件",
-    "検索「キデイランド 大阪梅田」: HTTP 200 / 93430文字 / title=キデイランド 大阪梅田のイベント一覧|LivePocket(ライブポケット) / イベント 22 件",
-    "検索「駿河屋 日本橋」: HTTP 200 / 94980文字 / title=駿河屋 日本橋のイベント一覧|LivePocket(ライブポケット) / イベント 23 件",
-    "検索「ドラゴンスター 日本橋」: HTTP 200 / 95184文字 / title=ドラゴンスター 日本橋のイベント一覧|LivePocket(ライブポケット) / イベント 23 件",
-    "検索「晴れる屋2」: HTTP 200 / 84341文字 / title=晴れる屋2のイベント一覧|LivePocket(ライブポケット) / イベント 14 件",
-    "検索ヒット 123 件（うち大阪府 32 件）",
-    "ポケカ／ワンピースと判定できず除外: face to ace(HELLO 2027 歌い初め弾き初め新春大行進",
+    "検索「ポケモンカード」: HTTP 200 / 92790文字 / title=ポケモンカードのイベント一覧|LivePocket(ライブポケット) / イベント 22 件",
+    "検索「ポケカ」: HTTP 200 / 86642文字 / title=ポケカのイベント一覧|LivePocket(ライブポケット) / イベント 16 件",
+    "検索「ワンピースカード」: HTTP 200 / 87867文字 / title=ワンピースカードのイベント一覧|LivePocket(ライブポケット) / イベント 17 件",
+    "検索「ワンピース」: HTTP 200 / 93221文字 / title=ワンピースのイベント一覧|LivePocket(ライブポケット) / イベント 21 件",
+    "検索「ONE PIECE」: HTTP 200 / 110799文字 / title=ONE PIECEのイベント一覧|LivePocket(ライブポケット) / イベント 34 件",
+    "検索「キデイランド 大阪梅田」: HTTP 200 / 93354文字 / title=キデイランド 大阪梅田のイベント一覧|LivePocket(ライブポケット) / イベント 22 件",
+    "検索「駿河屋 日本橋」: HTTP 200 / 94904文字 / title=駿河屋 日本橋のイベント一覧|LivePocket(ライブポケット) / イベント 23 件",
+    "検索「ドラゴンスター 日本橋」: HTTP 200 / 95108文字 / title=ドラゴンスター 日本橋のイベント一覧|LivePocket(ライブポケット) / イベント 23 件",
+    "検索「晴れる屋2」: HTTP 200 / 84265文字 / title=晴れる屋2のイベント一覧|LivePocket(ライブポケット) / イベント 14 件",
+    "検索ヒット 122 件（うち大阪府 31 件）",
     "大阪市外または住所不明のため除外: 専門学校ESPエンタテインメント大阪周辺 (大阪府)",
     "大阪市外または住所不明のため除外: 箕面市立メイプルホール (大阪府)",
     "ポケカ／ワンピースと判定できず除外: 2nd Anniversary Free Oneman Live「Snow Muse」",
@@ -88,7 +87,8 @@
     "ポケカ／ワンピースと判定できず除外: DREAM OF ONE 1st LIVE IN OSAKA 2月5日(19時~)※体操服ミニ運動会DAY",
     "ポケカ／ワンピースと判定できず除外: ※無料公演※ DREAM OF ONE 1st LIVE IN OSAKA 2月6日(15時~)※オフィスDAY",
     "ポケカ／ワンピースと判定できず除外: DREAM OF ONE 1st LIVE IN OSAKA 2月7日(19時~)",
-    "ポケカ／ワンピースと判定できず除外: ※無料公演※ DREAM OF ONE 1st LIVE IN OSAKA 2月9日(15時~)"
+    "ポケカ／ワンピースと判定できず除外: ※無料公演※ DREAM OF ONE 1st LIVE IN OSAKA 2月9日(15時~)",
+    "ポケカ／ワンピースと判定できず除外: DREAM OF ONE 1st LIVE IN OSAKA 2月10日(19時~)※制服DAY"
    ]
   },
   {
@@ -99,26 +99,25 @@
    "reason": "申込URL未検出。要来店（店頭QR）として表示",
    "notes": [
     "新規 0 件",
-    "検索「古本市場 東住吉」: HTTP 200 / 84493文字 / title=古本市場 東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 14 件",
-    "検索「古本市場東住吉」: HTTP 200 / 84479文字 / title=古本市場東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 14 件",
+    "検索「古本市場 東住吉」: HTTP 200 / 84417文字 / title=古本市場 東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 14 件",
+    "検索「古本市場東住吉」: HTTP 200 / 84403文字 / title=古本市場東住吉のイベント一覧|LivePocket(ライブポケット) / イベント 14 件",
     "LivePocket内検索の候補 0 件",
-    "Web検索の候補 16 件",
+    "Web検索の候補 15 件",
     "別店舗のため不採用: https://livepocket.jp/e/qdxy3（会場: オンライン）",
-    "別店舗のため不採用: https://livepocket.jp/e/sh8w5（会場: LOFT9 Shibuya (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/wjp4j（会場: 六本木バードランド (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/ebl4r（会場: 六本木バードランド (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/bmo202612（会場: レッドノーズコーポレーション (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/serechu202612（会場: レッドノーズコーポレーション (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/bxdss（会場: ROCK CAFE LOFT is your room (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/40qig（会場: 阿佐ヶ谷ロフトA (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/jzhlf（会場: GARRET udagawa (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/4_zyg（会場: 下北沢SHELTER (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/20270305（会場: Flowers Loft (東京都)）",
     "別店舗のため不採用: https://livepocket.jp/e/cm0226（会場: 渋谷ClubMalcolm (東京都)）",
     "別店舗のため不採用: https://livepocket.jp/e/xhllr（会場: BUZZLIVE渋谷 (東京都)）",
     "別店舗のため不採用: https://livepocket.jp/e/x5u3b（会場: ソフマップYouTubeチャンネルにて配信となります (東京都)）",
     "別店舗のため不採用: https://livepocket.jp/e/j7f0g（会場: Aivicスペース池袋トキワB102号店 (東京都)）",
-    "別店舗のため不採用: https://livepocket.jp/e/myart_osaka2027（会場: ATC南港サンセットホール (大阪府)）"
+    "別店舗のため不採用: https://livepocket.jp/e/wjp4j（会場: 六本木バードランド (東京都)）",
+    "別店舗のため不採用: https://livepocket.jp/e/ebl4r（会場: 六本木バードランド (東京都)）",
+    "別店舗のため不採用: https://livepocket.jp/e/1iz6s（会場: GARRET udagawa (東京都)）",
+    "別店舗のため不採用: https://livepocket.jp/e/kirokuhaku_2027（会場: 下北沢BASEMENTBAR (東京都)）",
+    "別店舗のため不採用: https://livepocket.jp/e/sh8w5（会場: LOFT9 Shibuya (東京都)）",
+    "別店舗のため不採用: https://livepocket.jp/e/bmo202612（会場: レッドノーズコーポレーション (東京都)）",
+    "別店舗のため不採用: https://livepocket.jp/e/serechu202612（会場: レッドノーズコーポレーション (東京都)）",
+    "別店舗のため不採用: https://livepocket.jp/e/bxdss（会場: ROCK CAFE LOFT is your room (東京都)）",
+    "別店舗のため不採用: https://livepocket.jp/e/40qig（会場: 阿佐ヶ谷ロフトA (東京都)）",
+    "別店舗のため不採用: https://livepocket.jp/e/jzhlf（会場: GARRET udagawa (東京都)）"
    ]
   },
   {
@@ -152,28 +151,6 @@
    ]
   },
   {
-   "id": "itoyokado_abeno",
-   "name": "イトーヨーカドー あべの店",
-   "status": "ok",
-   "count": 0,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「イトーヨーカドー あべの ポケモンカード 抽選」: 20 件"
-   ]
-  },
-  {
-   "id": "ario_yao",
-   "name": "アリオ八尾（イトーヨーカドー）",
-   "status": "ok",
-   "count": 0,
-   "reason": "",
-   "notes": [
-    "新規 0 件",
-    "検索「アリオ八尾 ポケモンカード 抽選」: 20 件"
-   ]
-  },
-  {
    "id": "ario_otori",
    "name": "アリオ鳳（イトーヨーカドー）",
    "status": "ok",
@@ -203,7 +180,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "検索「ゲオ ポケモンカード 抽選販売」: 19 件"
+    "検索「ゲオ ポケモンカード 抽選販売」: 20 件"
    ]
   },
   {
@@ -236,7 +213,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
-    "今回の検索回数の上限に達したため残りは次回"
+    "検索「晴れる屋2 ポケモンカード 抽選販売」: 20 件"
    ]
   },
   {
@@ -247,6 +224,7 @@
    "reason": "",
    "notes": [
     "新規 0 件",
+    "検索「site:x.com ポケモンカード 抽選 大阪 livepocket」: 16 件",
     "今回の検索回数の上限に達したため残りは次回"
    ]
   },
@@ -329,6 +307,28 @@
   {
    "id": "aeon",
    "name": "イオンスタイルオンライン（Web抽選）",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "itoyokado_abeno",
+   "name": "イトーヨーカドー あべの店",
+   "status": "ok",
+   "count": 0,
+   "reason": "",
+   "notes": [
+    "新規 0 件",
+    "今回の検索回数の上限に達したため残りは次回"
+   ]
+  },
+  {
+   "id": "ario_yao",
+   "name": "アリオ八尾（イトーヨーカドー）",
    "status": "ok",
    "count": 0,
    "reason": "",
